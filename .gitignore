@@ -1,2 +1,9 @@
 .DS_Store
 Дистилляция_*.pdf
+.local/
+.venv/
+/hw1/results/
+__pycache__/
+data/lines/*
+!data/lines/.gitkeep
+/data/school-ru-test/
