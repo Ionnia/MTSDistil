@@ -1,0 +1,198 @@
+{
+  "runtime": "b13083",
+  "runtime_sha256": "4f93ed7028b726f0df2db407d81621d939c7afff92625abd48ae1bba8f74bed6",
+  "prompt": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений.",
+  "macOS": "27.2.1",
+  "chip": "Apple M4 Pro",
+  "python": "3.12.11",
+  "pillow": "12.2.0",
+  "max_tokens": 128,
+  "seed": 42,
+  "pairs": {
+    "fp16": [
+      "f16",
+      "f16"
+    ],
+    "q8": [
+      "Q8_0",
+      "Q8_0"
+    ],
+    "q8-f16": [
+      "Q8_0",
+      "f16"
+    ],
+    "f16-q8": [
+      "f16",
+      "Q8_0"
+    ],
+    "q4-f16": [
+      "Q4_K_M",
+      "f16"
+    ],
+    "q4-q8": [
+      "Q4_K_M",
+      "Q8_0"
+    ],
+    "q5-q8": [
+      "Q5_K_M",
+      "Q8_0"
+    ],
+    "ctrl-v28": [
+      "Q8_0",
+      "Q8_0-ctrl-v28"
+    ],
+    "ctrl-d26": [
+      "Q8_0-ctrl-d26",
+      "Q8_0"
+    ]
+  },
+  "image_tokens": 225,
+  "base_manifest_sha256": "915fb1bafbae62b76794e8d9d1954d7c0735b815657176ecd37b24f37fe5e81d",
+  "models": {
+    "Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 1646571488,
+      "sha256": "b69ad8c2836088623c7ae03edf2bcd6ab7e567b7cafcf045e4d8d550127e4456"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0-ctrl-d26.gguf": {
+      "bytes": 1547094656,
+      "sha256": "13b5d3b2bb71c200484221045fb5105389b1c8121d304f759e2b5bb65a15acc1"
+    },
+    "Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 3093667808,
+      "sha256": "ec8b6dc5fd686f12b7d74850561f74b779db67424e477403fc043b98a0f40752"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 709883360,
+      "sha256": "8a0e774bbcccedf7c0f27905a8197035a37647e762c18d76bf690b0227b1eff7"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-ctrl-v28.gguf": {
+      "bytes": 626055136,
+      "sha256": "c223c689e7d287dbdb42c26247e1018af73f8872197c31d14afa60ea12bbdc2b"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 1331656160,
+      "sha256": "ecb20cabcdd8dbc277de06bd6eb980aeb2adfaaba9f199a434e328d205675d03"
+    }
+  },
+  "public_dev_sha256": null,
+  "blocks": {
+    "first": {
+      "images": [
+        "mixed/timeseries-p01-032.png",
+        "mixed/geometry-p01-029.png",
+        "formula/teorverdemishev-p01-020.png",
+        "mixed/geometry-p01-020.png",
+        "mixed/teorverdemishev-p01-032.png",
+        "mixed/timeseries-p01-021.png",
+        "formula/timeseries-p01-025.png",
+        "text/geometry-p01-012.png",
+        "mixed/teorverdemishev-p01-040.png",
+        "formula/geometry-p01-013.png",
+        "formula/timeseries-p01-027.png",
+        "text/teorverdemishev-p01-026.png",
+        "text/geometry-p01-011.png",
+        "formula/teorverdemishev-p01-008.png",
+        "formula/geometry-p01-016.png",
+        "text/timeseries-p01-012.png",
+        "text/timeseries-p01-013.png",
+        "text/teorverdemishev-p01-001.png"
+      ],
+      "configs": [
+        "ctrl-v28",
+        "ctrl-d26"
+      ]
+    }
+  },
+  "samples": {
+    "mixed/timeseries-p01-032.png": {
+      "image_sha256": "d19200274d172f7c65aee24c32c2ef47ebae5625ed0b24df29836b977a1a2d89",
+      "reference": "SMA ($\\mathrm{window}=3$, $\\mathrm{seasonality}=7$)",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-029.png": {
+      "image_sha256": "7c5c17eaa8611e93a355d13808eb63737ab397ff5364aa32e44ca01d5102dd35",
+      "reference": "Ответ: $\\angle ABC = 65^\\circ$",
+      "group": "mixed"
+    },
+    "formula/teorverdemishev-p01-020.png": {
+      "image_sha256": "2f348c7138529e2d69d3197550fe15f6e527efadd68ec52df4ea2d9b0434afda",
+      "reference": "$X(TH) = 1$",
+      "group": "formula"
+    },
+    "mixed/geometry-p01-020.png": {
+      "image_sha256": "36ace78856a9895c6a549e1ed2d321e52fdca81933f5a820c14f59ee2944bc0e",
+      "reference": "$\\triangle BOC$ — тоже равнобедренный $\\Rightarrow \\angle OBC = \\angle OCB$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-032.png": {
+      "image_sha256": "923d4bca544c9d63b04e141bdc9de26922e387cf1220f0db89d0db04eec495bb",
+      "reference": "$X$ — число орлов",
+      "group": "mixed"
+    },
+    "mixed/timeseries-p01-021.png": {
+      "image_sha256": "306e84c699627b76234572d5568dd0de246f4fb424f1bb09688f22f52440c9c3",
+      "reference": "Значение $Y_{t-k}$ называется лагом порядка $k$",
+      "group": "mixed"
+    },
+    "formula/timeseries-p01-025.png": {
+      "image_sha256": "9f5e3d16d52a9649d11585f36cbd9e48550e4f876527f1132d7153c44a1e2864",
+      "reference": "$E[y_t]$",
+      "group": "formula"
+    },
+    "text/geometry-p01-012.png": {
+      "image_sha256": "a34da1f6840a12410d339e4d6f619f13c570641f11f59d947c0cd704986df73c",
+      "reference": "на его проекцию на гипотенузу.",
+      "group": "text"
+    },
+    "mixed/teorverdemishev-p01-040.png": {
+      "image_sha256": "27f21379eb93dedc010b460c31d931b4bb9c9b10dce0d50a5538811063efff0d",
+      "reference": "Сумма бесконечной геом. прогрессии $\\frac{b_1}{1-q}$",
+      "group": "mixed"
+    },
+    "formula/geometry-p01-013.png": {
+      "image_sha256": "a517b16d28855ef22c054786670ef28e3fad78a9354f1d5cb6e7b0df99d9b8e0",
+      "reference": "$x < 7 < x + 4$",
+      "group": "formula"
+    },
+    "formula/timeseries-p01-027.png": {
+      "image_sha256": "64117afcf3d0e85ec496938d6208e45efb7460e126e5d292f28224dfb4323bde",
+      "reference": "$\\operatorname{Cov}[y_t,y_{t+k}]$",
+      "group": "formula"
+    },
+    "text/teorverdemishev-p01-026.png": {
+      "image_sha256": "be422f6ddaf5e1b9b0736eeed7444091708066593c39e1fda48590ad9531218a",
+      "reference": "Свойство",
+      "group": "text"
+    },
+    "text/geometry-p01-011.png": {
+      "image_sha256": "c8f7adc814d5ed2c5c962211d35ac4c9612f9588c84092d1c32fd57bfaabe3a1",
+      "reference": "Катет в квадрате равен гипотенузе",
+      "group": "text"
+    },
+    "formula/teorverdemishev-p01-008.png": {
+      "image_sha256": "81bdc86eaf70632472c999e5c605b6e6d03371cf1555e606794522d881aeadde",
+      "reference": "$\\Omega = \\{T, HT, HHT, HHHT, \\ldots\\}$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-016.png": {
+      "image_sha256": "2e8ebb51668622e395f3f971d6c1d8393771acd2ae78d24eb7d2a7e87c8c8863",
+      "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+      "group": "formula"
+    },
+    "text/timeseries-p01-012.png": {
+      "image_sha256": "ee749e54557579eadaf1332120da760d8465f1f7a9eb928e21f528f6c5ab9708",
+      "reference": "Смешанные",
+      "group": "text"
+    },
+    "text/timeseries-p01-013.png": {
+      "image_sha256": "3f418ed0d9510fa8a19d6a7bb1bd094db5266dcc12d05edb22d14d329557929c",
+      "reference": "Компоненты временного ряда:",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-001.png": {
+      "image_sha256": "0752e72bf0b7bb22a20bd8c77187afcd0c74e4804980349f0b93a2c573f8c3ed",
+      "reference": "Борис Демешев",
+      "group": "text"
+    }
+  }
+}

@@ -1,0 +1,1271 @@
+{
+  "measurements": {
+    "q8-f16": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 24,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.38095238095238093
+          },
+          "formula": {
+            "n": 17,
+            "edits": 400,
+            "chars": 567,
+            "exact": 2,
+            "changed": 13,
+            "better": 13,
+            "worse": 0,
+            "cer": 0.7054673721340388
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 476,
+            "chars": 700,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.68
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 84,
+            "chars": 326,
+            "exact": 2,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.25766871165644173
+          },
+          "formula": {
+            "n": 16,
+            "edits": 285,
+            "chars": 427,
+            "exact": 2,
+            "changed": 9,
+            "better": 9,
+            "worse": 0,
+            "cer": 0.667447306791569
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 155,
+            "chars": 356,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.4353932584269663
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 119,
+            "chars": 542,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.21955719557195572
+          },
+          "formula": {
+            "n": 5,
+            "edits": 303,
+            "chars": 190,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 1.5947368421052632
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 43,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.4387755102040816
+          }
+        }
+      },
+      "weights_bytes": 2978227648,
+      "peak_rss_bytes": 3277258752,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 227,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24382384532760473
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1045,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.8826013513513513
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 684,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.5927209705372617
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 227,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24382384532760473
+          },
+          "formula": {
+            "n": 38,
+            "edits": 988,
+            "chars": 1184,
+            "exact": 4,
+            "changed": 24,
+            "better": 24,
+            "worse": 0,
+            "cer": 0.8344594594594594
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 674,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 4,
+            "better": 4,
+            "worse": 0,
+            "cer": 0.584055459272097
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.4052571660140529,
+        "ttft_p95_s": 0.4092592500091996,
+        "total_median_s": 0.5044881250069011,
+        "total_p95_s": 0.6597222499840427,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1334,
+        "decode_s": 11.12426,
+        "decode_tps": 119.91808893355604,
+        "output_tokens": 1435
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.40435762498236727,
+          "ttft_p95_s": 0.4092592500091996,
+          "total_median_s": 0.5072460000083083,
+          "total_p95_s": 0.6287022499891464,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 222,
+          "decode_s": 1.8483,
+          "decode_tps": 120.110371692907,
+          "output_tokens": 240
+        },
+        "repeat": {
+          "ttft_median_s": 0.4041323959972942,
+          "ttft_p95_s": 0.4089926249871496,
+          "total_median_s": 0.507386666504317,
+          "total_p95_s": 0.6258633339894004,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 222,
+          "decode_s": 1.8408499999999999,
+          "decode_tps": 120.59646359018932,
+          "output_tokens": 240
+        }
+      }
+    },
+    "f16-q8": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 24,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.38095238095238093
+          },
+          "formula": {
+            "n": 17,
+            "edits": 365,
+            "chars": 567,
+            "exact": 2,
+            "changed": 13,
+            "better": 13,
+            "worse": 0,
+            "cer": 0.6437389770723104
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 482,
+            "chars": 700,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.6885714285714286
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 84,
+            "chars": 326,
+            "exact": 2,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.25766871165644173
+          },
+          "formula": {
+            "n": 16,
+            "edits": 272,
+            "chars": 427,
+            "exact": 2,
+            "changed": 10,
+            "better": 10,
+            "worse": 0,
+            "cer": 0.6370023419203747
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 201,
+            "chars": 356,
+            "exact": 0,
+            "changed": 3,
+            "better": 3,
+            "worse": 0,
+            "cer": 0.5646067415730337
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 119,
+            "chars": 542,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.21955719557195572
+          },
+          "formula": {
+            "n": 5,
+            "edits": 355,
+            "chars": 190,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 1.868421052631579
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 38,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3877551020408163
+          }
+        }
+      },
+      "weights_bytes": 3803551168,
+      "peak_rss_bytes": 4096278528,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 227,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24382384532760473
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1051,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.887668918918919
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 736,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.6377816291161178
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 227,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24382384532760473
+          },
+          "formula": {
+            "n": 38,
+            "edits": 992,
+            "chars": 1184,
+            "exact": 4,
+            "changed": 25,
+            "better": 25,
+            "worse": 0,
+            "cer": 0.8378378378378378
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 721,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 5,
+            "better": 5,
+            "worse": 0,
+            "cer": 0.6247833622183708
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.4089474169886671,
+        "ttft_p95_s": 0.41694320799433626,
+        "total_median_s": 0.5731347090040799,
+        "total_p95_s": 0.8048319999943487,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1341,
+        "decode_s": 18.68036,
+        "decode_tps": 71.78662509716087,
+        "output_tokens": 1442
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.41001902050629724,
+          "ttft_p95_s": 0.4172483329894021,
+          "total_median_s": 0.5614316045102896,
+          "total_p95_s": 0.8048319999943487,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 212,
+          "decode_s": 2.95233,
+          "decode_tps": 71.8076908746651,
+          "output_tokens": 230
+        },
+        "repeat": {
+          "ttft_median_s": 0.4102241249784129,
+          "ttft_p95_s": 0.4158711669733748,
+          "total_median_s": 0.5617471669975203,
+          "total_p95_s": 0.7868538330076262,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 212,
+          "decode_s": 2.92902,
+          "decode_tps": 72.3791575339192,
+          "output_tokens": 230
+        }
+      }
+    },
+    "q4-f16": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 26,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.4126984126984127
+          },
+          "formula": {
+            "n": 17,
+            "edits": 302,
+            "chars": 567,
+            "exact": 1,
+            "changed": 14,
+            "better": 14,
+            "worse": 0,
+            "cer": 0.5326278659611993
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 498,
+            "chars": 700,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.7114285714285714
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 101,
+            "chars": 326,
+            "exact": 1,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3098159509202454
+          },
+          "formula": {
+            "n": 16,
+            "edits": 523,
+            "chars": 427,
+            "exact": 3,
+            "changed": 11,
+            "better": 11,
+            "worse": 0,
+            "cer": 1.224824355971897
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 189,
+            "chars": 356,
+            "exact": 0,
+            "changed": 3,
+            "better": 3,
+            "worse": 0,
+            "cer": 0.5308988764044944
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 134,
+            "chars": 542,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24723247232472326
+          },
+          "formula": {
+            "n": 5,
+            "edits": 595,
+            "chars": 190,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 3.1315789473684212
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 41,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.41836734693877553
+          }
+        }
+      },
+      "weights_bytes": 2317703104,
+      "peak_rss_bytes": 2640904192,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 261,
+            "chars": 931,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.280343716433942
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1480,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.25
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 743,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.6438474870017331
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 261,
+            "chars": 931,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.280343716433942
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1420,
+            "chars": 1184,
+            "exact": 4,
+            "changed": 25,
+            "better": 25,
+            "worse": 0,
+            "cer": 1.1993243243243243
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 728,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 5,
+            "better": 5,
+            "worse": 0,
+            "cer": 0.6308492201039861
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.41930366700398736,
+        "ttft_p95_s": 0.4277392920048442,
+        "total_median_s": 0.48991645898786373,
+        "total_p95_s": 0.6151725000236183,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1428,
+        "decode_s": 8.54214,
+        "decode_tps": 167.17122407265626,
+        "output_tokens": 1529
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.41811839600268286,
+          "ttft_p95_s": 0.4454844160063658,
+          "total_median_s": 0.48914070849423297,
+          "total_p95_s": 0.8608180000155699,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 288,
+          "decode_s": 1.7187000000000001,
+          "decode_tps": 167.56851108395878,
+          "output_tokens": 306
+        },
+        "repeat": {
+          "ttft_median_s": 0.4140439374896232,
+          "ttft_p95_s": 0.42072779199224897,
+          "total_median_s": 0.48175381249166094,
+          "total_p95_s": 0.8531081669789273,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 288,
+          "decode_s": 1.69421,
+          "decode_tps": 169.99073314406124,
+          "output_tokens": 306
+        }
+      }
+    },
+    "q4-q8": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 26,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.4126984126984127
+          },
+          "formula": {
+            "n": 17,
+            "edits": 302,
+            "chars": 567,
+            "exact": 1,
+            "changed": 14,
+            "better": 14,
+            "worse": 0,
+            "cer": 0.5326278659611993
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 498,
+            "chars": 700,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.7114285714285714
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 99,
+            "chars": 326,
+            "exact": 1,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.30368098159509205
+          },
+          "formula": {
+            "n": 16,
+            "edits": 406,
+            "chars": 427,
+            "exact": 3,
+            "changed": 10,
+            "better": 10,
+            "worse": 0,
+            "cer": 0.9508196721311475
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 189,
+            "chars": 356,
+            "exact": 0,
+            "changed": 3,
+            "better": 3,
+            "worse": 0,
+            "cer": 0.5308988764044944
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 133,
+            "chars": 542,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24538745387453875
+          },
+          "formula": {
+            "n": 5,
+            "edits": 545,
+            "chars": 190,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 2.8684210526315788
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 41,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.41836734693877553
+          }
+        }
+      },
+      "weights_bytes": 1695930304,
+      "peak_rss_bytes": 1994948608,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 258,
+            "chars": 931,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2771213748657358
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1308,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.1047297297297298
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 743,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.6438474870017331
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 258,
+            "chars": 931,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2771213748657358
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1253,
+            "chars": 1184,
+            "exact": 4,
+            "changed": 24,
+            "better": 24,
+            "worse": 0,
+            "cer": 1.058277027027027
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 728,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 5,
+            "better": 5,
+            "worse": 0,
+            "cer": 0.6308492201039861
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.43531775000155903,
+        "ttft_p95_s": 0.49461970798438415,
+        "total_median_s": 0.5252097909979057,
+        "total_p95_s": 0.6535967089876067,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1414,
+        "decode_s": 8.60493,
+        "decode_tps": 164.32440473077642,
+        "output_tokens": 1515
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.43454737499996554,
+          "ttft_p95_s": 0.49461970798438415,
+          "total_median_s": 0.5244801455119159,
+          "total_p95_s": 0.8563246660050936,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 284,
+          "decode_s": 1.70878,
+          "decode_tps": 166.20044710261124,
+          "output_tokens": 302
+        },
+        "repeat": {
+          "ttft_median_s": 0.42508091698982753,
+          "ttft_p95_s": 0.43513412500033155,
+          "total_median_s": 0.49234260398952756,
+          "total_p95_s": 0.8415454580099322,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 284,
+          "decode_s": 1.6673600000000002,
+          "decode_tps": 170.32914307648016,
+          "output_tokens": 302
+        }
+      }
+    },
+    "q8": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 24,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.38095238095238093
+          },
+          "formula": {
+            "n": 17,
+            "edits": 411,
+            "chars": 567,
+            "exact": 2,
+            "changed": 13,
+            "better": 13,
+            "worse": 0,
+            "cer": 0.7248677248677249
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 476,
+            "chars": 700,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.68
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 84,
+            "chars": 326,
+            "exact": 2,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.25766871165644173
+          },
+          "formula": {
+            "n": 16,
+            "edits": 285,
+            "chars": 427,
+            "exact": 2,
+            "changed": 9,
+            "better": 9,
+            "worse": 0,
+            "cer": 0.667447306791569
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 201,
+            "chars": 356,
+            "exact": 0,
+            "changed": 3,
+            "better": 3,
+            "worse": 0,
+            "cer": 0.5646067415730337
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 119,
+            "chars": 542,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.21955719557195572
+          },
+          "formula": {
+            "n": 5,
+            "edits": 298,
+            "chars": 190,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 1.568421052631579
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 38,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3877551020408163
+          }
+        }
+      },
+      "weights_bytes": 2356454848,
+      "peak_rss_bytes": 2652930048,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 227,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24382384532760473
+          },
+          "formula": {
+            "n": 38,
+            "edits": 1051,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.887668918918919
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 730,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.6325823223570191
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 227,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24382384532760473
+          },
+          "formula": {
+            "n": 38,
+            "edits": 994,
+            "chars": 1184,
+            "exact": 4,
+            "changed": 24,
+            "better": 24,
+            "worse": 0,
+            "cer": 0.839527027027027
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 715,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 5,
+            "better": 5,
+            "worse": 0,
+            "cer": 0.6195840554592721
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.41025920800166205,
+        "ttft_p95_s": 0.42071050000959076,
+        "total_median_s": 0.5085569999937434,
+        "total_p95_s": 0.6545070419961121,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1357,
+        "decode_s": 11.18192,
+        "decode_tps": 121.35661854135962,
+        "output_tokens": 1458
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.4096521460014628,
+          "ttft_p95_s": 0.42123308300506324,
+          "total_median_s": 0.5089000000007218,
+          "total_p95_s": 0.6299238750070799,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 223,
+          "decode_s": 1.84485,
+          "decode_tps": 120.8770360733935,
+          "output_tokens": 241
+        },
+        "repeat": {
+          "ttft_median_s": 0.41856108349747956,
+          "ttft_p95_s": 0.42298699999810196,
+          "total_median_s": 0.5166613124893047,
+          "total_p95_s": 0.6385604999959469,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 223,
+          "decode_s": 1.8389000000000002,
+          "decode_tps": 121.26814943716352,
+          "output_tokens": 241
+        }
+      }
+    },
+    "fp16": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 24,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.38095238095238093
+          },
+          "formula": {
+            "n": 17,
+            "edits": 365,
+            "chars": 567,
+            "exact": 2,
+            "changed": 13,
+            "better": 13,
+            "worse": 0,
+            "cer": 0.6437389770723104
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 476,
+            "chars": 700,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.68
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 84,
+            "chars": 326,
+            "exact": 2,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.25766871165644173
+          },
+          "formula": {
+            "n": 16,
+            "edits": 287,
+            "chars": 427,
+            "exact": 2,
+            "changed": 10,
+            "better": 10,
+            "worse": 0,
+            "cer": 0.6721311475409836
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 172,
+            "chars": 356,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 0.48314606741573035
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 120,
+            "chars": 542,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.22140221402214022
+          },
+          "formula": {
+            "n": 5,
+            "edits": 238,
+            "chars": 190,
+            "exact": 0,
+            "changed": 2,
+            "better": 2,
+            "worse": 0,
+            "cer": 1.2526315789473683
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 38,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3877551020408163
+          }
+        }
+      },
+      "weights_bytes": 4425323968,
+      "peak_rss_bytes": 4754685952,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 228,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24489795918367346
+          },
+          "formula": {
+            "n": 38,
+            "edits": 960,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.8108108108108109
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 696,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.6031195840554593
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 228,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.24489795918367346
+          },
+          "formula": {
+            "n": 38,
+            "edits": 890,
+            "chars": 1184,
+            "exact": 4,
+            "changed": 25,
+            "better": 25,
+            "worse": 0,
+            "cer": 0.7516891891891891
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 686,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 4,
+            "better": 4,
+            "worse": 0,
+            "cer": 0.5944540727902946
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.39793383301002905,
+        "ttft_p95_s": 0.4011129999998957,
+        "total_median_s": 0.5619564579974394,
+        "total_p95_s": 0.7669926249946002,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1316,
+        "decode_s": 18.04526,
+        "decode_tps": 72.92773836453452,
+        "output_tokens": 1417
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.39795312500791624,
+          "ttft_p95_s": 0.40228233399102464,
+          "total_median_s": 0.5636958749964833,
+          "total_p95_s": 0.7669926249946002,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 224,
+          "decode_s": 3.07682,
+          "decode_tps": 72.80243888170253,
+          "output_tokens": 242
+        },
+        "repeat": {
+          "ttft_median_s": 0.4031537715054583,
+          "ttft_p95_s": 0.4206277079938445,
+          "total_median_s": 0.5803614379983628,
+          "total_p95_s": 0.7790698329918087,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 224,
+          "decode_s": 3.13958,
+          "decode_tps": 71.34712286356773,
+          "output_tokens": 242
+        }
+      }
+    }
+  },
+  "dev_decisions": {}
+}

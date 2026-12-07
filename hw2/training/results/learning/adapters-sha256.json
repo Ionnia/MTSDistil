@@ -1,0 +1,74 @@
+{
+  "full-ce/adapter-epoch1/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "d03e5d2383178f881774cb8959e8678c2a2f538bd2ecff0856bbc8b6e2eb577e"
+  },
+  "full-ce/adapter-epoch1/adapter_model.safetensors": {
+    "bytes": 9625768,
+    "sha256": "bb4a51d87e8fd1ea6e6637d6a1ffeba1ad55f51a207ff1012f3ed450fc0834da"
+  },
+  "full-ce/adapter-epoch2/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "d03e5d2383178f881774cb8959e8678c2a2f538bd2ecff0856bbc8b6e2eb577e"
+  },
+  "full-ce/adapter-epoch2/adapter_model.safetensors": {
+    "bytes": 9625768,
+    "sha256": "d2707c1dff10c557344795ff8aec2dce09ada72393e012cee25d22c3707957ea"
+  },
+  "full-ce/adapter-epoch3/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "d03e5d2383178f881774cb8959e8678c2a2f538bd2ecff0856bbc8b6e2eb577e"
+  },
+  "full-ce/adapter-epoch3/adapter_model.safetensors": {
+    "bytes": 9625768,
+    "sha256": "f798c777180d8eb1aacc521f0bce8e1a2284d1a5daca8a228629fb7d439233bb"
+  },
+  "pruned-ce/adapter-epoch1/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "e6acb879f36cabe23ed7f666eddea1ac16aec4f9d7366bb27749200fa5c32820"
+  },
+  "pruned-ce/adapter-epoch1/adapter_model.safetensors": {
+    "bytes": 8969360,
+    "sha256": "9febc252ee17bcc67f492b49a5882c91afbc55dc06debea17d9ffcd414708db2"
+  },
+  "pruned-ce/adapter-epoch2/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "e6acb879f36cabe23ed7f666eddea1ac16aec4f9d7366bb27749200fa5c32820"
+  },
+  "pruned-ce/adapter-epoch2/adapter_model.safetensors": {
+    "bytes": 8969360,
+    "sha256": "1531d1c0a1f2ac54071573272ae122fd434c35cbe686a572c1e3d0dc29260d25"
+  },
+  "pruned-ce/adapter-epoch3/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "e6acb879f36cabe23ed7f666eddea1ac16aec4f9d7366bb27749200fa5c32820"
+  },
+  "pruned-ce/adapter-epoch3/adapter_model.safetensors": {
+    "bytes": 8969360,
+    "sha256": "2e604c3e6e2945b0b3fc604a6622a2b320d13fbe832f04cd5741ffe571e14c4e"
+  },
+  "pruned-kd/adapter-epoch1/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "cbbd2f2bccc3e266c36f77cb73920746354eb8304127988d0648dc3385698fe1"
+  },
+  "pruned-kd/adapter-epoch1/adapter_model.safetensors": {
+    "bytes": 8969360,
+    "sha256": "0c6a568b84b6ff8a9f6e254c0690a88d49141bb2fd109b8980f88f8a48a30c61"
+  },
+  "pruned-kd/adapter-epoch2/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "cbbd2f2bccc3e266c36f77cb73920746354eb8304127988d0648dc3385698fe1"
+  },
+  "pruned-kd/adapter-epoch2/adapter_model.safetensors": {
+    "bytes": 8969360,
+    "sha256": "8a94487b30c9dac5882b92fa47a3a2a5e83b36036929bf6fce8a0dff9e82dd52"
+  },
+  "pruned-kd/adapter-epoch3/adapter_config.json": {
+    "bytes": 993,
+    "sha256": "cbbd2f2bccc3e266c36f77cb73920746354eb8304127988d0648dc3385698fe1"
+  },
+  "pruned-kd/adapter-epoch3/adapter_model.safetensors": {
+    "bytes": 8969360,
+    "sha256": "43087e9e78e3c1435ea7cf5d68687d513f7aaffbbc6add05b782963a4bede67e"
+  }
+}

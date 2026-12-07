@@ -1,0 +1,28 @@
+{
+  "resolution": {
+    "candidate": "128-off",
+    "baseline": "225-off",
+    "tests": {
+      "formula": true,
+      "text": false,
+      "mixed": true,
+      "faster": true,
+      "faster_repeat": true
+    },
+    "selected": "225-off"
+  },
+  "cache": {
+    "candidate": "225-on",
+    "baseline": "225-off",
+    "tests": {
+      "formula": true,
+      "text": true,
+      "mixed": true,
+      "faster": true,
+      "faster_repeat": true,
+      "identical": true
+    },
+    "selected": "225-on"
+  },
+  "selected": "225-on"
+}

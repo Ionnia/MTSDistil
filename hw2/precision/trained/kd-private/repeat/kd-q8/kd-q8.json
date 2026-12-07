@@ -1,0 +1,19 @@
+{
+  "config": "kd-q8",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 2272625824,
+  "server_peak_rss_bytes": 2562834432,
+  "requests": 18,
+  "median_first_s": 0.39854474998719525,
+  "median_total_s": 0.5024701670045033,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.275,
+  "text_scored": 6,
+  "formula_scored": 6,
+  "formula_exact": 0
+}

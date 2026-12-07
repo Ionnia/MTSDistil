@@ -1,0 +1,59 @@
+{
+  "mode": "scale12k",
+  "teacher_forced_token": 42,
+  "raw_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Transcribe.<|im_end|>\n<|im_start|>assistant\n",
+  "source_png": "mw-004970a2ad0fcb27.png",
+  "source_sha256": "98b2d2abe15fd68ed9f83f62d928f2a45f56617687c59e127aef47cac22f03a2",
+  "padded_sha256": "0d7a9fc74a6432963ded238d6dd1170eb25e58202f2afa625d6eced227aa8c1f",
+  "padded_pixels_sha256": "1726b8ca9612787a52e6ff1e536e3bb61257faa0076b74daf374197c5de93138",
+  "shape": {
+    "vision": [
+      225,
+      1536
+    ],
+    "prefill": [
+      151936
+    ],
+    "cached_step": [
+      151936
+    ],
+    "input_ids": [
+      238
+    ],
+    "grid_thw": [
+      3
+    ],
+    "forced_token": [
+      1
+    ]
+  },
+  "device": "Tesla T4",
+  "revision": "1860c46f12b7449d0f5b426a7474ab715342bc65",
+  "selected": {
+    "name": "full-ce-12k",
+    "epoch": 2,
+    "step": 500,
+    "guarded": true,
+    "passed": true,
+    "formula_exact": 49,
+    "formula_cer": 0.20538555691554466,
+    "text_cer": 0.08024844720496895,
+    "mixed_cer": 0.1719922536916001
+  },
+  "sha256": "978464b431273bdc903e526bded8743878640be9968dcf7e81f6d9ecb9003c55",
+  "adapter_sha256": "88c90bc6900da6291d33637660cee49c87242eba02c2c1de775a9da3955e63e7",
+  "fp16_merge": {
+    "vision": {
+      "max_abs": 8.509765625,
+      "argmax_same": false
+    },
+    "prefill": {
+      "max_abs": 0.0703125,
+      "argmax_same": true
+    },
+    "cached_step": {
+      "max_abs": 0.06640625,
+      "argmax_same": true
+    }
+  }
+}

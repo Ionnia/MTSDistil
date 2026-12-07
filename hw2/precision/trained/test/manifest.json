@@ -1,0 +1,457 @@
+{
+  "runtime": "b13083",
+  "runtime_sha256": "4f93ed7028b726f0df2db407d81621d939c7afff92625abd48ae1bba8f74bed6",
+  "prompt": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений.",
+  "macOS": "27.2.1",
+  "chip": "Apple M4 Pro",
+  "python": "3.12.11",
+  "pillow": "12.2.0",
+  "max_tokens": 128,
+  "seed": 42,
+  "pairs": {
+    "fp16": [
+      "f16",
+      "f16"
+    ],
+    "q8": [
+      "Q8_0",
+      "Q8_0"
+    ],
+    "q8-f16": [
+      "Q8_0",
+      "f16"
+    ],
+    "f16-q8": [
+      "f16",
+      "Q8_0"
+    ],
+    "q4-f16": [
+      "Q4_K_M",
+      "f16"
+    ],
+    "q4-q8": [
+      "Q4_K_M",
+      "Q8_0"
+    ],
+    "q5-q8": [
+      "Q5_K_M",
+      "Q8_0"
+    ],
+    "bare-q4": [
+      "Q4_K_M",
+      "Q8_0-cal-v28"
+    ],
+    "bare-q8": [
+      "Q8_0",
+      "Q8_0-cal-v28"
+    ],
+    "kd-f16": [
+      "f16-trained-v28",
+      "f16-trained-v28"
+    ],
+    "kd-q8": [
+      "Q8_0-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "kd-q4": [
+      "Q4_K_M-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "kd-q5": [
+      "Q5_K_M-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "ce-f16": [
+      "f16-trained-full",
+      "f16-trained-full"
+    ],
+    "ce-q8": [
+      "Q8_0-trained-full",
+      "Q8_0-trained-full"
+    ],
+    "ce-q4": [
+      "Q4_K_M-trained-full",
+      "Q8_0-trained-full"
+    ],
+    "ce-q5": [
+      "Q5_K_M-trained-full",
+      "Q8_0-trained-full"
+    ]
+  },
+  "image_tokens": 225,
+  "base_manifest_sha256": "915fb1bafbae62b76794e8d9d1954d7c0735b815657176ecd37b24f37fe5e81d",
+  "models": {
+    "Qwen2-VL-2B-Instruct-Q4_K_M-trained-v28.gguf": {
+      "bytes": 986046528,
+      "sha256": "0b65f2b020064bfbe4e14a159c8426891febdf918bbbcd60375cfd637d20e8ff"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 1646571488,
+      "sha256": "b69ad8c2836088623c7ae03edf2bcd6ab7e567b7cafcf045e4d8d550127e4456"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 1646571072,
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+    },
+    "Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 3093667808,
+      "sha256": "ec8b6dc5fd686f12b7d74850561f74b779db67424e477403fc043b98a0f40752"
+    },
+    "Qwen2-VL-2B-Instruct-f16-trained-full.gguf": {
+      "bytes": 3093667392,
+      "sha256": "f42f7276a5cd1d5112c397c90d7cb92c2c389d4719f4c43fa17fd767aee4ff0b"
+    },
+    "Qwen2-VL-2B-Instruct-f16-trained-v28.gguf": {
+      "bytes": 3093667392,
+      "sha256": "8decc5225213d6e11c2cb3742abfe677234e88ec9ad1cbbf9d9cc0ccb04be659"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 709883360,
+      "sha256": "8a0e774bbcccedf7c0f27905a8197035a37647e762c18d76bf690b0227b1eff7"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-cal-v28.gguf": {
+      "bytes": 626055136,
+      "sha256": "d4b831493af41a270fd421c676e3d36abf1f7b4d9483c6e66216aa1c052551af"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 709882944,
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+      "bytes": 626054752,
+      "sha256": "cc65f450476df313ba0914f6364518d53b5b2878366c64f0919cd7d308493d06"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 1331656160,
+      "sha256": "ecb20cabcdd8dbc277de06bd6eb980aeb2adfaaba9f199a434e328d205675d03"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16-trained-full.gguf": {
+      "bytes": 1331655744,
+      "sha256": "171d67dc0abc68d3dbcae314e6bd9011d59a32d3052551ec2970e5d2d1ecb583"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16-trained-v28.gguf": {
+      "bytes": 1174099552,
+      "sha256": "3c3e251037a35a7cee4d201548f5186471ce3b1323890bf03b7b5b873651d56c"
+    }
+  },
+  "public_dev_sha256": null,
+  "blocks": {
+    "first": {
+      "images": [
+        "mw-000a4e8ca49c5a1c",
+        "mw-0017bb5822bcba69",
+        "mw-00386113d577085b",
+        "mw-004c9413be3ff1be",
+        "mw-0052b8e13b5f4a36",
+        "mw-006badbfc63bbd21",
+        "mw-0083f66ddd05c46c",
+        "mw-00915f0ffe17930e",
+        "mw-009fb93aab47d6f5",
+        "mw-00ba90fe7f71d8c6",
+        "mw-00d4fc6636cbf2d9",
+        "mw-00eaf4f2d3d20bb1",
+        "ru-2807-4",
+        "ru-2807-6",
+        "ru-2907-5",
+        "ru-2865-1",
+        "ru-2865-3",
+        "ru-2908-2",
+        "ru-2825-1",
+        "ru-2825-3",
+        "ru-2805-2",
+        "ru-2904-1",
+        "ru-2904-3",
+        "ru-2482-3"
+      ],
+      "configs": [
+        "fp16",
+        "q8",
+        "bare-q8",
+        "kd-f16",
+        "ce-f16",
+        "kd-q4",
+        "ce-q8"
+      ]
+    },
+    "second": {
+      "images": [
+        "mw-001083e26028da36",
+        "mw-002ae6d5dd4173e4",
+        "mw-003ca9082c7047d3",
+        "mw-004fc8d3f626f1d9",
+        "mw-00692074bbc0f678",
+        "mw-0082d4aa943b9f8c",
+        "mw-0090db2a639b5c98",
+        "mw-009d124a50399bba",
+        "mw-00ad7566b9f1d872",
+        "mw-00c46c9b07b39bb7",
+        "mw-00db5331b85f4d47",
+        "mw-00fcddfee1ebfee6",
+        "ru-2807-5",
+        "ru-2907-3",
+        "ru-2907-7",
+        "ru-2865-2",
+        "ru-2908-1",
+        "ru-2908-3",
+        "ru-2825-2",
+        "ru-2805-1",
+        "ru-2805-3",
+        "ru-2904-2",
+        "ru-2482-2",
+        "ru-2482-4"
+      ],
+      "configs": [
+        "ce-q8",
+        "kd-q4",
+        "ce-f16",
+        "kd-f16",
+        "bare-q8",
+        "q8",
+        "fp16"
+      ]
+    }
+  },
+  "samples": {
+    "ru-2807-4": {
+      "image_sha256": "97f7ee8d819cdbd64d349a0073e3a5823d8dfe872c462330e281eabb8517d317",
+      "reference": "риком этот плавающий остров соединён лищным мостом- ав-",
+      "group": "text"
+    },
+    "ru-2807-5": {
+      "image_sha256": "3d7efa7a6ba624586d848efae0cb18fb4de53f0387a751b08fcc15fa55454309",
+      "reference": "шими бухтами и даже причалами для кораблей. С мате-",
+      "group": "text"
+    },
+    "ru-2807-6": {
+      "image_sha256": "7a5dc86464355bfb8b36c821d8be9ceee9b73b49fe89b491078652e33c1fe9a4",
+      "reference": "с прекрасными пляжами и зелёными островками, неболь-",
+      "group": "text"
+    },
+    "ru-2907-3": {
+      "image_sha256": "b3cfdf3c52f74e66a8cbfb588a46257e85deea54a2dbb1056cedd03daf10efe6",
+      "reference": "Ключ, грач, товарищ, плющ- сущетсви-",
+      "group": "text"
+    },
+    "ru-2907-5": {
+      "image_sha256": "48e4aa281ab6114f46075bc840b605300dae04cfca1488074835a10b2bb57ffb",
+      "reference": "умножь, замажь, не тревожьтесь, спрячьтесь.",
+      "group": "text"
+    },
+    "ru-2907-7": {
+      "image_sha256": "d7989d7026252baa8fda467a78707a6beb9e9d308fc5219541e271cc280d0ed1",
+      "reference": "Глаголы в форме 2л. пов. накл.: обеспечьте",
+      "group": "text"
+    },
+    "ru-2865-1": {
+      "image_sha256": "7857121401b1e6450810be4fafe8367481d38f499b35fe10e0e58630ce71b726",
+      "reference": "нитка зацепилась за сук.",
+      "group": "text"
+    },
+    "ru-2865-2": {
+      "image_sha256": "22cf60ff8f848504ed192eb1f9fd616106923ae45ca76aa50e180c57d7181a2c",
+      "reference": "чьи. Кругом молодая травка",
+      "group": "text"
+    },
+    "ru-2865-3": {
+      "image_sha256": "a17d068b242c49eb7eef27258da8799115e1faa858ded4f6630ae7b4ef662bcb",
+      "reference": "лась петля. Однажды эта",
+      "group": "text"
+    },
+    "ru-2908-1": {
+      "image_sha256": "8edbe2e0581a7666c9fffdeb131e74f321fda1a53c4dd097536baaa536ad4a0a",
+      "reference": "тизанами участвовал Коля Зайков.",
+      "group": "text"
+    },
+    "ru-2908-2": {
+      "image_sha256": "7e21f75b63f7ca2f0e94b883a4d31030c599668d06df0334b74046170f61ae9e",
+      "reference": "Нарисуй теперь то, что увидел.",
+      "group": "text"
+    },
+    "ru-2908-3": {
+      "image_sha256": "8cf3a75cfe98111c4694190493755f7895c846f1fddec03fd20077fe1fc35ddb",
+      "reference": "Во многих сражениях вместе с пар-",
+      "group": "text"
+    },
+    "ru-2825-1": {
+      "image_sha256": "2be238faccbd2dad7b093ef1168dd68cfe916da2a4f4fc48f4b5aabca1ffbd4a",
+      "reference": "и наказание\", в котором главный герой, проверяя свою теорию, совершает убийство.",
+      "group": "text"
+    },
+    "ru-2825-2": {
+      "image_sha256": "9115e991f41794d12b5b64416161bdbb4ec6ddecf9f95d7649a85b8a2380418b",
+      "reference": "В качестве аргумента я могу привести роман Ф. М. Достоевского \"Преступление",
+      "group": "text"
+    },
+    "ru-2825-3": {
+      "image_sha256": "ed073cf09b94239bf0732c7c94dfa3fb1f8c74aed6dbe137ce9c69f959bff72d",
+      "reference": "зачастую человек, который хочет возвыситься, падает морально.",
+      "group": "text"
+    },
+    "ru-2805-1": {
+      "image_sha256": "618690a85e51936df1c29aff93ed6796a1b65c67e1ad3b04b46a4571e2abdb24",
+      "reference": "ло пестрит цветами: скромными синими колокольчиками, белы-",
+      "group": "text"
+    },
+    "ru-2805-2": {
+      "image_sha256": "58e8e266eaeea2a9dff81177650cc5dbd2f1f710abe67bd90f5f549deafdaa9e",
+      "reference": "Всматриваясь в полотно, написанное рукой боль-",
+      "group": "text"
+    },
+    "ru-2805-3": {
+      "image_sha256": "2143bf9bf7524c922e4cdfb1253adfc8c08dd22f737f1ef45a0e4dc1668ff4be",
+      "reference": "разноцветными огнями, бриллианты крупной росы. Степь весе-",
+      "group": "text"
+    },
+    "ru-2904-1": {
+      "image_sha256": "9655724e2da48119e4ebf49cb55cdce1c7bd583278869d150aaab9cae68b6e08",
+      "reference": "нечем помочь. Лучше поберечься, чем об-",
+      "group": "text"
+    },
+    "ru-2904-2": {
+      "image_sha256": "98e89eea3109bec0f96252f5ec99c058b70369ba0a046855a2fbd37a1a684aed",
+      "reference": "прямиком. Кто не слушает советов, тому",
+      "group": "text"
+    },
+    "ru-2904-3": {
+      "image_sha256": "45ff0cb2e86df05e7016b0770e8a3c7f7a278ae3600b5116c084a88e364889a3",
+      "reference": "Не говори обиняком, режь правду",
+      "group": "text"
+    },
+    "ru-2482-2": {
+      "image_sha256": "c249b34c6505fd812a6cb5a269ab9414d61b6042815b0e2865de081ebf19c0e8",
+      "reference": "Невеста- жслово общего рода",
+      "group": "text"
+    },
+    "ru-2482-3": {
+      "image_sha256": "504ade94473811a48620903386e4fed769f5da245bf36ea579b7276194674935",
+      "reference": "5. Я предпочитаю игры, например: головоломки,",
+      "group": "text"
+    },
+    "ru-2482-4": {
+      "image_sha256": "514381b502fa7016376ab2dc9b4950d96cf98f9451cea4095cb95a48018e3239",
+      "reference": "4. Каждый день я смотрю губка-боб.",
+      "group": "text"
+    },
+    "mw-000a4e8ca49c5a1c": {
+      "image_sha256": "969ff55b9959b6edc8fec732703c5538b9d72a484c9add286444c447175cacc6",
+      "reference": "$(x-y)/sqrt(2)$",
+      "group": "formula"
+    },
+    "mw-001083e26028da36": {
+      "image_sha256": "a6422709fdca55d06cb52e2e49fe35996a5a649c4258299db91f38c44206c73d",
+      "reference": "$\\nabla I=(I_{x},I_{y})$",
+      "group": "formula"
+    },
+    "mw-0017bb5822bcba69": {
+      "image_sha256": "0db9cafae08875357bdbb772a69e9dbca5c3f0e2a5ee4f001e392d967d0000eb",
+      "reference": "$P=P(C(Z))$",
+      "group": "formula"
+    },
+    "mw-002ae6d5dd4173e4": {
+      "image_sha256": "d8a42a667e560a6a84467356c27439cbf1b75dddb4f6c6dced4513b12089654e",
+      "reference": "$x_{1}-x_{2}+x_{0}=0$",
+      "group": "formula"
+    },
+    "mw-00386113d577085b": {
+      "image_sha256": "f820156bca09100e4d463765600db64cebf086eebe45d2470029b8f94b7a36bd",
+      "reference": "$\\langle a_{0},a_{1},...\\rangle\\in R^{\\omega}$",
+      "group": "formula"
+    },
+    "mw-003ca9082c7047d3": {
+      "image_sha256": "0b8f820f1deacf08566618de9f26ce38818e18de83662122e42edaf675343491",
+      "reference": "$\\partial_{i}f=\\frac{\\partial f}{\\partial\\xi^{i}}:=\\frac{\\partial\\overline{f}}{\\partial\\xi^{i}}$",
+      "group": "formula"
+    },
+    "mw-004c9413be3ff1be": {
+      "image_sha256": "6182a1d6dda80b5cbc03e05885d6df8348c6b6a8df62ca093f084b6e4e5d5c97",
+      "reference": "$\\langle A\\rangle_{\\psi}=||A\\psi||^{2}$",
+      "group": "formula"
+    },
+    "mw-004fc8d3f626f1d9": {
+      "image_sha256": "7043c5e60eab2b371297821724ce6c38465af060971df3a6f40b3b5001f476a9",
+      "reference": "$\\delta_{j,j_{1}}\\delta_{m,m_{1}}$",
+      "group": "formula"
+    },
+    "mw-0052b8e13b5f4a36": {
+      "image_sha256": "958a40c17f671e9d116f059ddb75ed83cf5554c1b5af16060ec383b278ed49e6",
+      "reference": "$w(\\neg\\theta)=F_{\\neg}(w(\\theta))$",
+      "group": "formula"
+    },
+    "mw-00692074bbc0f678": {
+      "image_sha256": "be9ce5a453fda32a5dd40c5a58551c09d947a47502d438988ca1c04039b3cbeb",
+      "reference": "$t\\longrightarrow F(t,t_{0},x)$",
+      "group": "formula"
+    },
+    "mw-006badbfc63bbd21": {
+      "image_sha256": "29cdc1973eaf1b20e3de50d075d8c591cbec92051c3d261611889d278eacf8da",
+      "reference": "$p=(p_{x},p_{y},p_{z})$",
+      "group": "formula"
+    },
+    "mw-0082d4aa943b9f8c": {
+      "image_sha256": "e31514b58322d951b1d28709000e3b8be669dd5be7a089b4d32a17ba82c957ec",
+      "reference": "$|\\frac{d^{2}y}{dx^{2}}|\\approx\\frac{1}{R}$",
+      "group": "formula"
+    },
+    "mw-0083f66ddd05c46c": {
+      "image_sha256": "895c155e5776a0933eaea26af015205e20102cf477f8053af7e39b7263217964",
+      "reference": "$m_{i,j}=x^{i}\\cdot x^{j}$",
+      "group": "formula"
+    },
+    "mw-0090db2a639b5c98": {
+      "image_sha256": "2b6648094c06a55edffd919d55eaf69124d5ffef3dacea4a87e873455af48bbb",
+      "reference": "$S_{ijk}\\rightarrow S_{ij}(\\omega_{k})$",
+      "group": "formula"
+    },
+    "mw-00915f0ffe17930e": {
+      "image_sha256": "b92ebb5c3c3a3be9acee586a45d6ae5908756c90c605111a286c5336cb9aa0db",
+      "reference": "$(g^{a}modp,g,p)$",
+      "group": "formula"
+    },
+    "mw-009d124a50399bba": {
+      "image_sha256": "7807a86028455b6e75383e53d2332cf62928d18cc991dfe8d4a106e43aeba8cf",
+      "reference": "$J_{i}=\\sum_{j}L_{ij}\\frac{\\partial F_{j}}{\\partial x_{j}}$",
+      "group": "formula"
+    },
+    "mw-009fb93aab47d6f5": {
+      "image_sha256": "808864fa3cf26792e46358a7d6c925b9c75af1ed75940ae8e88d4a32333163d4",
+      "reference": "$\\{f_{X}(\\cdot;\\theta)|\\theta\\in\\Theta\\}$",
+      "group": "formula"
+    },
+    "mw-00ad7566b9f1d872": {
+      "image_sha256": "f2459c195ca2f80ef2effb2ed07ca762e888733151ec54078ad6e40049352f41",
+      "reference": "$\\dot{x}(t)=f(x(t))$",
+      "group": "formula"
+    },
+    "mw-00ba90fe7f71d8c6": {
+      "image_sha256": "67e5ebf3522a835b5d34f8b567343b0e5fda5359eca835a7b16845445ee9f4d2",
+      "reference": "$\\Omega((logn)/n^{2})$",
+      "group": "formula"
+    },
+    "mw-00c46c9b07b39bb7": {
+      "image_sha256": "aa755dc155602e7bf9bab9476cd54f3cfd4059698b01397cf43500d0467cbc1a",
+      "reference": "$l_{n}=kl_{n}\\cdot\\frac{b_{n}}{b_{a}}\\cdot\\frac{s_{n}}{s_{a}}$",
+      "group": "formula"
+    },
+    "mw-00d4fc6636cbf2d9": {
+      "image_sha256": "b8503d75153712f58da8a83c822dde9b08738c80d60f574b67be73548ba43759",
+      "reference": "$\\tilde{g}_{n}=[\\begin{matrix}g_{n}\\\\ \\gamma_{n}\\end{matrix}]$",
+      "group": "formula"
+    },
+    "mw-00db5331b85f4d47": {
+      "image_sha256": "17c7552384ba75aa93aa297ea9d0468b54dd300c2ae86ff8a6939035d8512e4d",
+      "reference": "$N=|V|$",
+      "group": "formula"
+    },
+    "mw-00eaf4f2d3d20bb1": {
+      "image_sha256": "fef9a2d6008e76aeda876832351364417fc2023fe043c53b212251dbcb31038c",
+      "reference": "$B=ln(-b)$",
+      "group": "formula"
+    },
+    "mw-00fcddfee1ebfee6": {
+      "image_sha256": "1777de6fdc221ffdb0a56aa3559e50c2c4f1de89849b2e653b4411987fd47b7b",
+      "reference": "$2sin(x/2)$",
+      "group": "formula"
+    }
+  },
+  "public_test_sha256": "6d3c5e7ea54752f9034080d13830550390d223c24de3f19e4b6dee92792ada7e"
+}

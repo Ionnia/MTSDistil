@@ -1,0 +1,1 @@
+{"gpu": "name, memory.total [MiB], driver_version\nTesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04\n", "torch": "2.11.0+cu130", "cuda": "13.0", "python": "3.13.16", "timestamp": 1797014754.4759655}

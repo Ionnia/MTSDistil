@@ -1,0 +1,19 @@
+{
+  "config": "bare-q4",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 1612102080,
+  "server_peak_rss_bytes": 1890123776,
+  "requests": 36,
+  "median_first_s": 0.3901898124895524,
+  "median_total_s": 0.49768997900537215,
+  "empty_outputs": 0,
+  "truncated": 3,
+  "text_cer": 4.322314049586777,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0
+}

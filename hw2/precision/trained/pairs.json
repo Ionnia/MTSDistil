@@ -1,0 +1,12 @@
+{
+  "bare-q4": ["Q4_K_M", "Q8_0-cal-v28"],
+  "bare-q8": ["Q8_0", "Q8_0-cal-v28"],
+  "kd-f16": ["f16-trained-v28", "f16-trained-v28"],
+  "kd-q8": ["Q8_0-trained-v28", "Q8_0-trained-v28"],
+  "kd-q4": ["Q4_K_M-trained-v28", "Q8_0-trained-v28"],
+  "kd-q5": ["Q5_K_M-trained-v28", "Q8_0-trained-v28"],
+  "ce-f16": ["f16-trained-full", "f16-trained-full"],
+  "ce-q8": ["Q8_0-trained-full", "Q8_0-trained-full"],
+  "ce-q4": ["Q4_K_M-trained-full", "Q8_0-trained-full"],
+  "ce-q5": ["Q5_K_M-trained-full", "Q8_0-trained-full"]
+}

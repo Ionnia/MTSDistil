@@ -1,0 +1,89 @@
+VERIFIED a93f48d690e728656fb6093184e36f00b9c2fd0e808a168c47eac36c4bc17570 /kaggle/input/notebooks/ionnia/mtsdistil-ocr-learn-20261211/metrics/full-ce/adapter-epoch3 []
+DEVICES ['Tesla T4, 15360 MiB, 580.178.04', 'Tesla T4, 15360 MiB, 580.178.04']
+PARAMETERS VERIFIED ['fb36150438672173a924db24fb6f9155d9ffb44e75c4f38f7eb45a0b8be0b3ee', 'fb36150438672173a924db24fb6f9155d9ffb44e75c4f38f7eb45a0b8be0b3ee'] CE 0.9225009083747864 0.9225064516067505
+SCORED dev-0 {'text': Counter({'chars': 4025, 'edits': 359, 'raw_edits': 359, 'n': 152, 'exact': 53, 'raw_exact': 53, 'cer': 0.08919254658385094}), 'formula': Counter({'chars': 4085, 'edits': 1193, 'raw_edits': 1193, 'n': 152, 'exact': 40, 'raw_exact': 40, 'cer': 0.2920440636474908}), 'mixed': Counter({'chars': 8262, 'edits': 1756, 'raw_edits': 1756, 'n': 152, 'exact': 17, 'raw_exact': 17, 'cer': 0.21253933672234326})} 89.1
+STEP 1 weighted CE 0.492 sec 5.56 max GB 5.3
+STEP 2 weighted CE 0.756 sec 5.171 max GB 5.3
+STEP 3 weighted CE 0.2368 sec 5.013 max GB 5.3
+STEP 10 weighted CE 0.7601 sec 4.962 max GB 5.3
+STEP 20 weighted CE 0.3449 sec 5.096 max GB 5.3
+STEP 30 weighted CE 0.3626 sec 5.026 max GB 5.3
+STEP 40 weighted CE 0.3966 sec 4.938 max GB 5.3
+STEP 50 weighted CE 0.4747 sec 5.058 max GB 5.3
+STEP 60 weighted CE 0.4529 sec 4.995 max GB 5.3
+STEP 70 weighted CE 0.6459 sec 5.03 max GB 5.3
+STEP 80 weighted CE 0.4724 sec 4.948 max GB 5.3
+STEP 90 weighted CE 0.6183 sec 4.96 max GB 5.3
+STEP 100 weighted CE 0.2927 sec 4.99 max GB 5.3
+STEP 110 weighted CE 0.4414 sec 4.944 max GB 5.3
+STEP 120 weighted CE 0.2895 sec 4.951 max GB 5.3
+STEP 130 weighted CE 0.5367 sec 4.926 max GB 5.3
+STEP 140 weighted CE 0.3151 sec 4.964 max GB 5.3
+STEP 150 weighted CE 0.3759 sec 4.965 max GB 5.3
+STEP 160 weighted CE 0.3984 sec 5.127 max GB 5.3
+STEP 170 weighted CE 0.4541 sec 4.928 max GB 5.3
+STEP 180 weighted CE 0.3936 sec 4.954 max GB 5.3
+STEP 190 weighted CE 0.5251 sec 4.966 max GB 5.3
+STEP 200 weighted CE 0.59 sec 5.007 max GB 5.3
+STEP 210 weighted CE 0.4207 sec 5.107 max GB 5.3
+STEP 220 weighted CE 0.4868 sec 4.959 max GB 5.3
+STEP 230 weighted CE 0.4093 sec 4.926 max GB 5.3
+STEP 240 weighted CE 0.3925 sec 4.976 max GB 5.3
+STEP 250 weighted CE 0.6049 sec 4.917 max GB 5.3
+SCORED dev-250 {'text': Counter({'chars': 4025, 'edits': 335, 'raw_edits': 335, 'n': 152, 'exact': 62, 'raw_exact': 62, 'cer': 0.08322981366459627}), 'formula': Counter({'chars': 4085, 'edits': 1058, 'raw_edits': 1058, 'n': 152, 'exact': 49, 'raw_exact': 49, 'cer': 0.2589963280293758}), 'mixed': Counter({'chars': 8262, 'edits': 1521, 'raw_edits': 1521, 'n': 152, 'exact': 26, 'raw_exact': 26, 'cer': 0.1840958605664488})} 91.5
+STEP 260 weighted CE 0.4212 sec 4.941 max GB 5.34
+STEP 270 weighted CE 0.4422 sec 4.88 max GB 5.34
+STEP 280 weighted CE 0.5397 sec 5.092 max GB 5.34
+STEP 290 weighted CE 0.2298 sec 4.995 max GB 5.34
+STEP 300 weighted CE 0.6075 sec 4.943 max GB 5.34
+STEP 310 weighted CE 0.2099 sec 4.948 max GB 5.34
+STEP 320 weighted CE 0.3532 sec 4.926 max GB 5.34
+STEP 330 weighted CE 0.5116 sec 4.936 max GB 5.34
+STEP 340 weighted CE 0.2689 sec 5.134 max GB 5.34
+STEP 350 weighted CE 0.3369 sec 4.97 max GB 5.34
+STEP 360 weighted CE 0.4895 sec 5.007 max GB 5.34
+STEP 370 weighted CE 0.2376 sec 4.953 max GB 5.34
+STEP 380 weighted CE 0.4024 sec 4.92 max GB 5.34
+STEP 390 weighted CE 0.3014 sec 4.935 max GB 5.34
+STEP 400 weighted CE 0.3568 sec 5.036 max GB 5.34
+STEP 410 weighted CE 0.3919 sec 4.915 max GB 5.34
+STEP 420 weighted CE 0.4279 sec 4.998 max GB 5.34
+STEP 430 weighted CE 0.4325 sec 4.972 max GB 5.34
+STEP 440 weighted CE 0.4237 sec 5.004 max GB 5.34
+STEP 450 weighted CE 0.3669 sec 5.024 max GB 5.34
+STEP 460 weighted CE 0.4327 sec 4.96 max GB 5.34
+STEP 470 weighted CE 0.2971 sec 5.079 max GB 5.34
+STEP 480 weighted CE 0.4077 sec 4.992 max GB 5.34
+STEP 490 weighted CE 0.3633 sec 4.913 max GB 5.34
+STEP 500 weighted CE 0.3974 sec 5.038 max GB 5.34
+SCORED dev-500 {'text': Counter({'chars': 4025, 'edits': 323, 'raw_edits': 323, 'n': 152, 'exact': 64, 'raw_exact': 64, 'cer': 0.08024844720496895}), 'formula': Counter({'chars': 4085, 'edits': 839, 'raw_edits': 839, 'n': 152, 'exact': 49, 'raw_exact': 49, 'cer': 0.20538555691554466}), 'mixed': Counter({'chars': 8262, 'edits': 1421, 'raw_edits': 1421, 'n': 152, 'exact': 25, 'raw_exact': 25, 'cer': 0.1719922536916001})} 87.9
+STEP 510 weighted CE 0.4487 sec 4.954 max GB 5.34
+STEP 520 weighted CE 0.3099 sec 4.916 max GB 5.34
+STEP 530 weighted CE 0.2548 sec 5.004 max GB 5.34
+STEP 540 weighted CE 0.292 sec 4.919 max GB 5.34
+STEP 550 weighted CE 0.3373 sec 5.094 max GB 5.34
+STEP 560 weighted CE 0.2901 sec 4.972 max GB 5.34
+STEP 570 weighted CE 0.3245 sec 4.933 max GB 5.34
+STEP 580 weighted CE 0.4514 sec 5.005 max GB 5.34
+STEP 590 weighted CE 0.3997 sec 4.981 max GB 5.34
+STEP 600 weighted CE 0.4056 sec 5.176 max GB 5.34
+STEP 610 weighted CE 0.3831 sec 5.134 max GB 5.34
+STEP 620 weighted CE 0.3136 sec 5.037 max GB 5.34
+STEP 630 weighted CE 0.3433 sec 4.991 max GB 5.34
+STEP 640 weighted CE 0.3783 sec 4.93 max GB 5.34
+STEP 650 weighted CE 0.2748 sec 5.064 max GB 5.34
+STEP 660 weighted CE 0.3661 sec 4.977 max GB 5.34
+STEP 670 weighted CE 0.3235 sec 4.928 max GB 5.34
+STEP 680 weighted CE 0.3571 sec 4.866 max GB 5.34
+STEP 690 weighted CE 0.309 sec 4.976 max GB 5.34
+STEP 700 weighted CE 0.2976 sec 5.173 max GB 5.34
+STEP 710 weighted CE 0.3148 sec 5.014 max GB 5.34
+STEP 720 weighted CE 0.3587 sec 4.938 max GB 5.34
+STEP 730 weighted CE 0.6276 sec 5.02 max GB 5.34
+STEP 740 weighted CE 0.9091 sec 5.046 max GB 5.34
+STEP 750 weighted CE 0.2588 sec 5.147 max GB 5.34
+SCORED dev-750 {'text': Counter({'chars': 4025, 'edits': 285, 'raw_edits': 285, 'n': 152, 'exact': 69, 'raw_exact': 69, 'cer': 0.07080745341614907}), 'formula': Counter({'chars': 4085, 'edits': 848, 'raw_edits': 848, 'n': 152, 'exact': 49, 'raw_exact': 49, 'cer': 0.20758873929008567}), 'mixed': Counter({'chars': 8262, 'edits': 1424, 'raw_edits': 1424, 'n': 152, 'exact': 25, 'raw_exact': 25, 'cer': 0.17235536189784556})} 87.3
+FROZEN SELECTION {'winner': {'name': 'full-ce-12k', 'epoch': 2, 'step': 500, 'guarded': True, 'passed': True, 'formula_exact': 49, 'formula_cer': 0.20538555691554466, 'text_cer': 0.08024844720496895, 'mixed_cer': 0.1719922536916001}, 'candidates': [{'name': 'full-ce-12k', 'epoch': 0, 'step': 0, 'guarded': True, 'passed': False, 'formula_exact': 40, 'formula_cer': 0.2920440636474908, 'text_cer': 0.08919254658385094, 'mixed_cer': 0.21253933672234326}, {'name': 'full-ce-12k', 'epoch': 1, 'step': 250, 'guarded': True, 'passed': True, 'formula_exact': 49, 'formula_cer': 0.2589963280293758, 'text_cer': 0.08322981366459627, 'mixed_cer': 0.1840958605664488}, {'name': 'full-ce-12k', 'epoch': 2, 'step': 500, 'guarded': True, 'passed': True, 'formula_exact': 49, 'formula_cer': 0.20538555691554466, 'text_cer': 0.08024844720496895, 'mixed_cer': 0.1719922536916001}, {'name': 'full-ce-12k', 'epoch': 3, 'step': 750, 'guarded': True, 'passed': True, 'formula_exact': 49, 'formula_cer': 0.20758873929008567, 'text_cer': 0.07080745341614907, 'mixed_cer': 0.17235536189784556}], 'dev_accepted': True, 'diagnostic_only': False, 'production_accepted': False, 'baseline': 'full-ce/adapter-epoch3', 'dev_splits': ['dev', 'dev-extra']}
+SCORED selected-test {'text': Counter({'chars': 1039, 'edits': 242, 'raw_edits': 242, 'n': 24, 'exact': 5, 'raw_exact': 5, 'cer': 0.2329162656400385}), 'formula': Counter({'chars': 794, 'edits': 135, 'raw_edits': 135, 'n': 24, 'exact': 8, 'raw_exact': 8, 'cer': 0.17002518891687657})} 9.0
+SCORED selected-test-extra {'formula': Counter({'chars': 6918, 'edits': 1737, 'raw_edits': 1737, 'n': 256, 'exact': 97, 'raw_exact': 97, 'cer': 0.2510841283607979})} 47.4
+WORKER STATUS {'devices': ['Tesla T4, 15360 MiB, 580.178.04', 'Tesla T4, 15360 MiB, 580.178.04'], 'start': 1797027369.9231992, 'end': 1797031712.2140117, 'exit_code': 0, 'resumable': True}

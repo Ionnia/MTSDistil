@@ -1,0 +1,19 @@
+{
+  "config": "ce-q4",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 1695929472,
+  "server_peak_rss_bytes": 1988837376,
+  "requests": 48,
+  "median_first_s": 0.5697361664933851,
+  "median_total_s": 0.6708879165089456,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.08899297423887588,
+  "text_scored": 19,
+  "formula_scored": 18,
+  "formula_exact": 0
+}

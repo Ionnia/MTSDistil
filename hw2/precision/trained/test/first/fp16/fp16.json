@@ -1,0 +1,19 @@
+{
+  "config": "fp16",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 4425323968,
+  "server_peak_rss_bytes": 4749639680,
+  "requests": 24,
+  "median_first_s": 0.39968883349501994,
+  "median_total_s": 0.6433078749978449,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.5671077504725898,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0
+}

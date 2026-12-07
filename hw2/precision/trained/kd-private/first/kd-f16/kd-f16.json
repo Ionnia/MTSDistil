@@ -1,0 +1,19 @@
+{
+  "config": "kd-f16",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 4267766944,
+  "server_peak_rss_bytes": 4590272512,
+  "requests": 53,
+  "median_first_s": 0.3773022909881547,
+  "median_total_s": 0.5289837919990532,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.3551587301587302,
+  "text_scored": 21,
+  "formula_scored": 20,
+  "formula_exact": 0
+}

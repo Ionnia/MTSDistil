@@ -1,0 +1,14 @@
+{
+  "vision": {
+    "verified_tensor_payloads": 456,
+    "prune_then_q8_sha256": "05e95100dcfc5a99680ea79c6705be10f671cf1b6a267b30058b4c4454e256fd",
+    "q8_then_prune_sha256": "d4b831493af41a270fd421c676e3d36abf1f7b4d9483c6e66216aa1c052551af",
+    "actual_post_pruning_q8_bytes": 626055136
+  },
+  "decoder": {
+    "verified_tensor_payloads": 314,
+    "prune_then_q8_sha256": "794cc1766df7f468dfa88460f72a5dcf6d123546c3a1f7441e74574827e96789",
+    "q8_then_prune_sha256": "bbff9fd69bd42f09091359afef33e8956b64e989ba42ee07b2e6c6e3acbe3926",
+    "actual_post_pruning_q8_bytes": 1547094656
+  }
+}

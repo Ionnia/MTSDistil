@@ -1,0 +1,19 @@
+{
+  "config": "ce-q8",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 2356454016,
+  "server_peak_rss_bytes": 2651291648,
+  "requests": 36,
+  "median_first_s": 0.4260606670140987,
+  "median_total_s": 0.5559473960020114,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.1,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0.4166666666666667
+}

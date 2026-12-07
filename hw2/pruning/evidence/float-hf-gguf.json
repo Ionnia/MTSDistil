@@ -1,0 +1,14 @@
+{
+  "matched_hf_tensors": 657,
+  "files": {
+    "decoder-cal-d26.gguf": {
+      "matched_gguf_tensors": 314,
+      "matched_payload_bytes": 2900506624
+    },
+    "vision-cal-v28.gguf": {
+      "matched_gguf_tensors": 456,
+      "matched_payload_bytes": 1174073344
+    }
+  },
+  "all_float_payloads_identical": true
+}

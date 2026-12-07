@@ -1,0 +1,20 @@
+{
+  "text": {
+    "n": 24,
+    "edits": 751,
+    "chars": 1039,
+    "exact": 1,
+    "raw_edits": 751,
+    "raw_exact": 1,
+    "cer": 0.7228103946102021
+  },
+  "formula": {
+    "n": 24,
+    "edits": 881,
+    "chars": 794,
+    "exact": 0,
+    "raw_edits": 895,
+    "raw_exact": 0,
+    "cer": 1.1095717884130982
+  }
+}

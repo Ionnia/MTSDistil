@@ -1,0 +1,18 @@
+{
+  "time": 1797013938.623342,
+  "device": "index, name, memory.total [MiB], driver_version\n0, Tesla T4, 15360 MiB, 580.178.04\n1, Tesla T4, 15360 MiB, 580.178.04\n",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "modules": 88,
+  "peak_allocated": 5029244928,
+  "peak_reserved": 5467275264,
+  "seconds": [
+    4.9636548809999965,
+    0.6276754559999915,
+    0.6335486279999998,
+    0.6299265890000072
+  ],
+  "loss": 1.9871174097061157,
+  "transformers": "4.57.3",
+  "peft": "0.17.1"
+}

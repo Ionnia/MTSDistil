@@ -1,0 +1,147 @@
+{
+  "calib": {
+    "groups": {
+      "text": 6,
+      "formula": 6,
+      "mixed": 6
+    },
+    "school_pages": 2,
+    "lines_per_page": {
+      "3": 2
+    },
+    "with_foreign_box_overlap": null
+  },
+  "dev": {
+    "groups": {
+      "text": 24,
+      "formula": 24,
+      "mixed": 24
+    },
+    "school_pages": 8,
+    "lines_per_page": {
+      "3": 8
+    },
+    "with_foreign_box_overlap": null
+  },
+  "test": {
+    "groups": {
+      "text": 24,
+      "formula": 24
+    },
+    "school_pages": 8,
+    "lines_per_page": {
+      "3": 8
+    },
+    "with_foreign_box_overlap": null
+  },
+  "dev-extra": {
+    "groups": {
+      "text": 128,
+      "formula": 128,
+      "mixed": 128
+    },
+    "school_pages": 105,
+    "lines_per_page": {
+      "1": 82,
+      "2": 23
+    },
+    "with_foreign_box_overlap": 91
+  },
+  "test-extra": {
+    "groups": {
+      "formula": 256
+    },
+    "school_pages": 0,
+    "lines_per_page": {},
+    "with_foreign_box_overlap": null
+  },
+  "train": {
+    "groups": {
+      "text": 4000,
+      "formula": 4000,
+      "mixed": 4000
+    },
+    "school_pages": 1113,
+    "lines_per_page": {
+      "1": 305,
+      "2": 213,
+      "3": 143,
+      "4": 99,
+      "5": 79,
+      "6": 48,
+      "7": 47,
+      "8": 179
+    },
+    "with_foreign_box_overlap": 3320
+  },
+  "shared_with_previous_train": {
+    "text": {
+      "id": 57,
+      "sha256": 57,
+      "page": 98
+    },
+    "formula": {
+      "id": 313,
+      "sha256": 313,
+      "page": 313
+    },
+    "mixed": {
+      "id": 0,
+      "sha256": 0,
+      "page": 98
+    }
+  },
+  "russian_reference_matches": {
+    "calib": {
+      "exact": 0,
+      "normalized": 0
+    },
+    "dev": {
+      "exact": 0,
+      "normalized": 2
+    },
+    "test": {
+      "exact": 0,
+      "normalized": 0
+    },
+    "dev-extra": {
+      "exact": 0,
+      "normalized": 0
+    },
+    "test-extra": {
+      "exact": 0,
+      "normalized": 0
+    },
+    "train": {
+      "exact": 0,
+      "normalized": 0
+    },
+    "train-expanded": {
+      "exact": 11,
+      "normalized": 14
+    }
+  },
+  "russian_manifest_sha256": "7cfa1d553c3b4563522aaf51039bafa3ced475e7e7ac2288db75b13d17bbff1d",
+  "excluded_photo_aliases": {
+    "ru-95_927.JPG": "ru-5_77.JPG",
+    "ru-95_928.JPG": "ru-5_78.JPG",
+    "ru-95_929.JPG": "ru-5_79.JPG",
+    "ru-95_930.JPG": "ru-5_80.JPG",
+    "ru-95_931.JPG": "ru-5_81.JPG",
+    "ru-95_932.JPG": "ru-5_82.JPG",
+    "ru-95_933.JPG": "ru-5_83.JPG",
+    "ru-95_934.JPG": "ru-5_84.JPG",
+    "ru-95_935.JPG": "ru-5_85.JPG",
+    "ru-95_936.JPG": "ru-5_86.JPG",
+    "ru-95_937.JPG": "ru-5_87.JPG",
+    "ru-95_938.JPG": "ru-5_88.JPG",
+    "ru-33_326.jpeg": "ru-30_284.jpeg",
+    "ru-33_327.jpeg": "ru-30_295.jpeg",
+    "ru-33_328.jpeg": "ru-30_298.jpeg",
+    "ru-33_329.jpeg": "ru-30_299.jpeg",
+    "ru-33_330.jpeg": "ru-30_300.jpeg",
+    "ru-30_301.jpeg": "ru-33_331.jpeg",
+    "ru-33_332.jpeg": "ru-30_302.jpeg"
+  },
+  "distinct_source_photos": 1409
+}

@@ -1,0 +1,81 @@
+{
+  "kept_old_indices": {
+    "vision": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "decoder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ]
+  },
+  "control_max_abs": {
+    "vision": 0.0,
+    "prefill": 0.0,
+    "cached_step": 0.0
+  },
+  "tolerance": {
+    "vision": 1e-06,
+    "prefill": 1e-06,
+    "cached_step": 1e-06
+  },
+  "max_abs": {
+    "vision": 0.0,
+    "prefill": 0.0,
+    "cached_step": 0.0
+  },
+  "passed": true,
+  "next_token_equal": true
+}

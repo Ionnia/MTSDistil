@@ -1,0 +1,189 @@
+{
+  "steps": 750,
+  "lines": 12000,
+  "replicas": 2,
+  "retried_microbatch_groups": 0,
+  "min_visual_gradient": 3.79045033454895,
+  "median_step_s": 4.964928859000111,
+  "optimizer_s": 3736.537590245996,
+  "worker_s": 4342.290812492371,
+  "session_seconds": [
+    4342.290812492371
+  ],
+  "resume_steps": [],
+  "selection": {
+    "winner": {
+      "name": "full-ce-12k",
+      "epoch": 2,
+      "step": 500,
+      "guarded": true,
+      "passed": true,
+      "formula_exact": 49,
+      "formula_cer": 0.20538555691554466,
+      "text_cer": 0.08024844720496895,
+      "mixed_cer": 0.1719922536916001
+    },
+    "candidates": [
+      {
+        "name": "full-ce-12k",
+        "epoch": 0,
+        "step": 0,
+        "guarded": true,
+        "passed": false,
+        "formula_exact": 40,
+        "formula_cer": 0.2920440636474908,
+        "text_cer": 0.08919254658385094,
+        "mixed_cer": 0.21253933672234326
+      },
+      {
+        "name": "full-ce-12k",
+        "epoch": 1,
+        "step": 250,
+        "guarded": true,
+        "passed": true,
+        "formula_exact": 49,
+        "formula_cer": 0.2589963280293758,
+        "text_cer": 0.08322981366459627,
+        "mixed_cer": 0.1840958605664488
+      },
+      {
+        "name": "full-ce-12k",
+        "epoch": 2,
+        "step": 500,
+        "guarded": true,
+        "passed": true,
+        "formula_exact": 49,
+        "formula_cer": 0.20538555691554466,
+        "text_cer": 0.08024844720496895,
+        "mixed_cer": 0.1719922536916001
+      },
+      {
+        "name": "full-ce-12k",
+        "epoch": 3,
+        "step": 750,
+        "guarded": true,
+        "passed": true,
+        "formula_exact": 49,
+        "formula_cer": 0.20758873929008567,
+        "text_cer": 0.07080745341614907,
+        "mixed_cer": 0.17235536189784556
+      }
+    ],
+    "dev_accepted": true,
+    "diagnostic_only": false,
+    "production_accepted": false,
+    "baseline": "full-ce/adapter-epoch3",
+    "dev_splits": [
+      "dev",
+      "dev-extra"
+    ]
+  },
+  "exposure": {
+    "250": {
+      "rows": {
+        "text": 1365,
+        "mixed": 1343,
+        "formula": 1292
+      },
+      "distinct": {
+        "formula": 2189,
+        "text": 2266
+      },
+      "repeats": {
+        "formula": 170,
+        "text": 31
+      },
+      "new": {
+        "formula": 2019,
+        "text": 2235
+      }
+    },
+    "500": {
+      "rows": {
+        "text": 2723,
+        "mixed": 2661,
+        "formula": 2616
+      },
+      "distinct": {
+        "formula": 3542,
+        "text": 3577
+      },
+      "repeats": {
+        "formula": 284,
+        "text": 49
+      },
+      "new": {
+        "formula": 3258,
+        "text": 3528
+      }
+    },
+    "750": {
+      "rows": {
+        "text": 4000,
+        "mixed": 4000,
+        "formula": 4000
+      },
+      "distinct": {
+        "formula": 4000,
+        "text": 4000
+      },
+      "repeats": {
+        "formula": 313,
+        "text": 57
+      },
+      "new": {
+        "formula": 3687,
+        "text": 3943
+      }
+    }
+  },
+  "export": {
+    "verified_weights": true,
+    "adapter": "88c90bc6900da6291d33637660cee49c87242eba02c2c1de775a9da3955e63e7",
+    "merge": {
+      "vision": {
+        "max_abs": 8.509765625,
+        "argmax_same": false
+      },
+      "prefill": {
+        "max_abs": 0.0703125,
+        "argmax_same": true
+      },
+      "cached_step": {
+        "max_abs": 0.06640625,
+        "argmax_same": true
+      }
+    }
+  },
+  "test": {
+    "text": {
+      "n": 24,
+      "chars": 1039,
+      "exact": 5,
+      "edits": 242,
+      "raw_edits": 242,
+      "raw_exact": 5,
+      "cer": 0.2329162656400385
+    },
+    "formula": {
+      "n": 24,
+      "chars": 794,
+      "exact": 8,
+      "edits": 135,
+      "raw_edits": 135,
+      "raw_exact": 8,
+      "cer": 0.17002518891687657
+    }
+  },
+  "test-extra": {
+    "formula": {
+      "n": 256,
+      "chars": 6918,
+      "exact": 97,
+      "edits": 1737,
+      "raw_edits": 1737,
+      "raw_exact": 97,
+      "cer": 0.2510841283607979
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "dev": {
+    "n": 72,
+    "groups": {
+      "text": 24,
+      "formula": 24,
+      "mixed": 24
+    },
+    "school_pages": 8,
+    "distinct_formula_labels": 24,
+    "manifest_sha256": "7761142f79cd3cf2ad48a1131d222b3bc17015f61ab8e5fd571a16b37d7786d3"
+  },
+  "test": {
+    "n": 48,
+    "groups": {
+      "text": 24,
+      "formula": 24
+    },
+    "school_pages": 8,
+    "distinct_formula_labels": 24,
+    "manifest_sha256": "6d3c5e7ea54752f9034080d13830550390d223c24de3f19e4b6dee92792ada7e"
+  },
+  "calib": {
+    "n": 18,
+    "groups": {
+      "text": 6,
+      "formula": 6,
+      "mixed": 6
+    },
+    "school_pages": 2,
+    "distinct_formula_labels": 6,
+    "manifest_sha256": "c458bff9324de6abdf0dce2c2f0ff2cc1c4f06f55c3e08a94e754bfc7ffac06f"
+  },
+  "train": {
+    "n": 216,
+    "groups": {
+      "text": 72,
+      "formula": 72,
+      "mixed": 72
+    },
+    "school_pages": 24,
+    "distinct_formula_labels": 72,
+    "manifest_sha256": "6fbb0d93de68381019b632da4bbef24214480aaeafeb6610b1dd190936136157"
+  }
+}

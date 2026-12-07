@@ -1,0 +1,15 @@
+{
+  "vision": {
+    "max_abs": 1.3125,
+    "cosine": 1.000022530555725
+  },
+  "prefill": {
+    "max_abs": 0.02734375,
+    "cosine": 0.9999911189079285
+  },
+  "cached_step": {
+    "max_abs": 0.0439453125,
+    "cosine": 0.9999948143959045
+  },
+  "argmax_same": true
+}

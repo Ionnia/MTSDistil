@@ -1,0 +1,19 @@
+{
+  "config": "bare-q8",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 2272626624,
+  "server_peak_rss_bytes": 2562768896,
+  "requests": 24,
+  "median_first_s": 0.38101185449340846,
+  "median_total_s": 0.5914562920079334,
+  "empty_outputs": 0,
+  "truncated": 1,
+  "text_cer": 2.175803402646503,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0
+}

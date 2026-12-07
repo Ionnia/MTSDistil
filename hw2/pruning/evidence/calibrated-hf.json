@@ -1,0 +1,26 @@
+{
+  "mask": {
+    "vision": [
+      15,
+      22,
+      24,
+      25
+    ],
+    "decoder": [
+      14,
+      15
+    ]
+  },
+  "shape_depths": {
+    "vision": 32,
+    "decoder": 28
+  },
+  "new_depths": {
+    "vision": 28,
+    "decoder": 26
+  },
+  "survivors_sha256_verified": 657,
+  "tensor_bytes": 4073360384,
+  "weights_sha256": "9ece06cd8b21ce0df765dfa7ef84a82404c546f6bfddaae6e87c45cd5470e11f",
+  "weights_bytes": 4073432216
+}

@@ -1,0 +1,27 @@
+[{"stream_name":"stderr","time":19.82646381,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":19.826505477,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":19.826510738,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":19.826513397,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":19.826516005,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":48.461142872,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":48.461193502,"data":"I0000 00:00:1797014004.207690       9 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":57.42056944,"data":"{\n"}
+,{"stream_name":"stdout","time":57.420600927,"data":"  \"n\": 2,\n"}
+,{"stream_name":"stdout","time":57.420606226,"data":"  \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":57.420614586,"data":"  \"vram\": 15636037632,\n"}
+,{"stream_name":"stdout","time":57.420617785,"data":"  \"torch\": \"2.11.0+cu130\"\n"}
+,{"stream_name":"stdout","time":57.420620815,"data":"}\n"}
+,{"stream_name":"stderr","time":82.368240673,"data":"\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rFetching 2 files:  50%|█████     | 1/2 [00:24\u003c00:24, 24.39s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:24\u003c00:00, 12.20s/it]\n"}
+,{"stream_name":"stderr","time":85.467456676,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:02\u003c00:02,  2.61s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:02\u003c00:00,  1.24s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:02\u003c00:00,  1.44s/it]\n"}
+,{"stream_name":"stdout","time":136.621787641,"data":"CALIBRATED vision [15, 22, 24, 25] 44.7\n"}
+,{"stream_name":"stdout","time":158.201611739,"data":"CALIBRATED decoder [14, 15] 21.6\n"}
+,{"stream_name":"stdout","time":207.436117949,"data":"PARITY vision {'kept_old_indices': {'vision': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 23, 26, 27, 28, 29, 30, 31], 'decoder': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]}, 'control_max_abs': {'vision': 0.0, 'prefill': 0.0, 'cached_step': 0.0}, 'tolerance': {'vision': 1e-06, 'prefill': 1e-06, 'cached_step': 1e-06}, 'max_abs': {'vision': 0.0, 'prefill': 0.0, 'cached_step': 0.0}, 'passed': True, 'next_token_equal': True}\n"}
+,{"stream_name":"stderr","time":210.447575677,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:02\u003c00:02,  2.12s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:02\u003c00:00,  1.03s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:02\u003c00:00,  1.19s/it]\n"}
+,{"stream_name":"stdout","time":214.302677306,"data":"PARITY decoder {'kept_old_indices': {'vision': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], 'decoder': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]}, 'control_max_abs': {'vision': 0.0, 'prefill': 0.0, 'cached_step': 0.0}, 'tolerance': {'vision': 1e-06, 'prefill': 1e-06, 'cached_step': 1e-06}, 'max_abs': {'vision': 0.0, 'prefill': 0.0, 'cached_step': 0.0}, 'passed': True, 'next_token_equal': True}\n"}
+,{"stream_name":"stderr","time":223.003160938,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":223.003194945,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":223.206350293,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":223.206375553,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":224.00032999,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":224.504069686,"data":"[NbConvertApp] Writing 285729 bytes to __results__.html\n"}
+]

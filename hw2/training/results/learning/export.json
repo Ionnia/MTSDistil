@@ -1,0 +1,10 @@
+{
+  "decoder-f16.gguf": {
+    "bytes": 3093667392,
+    "sha256": "8decc5225213d6e11c2cb3742abfe677234e88ec9ad1cbbf9d9cc0ccb04be659"
+  },
+  "vision-f16.gguf": {
+    "bytes": 1174099552,
+    "sha256": "3c3e251037a35a7cee4d201548f5186471ce3b1323890bf03b7b5b873651d56c"
+  }
+}

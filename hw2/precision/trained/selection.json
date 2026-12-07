@@ -1,0 +1,156 @@
+{
+  "checkpoint": {
+    "kd": {
+      "name": "pruned-kd",
+      "epoch": 3,
+      "passed": true,
+      "formula_exact": 7,
+      "text_cer": 0.22959889349930843,
+      "mixed_cer": 0.24187725631768953
+    },
+    "ce": {
+      "name": "full-ce",
+      "epoch": 3,
+      "passed": true,
+      "formula_exact": 9,
+      "text_cer": 0.08990318118948824,
+      "mixed_cer": 0.17906137184115523
+    }
+  },
+  "public_dev_sha256": "7761142f79cd3cf2ad48a1131d222b3bc17015f61ab8e5fd571a16b37d7786d3",
+  "branches": {
+    "kd": {
+      "vs_q8": {
+        "kd-q4": {
+          "weight_saving": 0.2906437729539766,
+          "edit_delta": {
+            "text": -4,
+            "mixed": 6
+          },
+          "formula_exact_delta": 0,
+          "passes_quality": true,
+          "passes_size": true
+        }
+      },
+      "compact": "kd-q4",
+      "options": {
+        "kd-q4": {
+          "failed": [],
+          "exact": 7,
+          "text_cer": 0.21715076071922546,
+          "mixed_cer": 0.23971119133574006,
+          "weight_bytes": 1612101280,
+          "text_delta_pp": -1.2448132780082988,
+          "models": {
+            "Qwen2-VL-2B-Instruct-Q4_K_M-trained-v28.gguf": {
+              "bytes": 986046528,
+              "sha256": "0b65f2b020064bfbe4e14a159c8426891febdf918bbbcd60375cfd637d20e8ff"
+            },
+            "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+              "bytes": 626054752,
+              "sha256": "cc65f450476df313ba0914f6364518d53b5b2878366c64f0919cd7d308493d06"
+            }
+          }
+        },
+        "kd-q8": {
+          "failed": [],
+          "exact": 7,
+          "text_cer": 0.22268326417704012,
+          "mixed_cer": 0.23537906137184114,
+          "weight_bytes": 2272625824,
+          "text_delta_pp": -0.6915629322268326,
+          "models": {
+            "Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+              "bytes": 1646571072,
+              "sha256": "0090c14e78f57b0141945c5fd4827e0cd04eab133644abb552ebd205617faea5"
+            },
+            "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+              "bytes": 626054752,
+              "sha256": "cc65f450476df313ba0914f6364518d53b5b2878366c64f0919cd7d308493d06"
+            }
+          }
+        }
+      }
+    },
+    "ce": {
+      "vs_q8": {
+        "ce-q4": {
+          "weight_saving": 0.2803044487671429,
+          "edit_delta": {
+            "text": -5,
+            "mixed": 24
+          },
+          "formula_exact_delta": 0,
+          "passes_quality": false,
+          "passes_size": true
+        },
+        "ce-q5": {
+          "weight_saving": 0.2213167260888319,
+          "edit_delta": {
+            "text": -1,
+            "mixed": -27
+          },
+          "formula_exact_delta": -2,
+          "passes_quality": false,
+          "passes_size": true
+        }
+      },
+      "compact": "ce-q8",
+      "options": {
+        "ce-q8": {
+          "failed": [],
+          "exact": 9,
+          "text_cer": 0.09266943291839558,
+          "mixed_cer": 0.17906137184115523,
+          "weight_bytes": 2356454016,
+          "text_delta_pp": 0.2766251728907331,
+          "models": {
+            "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+              "bytes": 1646571072,
+              "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+            },
+            "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+              "bytes": 709882944,
+              "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+            }
+          }
+        }
+      }
+    }
+  },
+  "selected": "ce-q8",
+  "models": {
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 1646571072,
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 709882944,
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+    }
+  },
+  "gguf_test_configs": [
+    "fp16",
+    "q8",
+    "bare-q8",
+    "kd-f16",
+    "ce-f16",
+    "kd-q4",
+    "ce-q8"
+  ],
+  "gguf_test_size": [
+    1260,
+    140
+  ],
+  "gguf_test_cache": false,
+  "hw3_dev_sizes": [
+    [
+      1260,
+      140
+    ],
+    [
+      896,
+      112
+    ]
+  ]
+}

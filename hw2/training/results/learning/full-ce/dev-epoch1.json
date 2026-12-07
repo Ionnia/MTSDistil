@@ -1,0 +1,29 @@
+{
+  "text": {
+    "n": 24,
+    "edits": 124,
+    "chars": 723,
+    "exact": 4,
+    "raw_edits": 124,
+    "raw_exact": 4,
+    "cer": 0.1715076071922545
+  },
+  "formula": {
+    "n": 24,
+    "edits": 177,
+    "chars": 638,
+    "exact": 7,
+    "raw_edits": 177,
+    "raw_exact": 7,
+    "cer": 0.2774294670846395
+  },
+  "mixed": {
+    "n": 24,
+    "edits": 367,
+    "chars": 1385,
+    "exact": 1,
+    "raw_edits": 367,
+    "raw_exact": 1,
+    "cer": 0.26498194945848375
+  }
+}

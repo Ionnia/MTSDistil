@@ -1,0 +1,85 @@
+{
+  "winner": {
+    "name": "pruned-kd",
+    "epoch": 3,
+    "passed": true,
+    "formula_exact": 7,
+    "text_cer": 0.22959889349930843,
+    "mixed_cer": 0.24187725631768953
+  },
+  "candidates": [
+    {
+      "name": "full-ce",
+      "epoch": 1,
+      "passed": true,
+      "formula_exact": 7,
+      "text_cer": 0.1715076071922545,
+      "mixed_cer": 0.26498194945848375
+    },
+    {
+      "name": "full-ce",
+      "epoch": 2,
+      "passed": true,
+      "formula_exact": 8,
+      "text_cer": 0.10096818810511757,
+      "mixed_cer": 0.14657039711191336
+    },
+    {
+      "name": "full-ce",
+      "epoch": 3,
+      "passed": true,
+      "formula_exact": 9,
+      "text_cer": 0.08990318118948824,
+      "mixed_cer": 0.17906137184115523
+    },
+    {
+      "name": "pruned-ce",
+      "epoch": 1,
+      "passed": true,
+      "formula_exact": 6,
+      "text_cer": 0.301521438450899,
+      "mixed_cer": 0.3891696750902527
+    },
+    {
+      "name": "pruned-ce",
+      "epoch": 2,
+      "passed": true,
+      "formula_exact": 4,
+      "text_cer": 0.24066390041493776,
+      "mixed_cer": 0.4122743682310469
+    },
+    {
+      "name": "pruned-ce",
+      "epoch": 3,
+      "passed": true,
+      "formula_exact": 7,
+      "text_cer": 0.22268326417704012,
+      "mixed_cer": 0.24548736462093862
+    },
+    {
+      "name": "pruned-kd",
+      "epoch": 1,
+      "passed": true,
+      "formula_exact": 6,
+      "text_cer": 0.3333333333333333,
+      "mixed_cer": 0.40794223826714804
+    },
+    {
+      "name": "pruned-kd",
+      "epoch": 2,
+      "passed": true,
+      "formula_exact": 6,
+      "text_cer": 0.25587828492392806,
+      "mixed_cer": 0.3220216606498195
+    },
+    {
+      "name": "pruned-kd",
+      "epoch": 3,
+      "passed": true,
+      "formula_exact": 7,
+      "text_cer": 0.22959889349930843,
+      "mixed_cer": 0.24187725631768953
+    }
+  ],
+  "production_accepted": false
+}

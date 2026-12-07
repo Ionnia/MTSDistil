@@ -1,0 +1,19 @@
+{
+  "config": "cal-v28",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 2272626624,
+  "server_peak_rss_bytes": 2562736128,
+  "requests": 36,
+  "median_first_s": 0.3921533124957932,
+  "median_total_s": 0.5335185419971822,
+  "empty_outputs": 0,
+  "truncated": 1,
+  "text_cer": 1.7416666666666667,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0
+}

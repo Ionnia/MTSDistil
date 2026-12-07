@@ -1,0 +1,61 @@
+{
+  "build": "b13083",
+  "max_buffer_mib": 32,
+  "threads": 8,
+  "files": {
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+      "total_bytes": 1646571072,
+      "metadata_and_padding_bytes": 5948992,
+      "tensors": {
+        "f32": 141,
+        "q8_0": 197
+      },
+      "tensor_bytes": {
+        "f32": 579584,
+        "q8_0": 1640042496
+      },
+      "sha256": "0090c14e78f57b0141945c5fd4827e0cd04eab133644abb552ebd205617faea5"
+    },
+    "Qwen2-VL-2B-Instruct-f16-trained-v28.gguf": {
+      "total_bytes": 3093667392,
+      "metadata_and_padding_bytes": 5948992,
+      "tensors": {
+        "f16": 197,
+        "f32": 141
+      },
+      "tensor_bytes": {
+        "f16": 3087138816,
+        "f32": 579584
+      },
+      "sha256": "8decc5225213d6e11c2cb3742abfe677234e88ec9ad1cbbf9d9cc0ccb04be659"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+      "total_bytes": 626054752,
+      "metadata_and_padding_bytes": 26208,
+      "tensors": {
+        "f32": 284,
+        "q8_0": 170,
+        "f16": 2
+      },
+      "tensor_bytes": {
+        "f32": 1900544,
+        "q8_0": 621117440,
+        "f16": 3010560
+      },
+      "sha256": "cc65f450476df313ba0914f6364518d53b5b2878366c64f0919cd7d308493d06"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16-trained-v28.gguf": {
+      "total_bytes": 1174099552,
+      "metadata_and_padding_bytes": 26208,
+      "tensors": {
+        "f32": 284,
+        "f16": 172
+      },
+      "tensor_bytes": {
+        "f32": 1900544,
+        "f16": 1172172800
+      },
+      "sha256": "3c3e251037a35a7cee4d201548f5186471ce3b1323890bf03b7b5b873651d56c"
+    }
+  }
+}

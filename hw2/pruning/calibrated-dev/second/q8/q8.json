@@ -1,0 +1,19 @@
+{
+  "config": "q8",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 2356454848,
+  "server_peak_rss_bytes": 2652585984,
+  "requests": 36,
+  "median_first_s": 0.4277802084980067,
+  "median_total_s": 0.5379723124933662,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.3638888888888889,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0
+}

@@ -1,0 +1,20 @@
+{
+  "mathwriting-2024.tgz": {
+    "url": "https://storage.googleapis.com/mathwriting_data/mathwriting-2024.tgz",
+    "bytes": 3096141721,
+    "gcs_generation": "1706703199056695",
+    "gcs_hashes": "crc32c=m53GbA==, md5=8tWcRKVFNHpfZ6xw/vehPQ==",
+    "etag": "\"f2d59c44a545347a5f67ac70fef7a13d\""
+  },
+  "mathwriting-2024-excerpt.tgz": {
+    "url": "https://storage.googleapis.com/mathwriting_data/mathwriting-2024-excerpt.tgz",
+    "bytes": 1620634,
+    "gcs_generation": "1706701808342822",
+    "gcs_hashes": "crc32c=tW9eVA==, md5=tmal4L5Vd8pU8B65CUxE0w==",
+    "etag": "\"b666a5e0be5577ca54f01eb9094c44d3\""
+  },
+  "school_notebooks_RU": {
+    "huggingface_revision": "a10cd26104f054dc116a9dbc4a29c34b494eb9ae",
+    "url": "https://huggingface.co/datasets/ai-forever/school_notebooks_RU/tree/a10cd26104f054dc116a9dbc4a29c34b494eb9ae"
+  }
+}

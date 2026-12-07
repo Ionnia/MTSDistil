@@ -1,0 +1,17 @@
+{
+  "steps": 750,
+  "total_step_seconds": 3736.5375902459955,
+  "median_step_seconds": 4.964928859000111,
+  "devices": [
+    {
+      "rank": 0,
+      "allocated": 5338162688,
+      "reserved": 6167724032
+    },
+    {
+      "rank": 1,
+      "allocated": 5338157568,
+      "reserved": 6167724032
+    }
+  ]
+}

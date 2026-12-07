@@ -1,0 +1,19 @@
+{
+  "config": "ce-f16",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 4425323136,
+  "server_peak_rss_bytes": 4751376384,
+  "requests": 36,
+  "median_first_s": 0.40539516651188023,
+  "median_total_s": 0.6220492080028635,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.10277777777777777,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0.4166666666666667
+}

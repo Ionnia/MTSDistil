@@ -1,0 +1,19 @@
+{
+  "source": "ionnia/mtsdistil-ocr-datafull-20261211 version 1",
+  "groups": {
+    "text": 384,
+    "formula": 384,
+    "mixed": 384
+  },
+  "school_pages": 129,
+  "formula_labels": 384,
+  "manifest_sha256": "98cf0941c0b5b8f0565c536f11beaefdb803acb339f3b0a6bc6fb4d2a8f0d284",
+  "same_dev_calib_test": true,
+  "pilot_subset": true,
+  "local_verified_png_by_split": {
+    "train": 1152,
+    "dev": 72,
+    "calib": 18,
+    "test": 48
+  }
+}

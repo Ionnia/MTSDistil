@@ -1,0 +1,849 @@
+{
+  "measurements": {
+    "bare-q4": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 51,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.8095238095238095
+          },
+          "formula": {
+            "n": 17,
+            "edits": 702,
+            "chars": 567,
+            "exact": 1,
+            "changed": 8,
+            "better": 8,
+            "worse": 0,
+            "cer": 1.2380952380952381
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 579,
+            "chars": 700,
+            "exact": 0,
+            "changed": 3,
+            "better": 3,
+            "worse": 0,
+            "cer": 0.8271428571428572
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 1077,
+            "chars": 326,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 3.303680981595092
+          },
+          "formula": {
+            "n": 16,
+            "edits": 1503,
+            "chars": 427,
+            "exact": 0,
+            "changed": 4,
+            "better": 4,
+            "worse": 0,
+            "cer": 3.519906323185012
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 979,
+            "chars": 356,
+            "exact": 0,
+            "changed": 1,
+            "better": 0,
+            "worse": 0,
+            "cer": 2.75
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 573,
+            "chars": 542,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.0571955719557196
+          },
+          "formula": {
+            "n": 5,
+            "edits": 846,
+            "chars": 190,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 4.4526315789473685
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 132,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.346938775510204
+          }
+        }
+      },
+      "weights_bytes": 1612102080,
+      "peak_rss_bytes": 1903181824,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 1701,
+            "chars": 931,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.8270676691729324
+          },
+          "formula": {
+            "n": 38,
+            "edits": 3086,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 2.606418918918919
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 1699,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.4722703639514731
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 1701,
+            "chars": 931,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 1.8270676691729324
+          },
+          "formula": {
+            "n": 38,
+            "edits": 3051,
+            "chars": 1184,
+            "exact": 1,
+            "changed": 12,
+            "better": 12,
+            "worse": 0,
+            "cer": 2.576858108108108
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 1690,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 4,
+            "better": 3,
+            "worse": 0,
+            "cer": 1.464471403812825
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.38835441699484363,
+        "ttft_p95_s": 0.41193050000583753,
+        "total_median_s": 0.48220374999800697,
+        "total_p95_s": 0.8427539999829605,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 4,
+        "decode_steps": 2416,
+        "decode_s": 14.49459,
+        "decode_tps": 166.6828796123243,
+        "output_tokens": 2517
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.38907016700250097,
+          "ttft_p95_s": 0.4155864170170389,
+          "total_median_s": 0.4934709585068049,
+          "total_p95_s": 0.7575189169729128,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 459,
+          "decode_s": 2.74892,
+          "decode_tps": 166.9746664144464,
+          "output_tokens": 477
+        },
+        "repeat": {
+          "ttft_median_s": 0.4061013335012831,
+          "ttft_p95_s": 0.43381720897741616,
+          "total_median_s": 0.5189800834923517,
+          "total_p95_s": 0.7860045409761369,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 459,
+          "decode_s": 2.82288,
+          "decode_tps": 162.5998979765346,
+          "output_tokens": 477
+        }
+      }
+    },
+    "kd-f16": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 7,
+            "chars": 63,
+            "exact": 1,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.1111111111111111
+          },
+          "formula": {
+            "n": 17,
+            "edits": 168,
+            "chars": 567,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2962962962962963
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 199,
+            "chars": 700,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2842857142857143
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 95,
+            "chars": 326,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.29141104294478526
+          },
+          "formula": {
+            "n": 16,
+            "edits": 218,
+            "chars": 427,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.5105386416861827
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 137,
+            "chars": 356,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3848314606741573
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 193,
+            "chars": 542,
+            "exact": 4,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.35608856088560886
+          },
+          "formula": {
+            "n": 5,
+            "edits": 67,
+            "chars": 190,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3526315789473684
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 52,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.5306122448979592
+          }
+        }
+      },
+      "weights_bytes": 4267766944,
+      "peak_rss_bytes": 4590272512,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 295,
+            "chars": 931,
+            "exact": 8,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.31686358754027927
+          },
+          "formula": {
+            "n": 38,
+            "edits": 453,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.38260135135135137
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 388,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3362218370883882
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 295,
+            "chars": 931,
+            "exact": 8,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.31686358754027927
+          },
+          "formula": {
+            "n": 38,
+            "edits": 453,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.38260135135135137
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 388,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3362218370883882
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.37902191598550417,
+        "ttft_p95_s": 0.3913875420112163,
+        "total_median_s": 0.5419425840082113,
+        "total_p95_s": 0.7954844580090139,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1465,
+        "decode_s": 20.38505,
+        "decode_tps": 71.86639228257964,
+        "output_tokens": 1566
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.3792926460009767,
+          "ttft_p95_s": 0.3951600000145845,
+          "total_median_s": 0.5650965210079448,
+          "total_p95_s": 0.7146246670163237,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 236,
+          "decode_s": 3.30135,
+          "decode_tps": 71.48590728035501,
+          "output_tokens": 254
+        },
+        "repeat": {
+          "ttft_median_s": 0.3940204789978452,
+          "ttft_p95_s": 0.4202421669906471,
+          "total_median_s": 0.5772366665041773,
+          "total_p95_s": 0.7405768339813221,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 236,
+          "decode_s": 3.28215,
+          "decode_tps": 71.90408725987538,
+          "output_tokens": 254
+        }
+      }
+    },
+    "kd-q8": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 7,
+            "chars": 63,
+            "exact": 1,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.1111111111111111
+          },
+          "formula": {
+            "n": 17,
+            "edits": 168,
+            "chars": 567,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2962962962962963
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 195,
+            "chars": 700,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2785714285714286
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 93,
+            "chars": 326,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2852760736196319
+          },
+          "formula": {
+            "n": 16,
+            "edits": 206,
+            "chars": 427,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.48243559718969553
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 137,
+            "chars": 356,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3848314606741573
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 212,
+            "chars": 542,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.39114391143911437
+          },
+          "formula": {
+            "n": 5,
+            "edits": 62,
+            "chars": 190,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3263157894736842
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 52,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.5306122448979592
+          }
+        }
+      },
+      "weights_bytes": 2272625824,
+      "peak_rss_bytes": 2567061504,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 312,
+            "chars": 931,
+            "exact": 7,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3351235230934479
+          },
+          "formula": {
+            "n": 38,
+            "edits": 436,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.36824324324324326
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 384,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3327556325823224
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 312,
+            "chars": 931,
+            "exact": 7,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3351235230934479
+          },
+          "formula": {
+            "n": 38,
+            "edits": 436,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.36824324324324326
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 384,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3327556325823224
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.39618108299328014,
+        "ttft_p95_s": 0.4157469169877004,
+        "total_median_s": 0.49811662500724196,
+        "total_p95_s": 0.6467830000037793,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1463,
+        "decode_s": 12.21916,
+        "decode_tps": 119.7299978067232,
+        "output_tokens": 1564
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.3953060829953756,
+          "ttft_p95_s": 0.4050047080090735,
+          "total_median_s": 0.5017816039908212,
+          "total_p95_s": 0.6030487090174574,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 226,
+          "decode_s": 1.88123,
+          "decode_tps": 120.13416753932268,
+          "output_tokens": 244
+        },
+        "repeat": {
+          "ttft_median_s": 0.39854474998719525,
+          "ttft_p95_s": 0.4131400839833077,
+          "total_median_s": 0.5024701670045033,
+          "total_p95_s": 0.6082204999984242,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 226,
+          "decode_s": 1.89797,
+          "decode_tps": 119.07459022007724,
+          "output_tokens": 244
+        }
+      }
+    },
+    "kd-q4": {
+      "page_quality": {
+        "geometry-p01": {
+          "text": {
+            "n": 2,
+            "edits": 14,
+            "chars": 63,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2222222222222222
+          },
+          "formula": {
+            "n": 17,
+            "edits": 152,
+            "chars": 567,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.26807760141093473
+          },
+          "mixed": {
+            "n": 11,
+            "edits": 193,
+            "chars": 700,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2757142857142857
+          }
+        },
+        "teorverdemishev-p01": {
+          "text": {
+            "n": 15,
+            "edits": 92,
+            "chars": 326,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.2822085889570552
+          },
+          "formula": {
+            "n": 16,
+            "edits": 214,
+            "chars": 427,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.5011709601873536
+          },
+          "mixed": {
+            "n": 10,
+            "edits": 124,
+            "chars": 356,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.34831460674157305
+          }
+        },
+        "timeseries-p01": {
+          "text": {
+            "n": 23,
+            "edits": 229,
+            "chars": 542,
+            "exact": 3,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.4225092250922509
+          },
+          "formula": {
+            "n": 5,
+            "edits": 63,
+            "chars": 190,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.33157894736842103
+          },
+          "mixed": {
+            "n": 2,
+            "edits": 49,
+            "chars": 98,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.5
+          }
+        }
+      },
+      "weights_bytes": 1612101280,
+      "peak_rss_bytes": 1900838912,
+      "quality": {
+        "raw": {
+          "text": {
+            "n": 40,
+            "edits": 335,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.359828141783029
+          },
+          "formula": {
+            "n": 38,
+            "edits": 429,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3623310810810811
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 366,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.317157712305026
+          }
+        },
+        "markdown": {
+          "text": {
+            "n": 40,
+            "edits": 335,
+            "chars": 931,
+            "exact": 6,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.359828141783029
+          },
+          "formula": {
+            "n": 38,
+            "edits": 429,
+            "chars": 1184,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.3623310810810811
+          },
+          "mixed": {
+            "n": 23,
+            "edits": 366,
+            "chars": 1154,
+            "exact": 0,
+            "changed": 0,
+            "better": 0,
+            "worse": 0,
+            "cer": 0.317157712305026
+          }
+        }
+      },
+      "times": {
+        "ttft_median_s": 0.4022731250151992,
+        "ttft_p95_s": 0.4138980840216391,
+        "total_median_s": 0.4776579579920508,
+        "total_p95_s": 0.5877759160066489,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1476,
+        "decode_s": 8.92725,
+        "decode_tps": 165.33646979753001,
+        "output_tokens": 1577
+      },
+      "control": {
+        "n": 18,
+        "identical_predictions": 18,
+        "primary": {
+          "ttft_median_s": 0.4025139584991848,
+          "ttft_p95_s": 0.4094545000116341,
+          "total_median_s": 0.4813543954951456,
+          "total_p95_s": 0.5462852079945151,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 236,
+          "decode_s": 1.42157,
+          "decode_tps": 166.0136328144235,
+          "output_tokens": 254
+        },
+        "repeat": {
+          "ttft_median_s": 0.39610893800272606,
+          "ttft_p95_s": 0.413577457977226,
+          "total_median_s": 0.4757650624960661,
+          "total_p95_s": 0.5557987079955637,
+          "within_both": 18,
+          "empty": 0,
+          "truncated": 0,
+          "decode_steps": 236,
+          "decode_s": 1.43416,
+          "decode_tps": 164.5562559268143,
+          "output_tokens": 254
+        }
+      }
+    }
+  },
+  "dev_decisions": {}
+}

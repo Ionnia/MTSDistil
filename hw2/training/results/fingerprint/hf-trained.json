@@ -1,0 +1,41 @@
+{
+  "mode": "trained",
+  "teacher_forced_token": 42,
+  "raw_prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Transcribe.<|im_end|>\n<|im_start|>assistant\n",
+  "source_png": "mw-004970a2ad0fcb27.png",
+  "source_sha256": "98b2d2abe15fd68ed9f83f62d928f2a45f56617687c59e127aef47cac22f03a2",
+  "padded_sha256": "0d7a9fc74a6432963ded238d6dd1170eb25e58202f2afa625d6eced227aa8c1f",
+  "padded_pixels_sha256": "1726b8ca9612787a52e6ff1e536e3bb61257faa0076b74daf374197c5de93138",
+  "shape": {
+    "vision": [
+      225,
+      1536
+    ],
+    "prefill": [
+      151936
+    ],
+    "cached_step": [
+      151936
+    ],
+    "input_ids": [
+      238
+    ],
+    "grid_thw": [
+      3
+    ],
+    "forced_token": [
+      1
+    ]
+  },
+  "device": "Tesla T4",
+  "revision": "1860c46f12b7449d0f5b426a7474ab715342bc65",
+  "selected": {
+    "name": "pruned-kd",
+    "epoch": 3,
+    "passed": true,
+    "formula_exact": 7,
+    "text_cer": 0.22959889349930843,
+    "mixed_cer": 0.24187725631768953
+  },
+  "sha256": "1daad674a465b62ae371f50939f789646af0aec67c8f2a46538ef84c8ba14ff0"
+}

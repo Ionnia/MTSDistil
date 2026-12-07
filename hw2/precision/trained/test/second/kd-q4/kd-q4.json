@@ -1,0 +1,19 @@
+{
+  "config": "kd-q4",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 1612101280,
+  "server_peak_rss_bytes": 1904312320,
+  "requests": 24,
+  "median_first_s": 0.4137851254927227,
+  "median_total_s": 0.512101062486181,
+  "empty_outputs": 0,
+  "truncated": 0,
+  "text_cer": 0.3843137254901961,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0.16666666666666666
+}

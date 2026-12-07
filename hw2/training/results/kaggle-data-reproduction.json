@@ -1,0 +1,22 @@
+{
+  "source": "ionnia/mtsdistil-ocr-data-20261211 version 2",
+  "local": "hw2/training/results",
+  "matches": {
+    "calib": {
+      "bytes_identical": true,
+      "images_verified_via_recorded_sha256": 18
+    },
+    "train": {
+      "bytes_identical": true,
+      "images_verified_via_recorded_sha256": 216
+    },
+    "dev": {
+      "bytes_identical": true,
+      "images_verified_via_recorded_sha256": 72
+    },
+    "test": {
+      "bytes_identical": true,
+      "images_verified_via_recorded_sha256": 48
+    }
+  }
+}

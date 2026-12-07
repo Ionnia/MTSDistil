@@ -1,0 +1,784 @@
+{
+  "runtime": "b13083",
+  "runtime_sha256": "4f93ed7028b726f0df2db407d81621d939c7afff92625abd48ae1bba8f74bed6",
+  "prompt": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений.",
+  "macOS": "27.2.1",
+  "chip": "Apple M4 Pro",
+  "python": "3.12.11",
+  "pillow": "12.2.0",
+  "max_tokens": 128,
+  "seed": 42,
+  "pairs": {
+    "fp16": [
+      "f16",
+      "f16"
+    ],
+    "q8": [
+      "Q8_0",
+      "Q8_0"
+    ],
+    "q8-f16": [
+      "Q8_0",
+      "f16"
+    ],
+    "f16-q8": [
+      "f16",
+      "Q8_0"
+    ],
+    "q4-f16": [
+      "Q4_K_M",
+      "f16"
+    ],
+    "q4-q8": [
+      "Q4_K_M",
+      "Q8_0"
+    ],
+    "q5-q8": [
+      "Q5_K_M",
+      "Q8_0"
+    ],
+    "bare-q4": [
+      "Q4_K_M",
+      "Q8_0-cal-v28"
+    ],
+    "bare-q8": [
+      "Q8_0",
+      "Q8_0-cal-v28"
+    ],
+    "kd-f16": [
+      "f16-trained-v28",
+      "f16-trained-v28"
+    ],
+    "kd-q8": [
+      "Q8_0-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "kd-q4": [
+      "Q4_K_M-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "kd-q5": [
+      "Q5_K_M-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "ce-f16": [
+      "f16-trained-full",
+      "f16-trained-full"
+    ],
+    "ce-q8": [
+      "Q8_0-trained-full",
+      "Q8_0-trained-full"
+    ],
+    "ce-q4": [
+      "Q4_K_M-trained-full",
+      "Q8_0-trained-full"
+    ],
+    "ce-q5": [
+      "Q5_K_M-trained-full",
+      "Q8_0-trained-full"
+    ]
+  },
+  "image_tokens": 225,
+  "base_manifest_sha256": "915fb1bafbae62b76794e8d9d1954d7c0735b815657176ecd37b24f37fe5e81d",
+  "models": {
+    "Qwen2-VL-2B-Instruct-Q4_K_M-trained-full.gguf": {
+      "bytes": 986046528,
+      "sha256": "1d76d396c8ee7453ca0c8a5d5898e7039303f6ba717ad9475f1a3c2a2165e7c1"
+    },
+    "Qwen2-VL-2B-Instruct-Q5_K_M-trained-full.gguf": {
+      "bytes": 1125048384,
+      "sha256": "5c3f56834c495b96334603ab8ff5049413f8a2883d7790d1d63bcaebc35e66ce"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 1646571488,
+      "sha256": "b69ad8c2836088623c7ae03edf2bcd6ab7e567b7cafcf045e4d8d550127e4456"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 1646571072,
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+    },
+    "Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 3093667808,
+      "sha256": "ec8b6dc5fd686f12b7d74850561f74b779db67424e477403fc043b98a0f40752"
+    },
+    "Qwen2-VL-2B-Instruct-f16-trained-full.gguf": {
+      "bytes": 3093667392,
+      "sha256": "f42f7276a5cd1d5112c397c90d7cb92c2c389d4719f4c43fa17fd767aee4ff0b"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 709883360,
+      "sha256": "8a0e774bbcccedf7c0f27905a8197035a37647e762c18d76bf690b0227b1eff7"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 709882944,
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 1331656160,
+      "sha256": "ecb20cabcdd8dbc277de06bd6eb980aeb2adfaaba9f199a434e328d205675d03"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16-trained-full.gguf": {
+      "bytes": 1331655744,
+      "sha256": "171d67dc0abc68d3dbcae314e6bd9011d59a32d3052551ec2970e5d2d1ecb583"
+    }
+  },
+  "public_dev_sha256": null,
+  "blocks": {
+    "first": {
+      "images": [
+        "text/teorverdemishev-p01-041.png",
+        "formula/geometry-p01-017.png",
+        "text/timeseries-p01-014.png",
+        "formula/teorverdemishev-p01-016.png",
+        "formula/timeseries-p01-022.png",
+        "mixed/geometry-p01-033.png",
+        "formula/geometry-p01-031.png",
+        "text/teorverdemishev-p01-001.png",
+        "mixed/teorverdemishev-p01-009.png",
+        "mixed/teorverdemishev-p01-040.png",
+        "formula/teorverdemishev-p01-035.png",
+        "formula/geometry-p01-013.png",
+        "text/timeseries-p01-024.png",
+        "text/teorverdemishev-p01-002.png",
+        "text/timeseries-p01-028.png",
+        "text/geometry-p01-012.png",
+        "formula/timeseries-p01-025.png",
+        "formula/teorverdemishev-p01-039.png",
+        "mixed/teorverdemishev-p01-011.png",
+        "formula/timeseries-p01-026.png",
+        "text/timeseries-p01-017.png",
+        "mixed/geometry-p01-028.png",
+        "formula/geometry-p01-006.png",
+        "text/timeseries-p01-008.png",
+        "formula/geometry-p01-014.png",
+        "formula/geometry-p01-024.png",
+        "formula/geometry-p01-009.png",
+        "mixed/geometry-p01-032.png",
+        "formula/geometry-p01-027.png",
+        "text/teorverdemishev-p01-030.png",
+        "text/timeseries-p01-009.png",
+        "text/teorverdemishev-p01-023.png",
+        "formula/teorverdemishev-p01-017.png",
+        "mixed/geometry-p01-003.png",
+        "text/timeseries-p01-006.png",
+        "mixed/teorverdemishev-p01-013.png",
+        "text/timeseries-p01-002.png",
+        "text/teorverdemishev-p01-010.png",
+        "text/teorverdemishev-p01-014.png",
+        "formula/teorverdemishev-p01-006.png",
+        "formula/geometry-p01-007.png",
+        "formula/teorverdemishev-p01-025.png",
+        "formula/teorverdemishev-p01-020.png",
+        "mixed/teorverdemishev-p01-003.png",
+        "text/timeseries-p01-005.png",
+        "mixed/geometry-p01-023.png",
+        "mixed/timeseries-p01-032.png",
+        "text/timeseries-p01-013.png",
+        "text/timeseries-p01-007.png",
+        "mixed/geometry-p01-020.png",
+        "text/timeseries-p01-016.png",
+        "text/teorverdemishev-p01-004.png",
+        "formula/teorverdemishev-p01-021.png"
+      ],
+      "configs": [
+        "ce-f16",
+        "ce-q8",
+        "ce-q4",
+        "ce-q5"
+      ]
+    },
+    "second": {
+      "images": [
+        "text/timeseries-p01-003.png",
+        "mixed/timeseries-p01-021.png",
+        "formula/geometry-p01-022.png",
+        "formula/teorverdemishev-p01-038.png",
+        "text/timeseries-p01-012.png",
+        "mixed/teorverdemishev-p01-029.png",
+        "mixed/geometry-p01-018.png",
+        "text/timeseries-p01-001.png",
+        "mixed/teorverdemishev-p01-037.png",
+        "formula/timeseries-p01-031.png",
+        "formula/teorverdemishev-p01-027.png",
+        "formula/teorverdemishev-p01-008.png",
+        "mixed/geometry-p01-025.png",
+        "text/teorverdemishev-p01-036.png",
+        "text/timeseries-p01-023.png",
+        "formula/geometry-p01-002.png",
+        "text/teorverdemishev-p01-018.png",
+        "text/teorverdemishev-p01-026.png",
+        "text/timeseries-p01-015.png",
+        "formula/geometry-p01-026.png",
+        "mixed/geometry-p01-029.png",
+        "text/teorverdemishev-p01-007.png",
+        "formula/geometry-p01-010.png",
+        "formula/geometry-p01-001.png",
+        "text/teorverdemishev-p01-005.png",
+        "mixed/teorverdemishev-p01-015.png",
+        "mixed/teorverdemishev-p01-031.png",
+        "text/timeseries-p01-011.png",
+        "formula/geometry-p01-015.png",
+        "text/timeseries-p01-010.png",
+        "formula/teorverdemishev-p01-024.png",
+        "mixed/geometry-p01-019.png",
+        "text/timeseries-p01-018.png",
+        "text/teorverdemishev-p01-012.png",
+        "text/timeseries-p01-029.png",
+        "mixed/teorverdemishev-p01-032.png",
+        "formula/teorverdemishev-p01-034.png",
+        "formula/teorverdemishev-p01-033.png",
+        "text/timeseries-p01-004.png",
+        "mixed/geometry-p01-021.png",
+        "formula/geometry-p01-008.png",
+        "text/timeseries-p01-030.png",
+        "formula/teorverdemishev-p01-028.png",
+        "text/teorverdemishev-p01-022.png",
+        "formula/timeseries-p01-027.png",
+        "formula/geometry-p01-016.png",
+        "text/geometry-p01-011.png",
+        "formula/teorverdemishev-p01-019.png"
+      ],
+      "configs": [
+        "ce-q5",
+        "ce-q4",
+        "ce-q8",
+        "ce-f16"
+      ]
+    },
+    "repeat": {
+      "images": [
+        "mixed/timeseries-p01-032.png",
+        "mixed/geometry-p01-029.png",
+        "formula/teorverdemishev-p01-020.png",
+        "mixed/geometry-p01-020.png",
+        "mixed/teorverdemishev-p01-032.png",
+        "mixed/timeseries-p01-021.png",
+        "formula/timeseries-p01-025.png",
+        "text/geometry-p01-012.png",
+        "mixed/teorverdemishev-p01-040.png",
+        "formula/geometry-p01-013.png",
+        "formula/timeseries-p01-027.png",
+        "text/teorverdemishev-p01-026.png",
+        "text/geometry-p01-011.png",
+        "formula/teorverdemishev-p01-008.png",
+        "formula/geometry-p01-016.png",
+        "text/timeseries-p01-012.png",
+        "text/timeseries-p01-013.png",
+        "text/teorverdemishev-p01-001.png"
+      ],
+      "configs": [
+        "ce-q5",
+        "ce-q4",
+        "ce-q8",
+        "ce-f16"
+      ]
+    }
+  },
+  "samples": {
+    "formula/geometry-p01-001.png": {
+      "image_sha256": "f766ad13b9a8f7b52df20c84c45e0c425d7b9be4cb373a1c3bbd43e4dfa3a981",
+      "reference": "$\\angle C = 180^\\circ - \\angle A - \\angle B = 180^\\circ - 120^\\circ = 60^\\circ$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-002.png": {
+      "image_sha256": "61f4300cf2427578cca631cc3ae7b6f06a6e3e2f7a98fbc219e70a30028cfe7c",
+      "reference": "$\\angle ACD = \\angle DCB = 60^\\circ / 2 = 30^\\circ$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-006.png": {
+      "image_sha256": "30fdfc15a467340f4baaec4cadeb4ca296897d889d67d82567d0a8e10195de54",
+      "reference": "$\\angle A = \\arcsin{\\frac{6}{10}}$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-007.png": {
+      "image_sha256": "c234917f95ff44170ec4d8761c1fbdcf86b4384cc770e1dd2710db43c7c595ef",
+      "reference": "$S = \\frac{1}{2}ab = \\frac{1}{2}h\\cdot c$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-008.png": {
+      "image_sha256": "4c9cdadbd6cb2657bcbdb9c9129282db56f662349089164a866b636d81c5afb8",
+      "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-009.png": {
+      "image_sha256": "34859a2b2d891b5979ebb803c7a59480cbaabd60fd059e08ae8e666838ec368e",
+      "reference": "$ab = hc$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-010.png": {
+      "image_sha256": "da80bff35e3ab387027105339dcbccd92630f333c6f971f3bc825c36003f7049",
+      "reference": "$\\triangle AHC \\sim \\triangle ACB$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-013.png": {
+      "image_sha256": "a517b16d28855ef22c054786670ef28e3fad78a9354f1d5cb6e7b0df99d9b8e0",
+      "reference": "$x < 7 < x + 4$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-014.png": {
+      "image_sha256": "a934355bd3007ef818a062cd3ee498d217ee35e7113c598b3c07626ebc4c88c0",
+      "reference": "$7 < x + 4 \\Rightarrow x > 3 \\Rightarrow 3 < x < 7$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-015.png": {
+      "image_sha256": "e68dceaa4307be6f976db072e24c7a000f75b00dfe6851c448f9a17977f318c9",
+      "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-016.png": {
+      "image_sha256": "2e8ebb51668622e395f3f971d6c1d8393771acd2ae78d24eb7d2a7e87c8c8863",
+      "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-017.png": {
+      "image_sha256": "ca66a5217d61eba715d6814a4faab7ca6fd4d9771434940581dee2a3678e661d",
+      "reference": "$EO + OF = 7$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-022.png": {
+      "image_sha256": "e681a9f36bb427a7f9fcd0cd568a45fa85f1d7ea5eff82b7ede547c1a8ea4c0b",
+      "reference": "$\\angle AOD = 2\\alpha$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-024.png": {
+      "image_sha256": "defdace3a2ae647b9b90f1ed928b9b7925e6b571f16ffdec9c4746aca21ac1d5",
+      "reference": "$\\angle DOB = 2\\beta$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-026.png": {
+      "image_sha256": "7592db19d0c4a49c889dbb3140dc16223cf80634f403b9726062a57a5c1fad29",
+      "reference": "$\\alpha + \\beta = 55^\\circ$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-027.png": {
+      "image_sha256": "b22b79e2a9034c7149ed726d9c11f1666a04519aa7d8776f2ebc919c0f7dbbcb",
+      "reference": "$\\angle BOC = 2\\angle CAB = 50^\\circ$",
+      "group": "formula"
+    },
+    "formula/geometry-p01-031.png": {
+      "image_sha256": "aed56a8fb369c17c4dd64cd3ce3ce45b6b37d6b4274297633e26b4ff51f595e9",
+      "reference": "$BE = BC - EC = 18 - 6 = 12$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-006.png": {
+      "image_sha256": "bd635310abc2b6f19c742663b534258d1e44dc46f416a92862d722f3b834189e",
+      "reference": "$\\Omega = \\{HH, HT, TH, TT\\}$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-008.png": {
+      "image_sha256": "81bdc86eaf70632472c999e5c605b6e6d03371cf1555e606794522d881aeadde",
+      "reference": "$\\Omega = \\{T, HT, HHT, HHHT, \\ldots\\}$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-016.png": {
+      "image_sha256": "5774ee64c530b4376a5fc0564e58b5a13b5ce31e4ec7b46741f1e77182fd579c",
+      "reference": "$X(T) = 1$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-017.png": {
+      "image_sha256": "a05ca3f225a54701d81dcc8a5d1074d77146250b6f62482011ba65636a8146a4",
+      "reference": "$X(HHT) = 3$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-019.png": {
+      "image_sha256": "6410e1c93c9282c1f86164800c2079f53701bcd50652f89298a28d523a8319f2",
+      "reference": "$X(HT) = 1$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-020.png": {
+      "image_sha256": "2f348c7138529e2d69d3197550fe15f6e527efadd68ec52df4ea2d9b0434afda",
+      "reference": "$X(TH) = 1$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-021.png": {
+      "image_sha256": "a3b9e0f01fa4c489515eee771dd37cc1a900cf71443529c29e4367faf71c887c",
+      "reference": "$X(TT) = 2$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-024.png": {
+      "image_sha256": "941e4bd35678118b2433aa9f41a886e8117b629fa7d2ad7a4660cc605ee33b30",
+      "reference": "$1,\\ \\forall A \\subseteq \\Omega \\quad P(A) \\in [0;1]$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-025.png": {
+      "image_sha256": "2ff02a8246bee6b180214b3d2110fd0ddd7506edbb1faf57f97e032d72631c0d",
+      "reference": "$3,\\ P(\\Omega) = 1$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-027.png": {
+      "image_sha256": "5a7f04ead8615a19be33a67fcc61218c065aab121bf6dc288471cc00ffdac63f",
+      "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-028.png": {
+      "image_sha256": "485a8b5d2e9b1dd51714d6ec6382e5f3694adcd124b48ea1dd820599d76657ea",
+      "reference": "$S = \\frac{0{,}7}{0{,}09} = \\frac{7}{0{,}9}$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-033.png": {
+      "image_sha256": "9e8dd694be41e57eb01c94a5741a52bee66bc31d1d6a07f758861f19dd3c8c16",
+      "reference": "$P(TT) = 0{,}09$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-034.png": {
+      "image_sha256": "1934f9810e93d12a473f203cfacee0a484820a6203b86b801360f57ffe67f764",
+      "reference": "$P(HT) = P(TH) = 0{,}21$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-035.png": {
+      "image_sha256": "266004583b5ff00c9737f33f51a0c98a7441db1e8102137aac6b28d54363f9a4",
+      "reference": "$P(HH) = 0{,}49$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-038.png": {
+      "image_sha256": "9e0b85cbc3ae04eddba7cc0cdb5b16a8b27f7f05e1b11f7ff20137ce1a9ddf57",
+      "reference": "$P(H^k T) = 0{,}7^k \\cdot 0{,}3$",
+      "group": "formula"
+    },
+    "formula/teorverdemishev-p01-039.png": {
+      "image_sha256": "5d580ad95ffda16b62c15f1dbd9f089f0c38e26ddd8d00cdcf5693306568546b",
+      "reference": "$S = 1\\cdot 0{,}7 + 2\\cdot 0{,}7^2 + 3\\cdot 0{,}7^3 + \\ldots$",
+      "group": "formula"
+    },
+    "formula/timeseries-p01-022.png": {
+      "image_sha256": "29702df4fc0b3a2bec799961e181a1d61ad688de8789df01ac98c3ed699244cd",
+      "reference": "$C_k = \\frac{1}{n}\\sum_{t=k+1}^{n}(y_t-\\bar{y})(y_{t-k}-\\bar{y}),\\quad r_k = \\frac{C_k}{C_0}$",
+      "group": "formula"
+    },
+    "formula/timeseries-p01-025.png": {
+      "image_sha256": "9f5e3d16d52a9649d11585f36cbd9e48550e4f876527f1132d7153c44a1e2864",
+      "reference": "$E[y_t]$",
+      "group": "formula"
+    },
+    "formula/timeseries-p01-026.png": {
+      "image_sha256": "b864b435af1492476f265abe64925017ad99a7f394e43842758d03b51ae3ffc4",
+      "reference": "$D[y_t]$",
+      "group": "formula"
+    },
+    "formula/timeseries-p01-027.png": {
+      "image_sha256": "64117afcf3d0e85ec496938d6208e45efb7460e126e5d292f28224dfb4323bde",
+      "reference": "$\\operatorname{Cov}[y_t,y_{t+k}]$",
+      "group": "formula"
+    },
+    "formula/timeseries-p01-031.png": {
+      "image_sha256": "2712606f195021cd2da26c79eb626e6b5a0384e1750a08a6c9476ee060020e2e",
+      "reference": "$\\hat{y}_t = \\frac{1}{w}\\sum_{n=1}^{w}y_{t-n*s}$",
+      "group": "formula"
+    },
+    "mixed/geometry-p01-003.png": {
+      "image_sha256": "8a52af3a85d909fc8db4f17d96376356d9c1251c8d4e2c86778a1e1df8ebc64d",
+      "reference": "$\\angle ADC = 180^\\circ - \\angle A - \\angle ACD = 180^\\circ - 50^\\circ - 30^\\circ = 100^\\circ$ Ответ",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-018.png": {
+      "image_sha256": "cc99897816989787b7474401b0424f524cca1245fcb7fa2abd8c025f9e6ff139",
+      "reference": "$\\frac{DE}{AC} = \\frac{2}{5} \\Rightarrow \\frac{DE}{15} = \\frac{2}{5} \\Rightarrow DE = 6$ Ответ",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-019.png": {
+      "image_sha256": "1f93409b5b09f8d5b4ca61623e5bdb3ab2fcb3a1962970f65f00519b98ea892a",
+      "reference": "$\\triangle AOC$ — равнобедренный $\\Rightarrow \\angle OAC = \\angle OCA$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-020.png": {
+      "image_sha256": "36ace78856a9895c6a549e1ed2d321e52fdca81933f5a820c14f59ee2944bc0e",
+      "reference": "$\\triangle BOC$ — тоже равнобедренный $\\Rightarrow \\angle OBC = \\angle OCB$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-021.png": {
+      "image_sha256": "8f8a67af63a5f01b4bcc5450ccf51da6b20fb16e61abca157a667bdbc85418a8",
+      "reference": "Пусть $\\angle OAC = \\angle OCA = \\alpha$. По сумме углов треугольника",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-023.png": {
+      "image_sha256": "2c2304c7424df907ee95c3da71109526eff4a1b24d76f92bef56cef07b2fdde1",
+      "reference": "Аналогично для $\\angle OBC = \\angle OCB = \\beta$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-025.png": {
+      "image_sha256": "d2fd88d4c199cebd156c87d130cc15458c98ccb4604d5a223b41ce0946574f19",
+      "reference": "Но $\\angle AOB = \\angle AOD + \\angle DOB = 2\\alpha + 2\\beta = 110^\\circ$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-028.png": {
+      "image_sha256": "53941c04cce6adc6e7a029431f3e9f61ce966174eb75b77f3f4ed1d5dac72781",
+      "reference": "$\\triangle BOC$ — равнобедренный т.к. $OB = OC = r$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-029.png": {
+      "image_sha256": "7c5c17eaa8611e93a355d13808eb63737ab397ff5364aa32e44ca01d5102dd35",
+      "reference": "Ответ: $\\angle ABC = 65^\\circ$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-032.png": {
+      "image_sha256": "b0f946340fe442ee0e6a7580936c7de6a2e2903951d0de4f363fa7ead412d7ea",
+      "reference": "Ответ: $BE = 12$, $EC = 6$",
+      "group": "mixed"
+    },
+    "mixed/geometry-p01-033.png": {
+      "image_sha256": "fd04466366d21f01195b226349e778d1ee876772b4d36286d0320292e11f2dc6",
+      "reference": "Ответ: углы $\\triangle$ равны $30^\\circ$, $60^\\circ$ и $90^\\circ$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-003.png": {
+      "image_sha256": "fda51fe52a36bb180ffb033ad70322279d92f05e9c390acc39c38753c60811b8",
+      "reference": "$\\Omega$ — множество исходов эксперимента",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-009.png": {
+      "image_sha256": "76dc9ff13ae65e7101cd7448d8aecd1fbd6cb1faf2a105c64c41e519af54a0a3",
+      "reference": "$\\Omega$ не обязательно числовое",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-011.png": {
+      "image_sha256": "416c2dbdc3c29e215dd2084098237eb0575daa75c85c9e3bf9b208121e9cb03e",
+      "reference": "Событие $A$ — это подмножество $\\Omega$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-013.png": {
+      "image_sha256": "3c0e989fa8c23b43b011c18c653e52ba3a10812b2d9c31d84dda1d2d33c6aecc",
+      "reference": "$B = \\{$«в 1-ый раз выпал орел»$\\} = \\{TH, TT\\}$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-015.png": {
+      "image_sha256": "9c565f47b81e9adc42579b083421b8d7e4f0291349332f05869123e03a321a85",
+      "reference": "Пример 2. $X$ — число бросков",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-029.png": {
+      "image_sha256": "1758fe5513e153a5a93d7619b9dc4a1935613365e04660ec866e1163f6ed4f6f",
+      "reference": "Обозначение: $\\mathbb{E}(X)$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-031.png": {
+      "image_sha256": "7b1bdeda1986a50fa86c1b1122802a4ee040dd811ed721ba7de25604cc5b1090",
+      "reference": "Пусть $P(T) = 0{,}3$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-032.png": {
+      "image_sha256": "923d4bca544c9d63b04e141bdc9de26922e387cf1220f0db89d0db04eec495bb",
+      "reference": "$X$ — число орлов",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-037.png": {
+      "image_sha256": "66a88335b29d3f7b3c6a461931c8e2c54f780e3ebf6ebbad28a7a5cd72952672",
+      "reference": "Вероятность орла в отдельном броске $P(T) = 0{,}3$",
+      "group": "mixed"
+    },
+    "mixed/teorverdemishev-p01-040.png": {
+      "image_sha256": "27f21379eb93dedc010b460c31d931b4bb9c9b10dce0d50a5538811063efff0d",
+      "reference": "Сумма бесконечной геом. прогрессии $\\frac{b_1}{1-q}$",
+      "group": "mixed"
+    },
+    "mixed/timeseries-p01-021.png": {
+      "image_sha256": "306e84c699627b76234572d5568dd0de246f4fb424f1bb09688f22f52440c9c3",
+      "reference": "Значение $Y_{t-k}$ называется лагом порядка $k$",
+      "group": "mixed"
+    },
+    "mixed/timeseries-p01-032.png": {
+      "image_sha256": "d19200274d172f7c65aee24c32c2ef47ebae5625ed0b24df29836b977a1a2d89",
+      "reference": "SMA ($\\mathrm{window}=3$, $\\mathrm{seasonality}=7$)",
+      "group": "mixed"
+    },
+    "text/geometry-p01-011.png": {
+      "image_sha256": "c8f7adc814d5ed2c5c962211d35ac4c9612f9588c84092d1c32fd57bfaabe3a1",
+      "reference": "Катет в квадрате равен гипотенузе",
+      "group": "text"
+    },
+    "text/geometry-p01-012.png": {
+      "image_sha256": "a34da1f6840a12410d339e4d6f619f13c570641f11f59d947c0cd704986df73c",
+      "reference": "на его проекцию на гипотенузу.",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-001.png": {
+      "image_sha256": "0752e72bf0b7bb22a20bd8c77187afcd0c74e4804980349f0b93a2c573f8c3ed",
+      "reference": "Борис Демешев",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-002.png": {
+      "image_sha256": "feec4d16291a2a03a4c54fb90de52ece243b22ae7a72acf4c00dd2b75f2646e6",
+      "reference": "Язык теории вероятностей",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-004.png": {
+      "image_sha256": "95b5c0033cc5903e330f41abee5b4d43ef4213ed6a618e0be0eb387d34b8f2ca",
+      "reference": "Пример:",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-005.png": {
+      "image_sha256": "4659428fbab47c9b8fd081dd53cd833a6f6428bb73f01484d0ad86550ebe3bb6",
+      "reference": "1. Подбрасываем монетку 2 раза",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-007.png": {
+      "image_sha256": "f9fa22ca923e4e37dea35fb446c6b5669d1f03ca67b76e26334dc1595deb6d6d",
+      "reference": "H — heads, T — tails",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-010.png": {
+      "image_sha256": "412395691ce0ac6d72c6724f32bc2e29c38edd5cdb6ed0db3d677947c463cf4a",
+      "reference": "потом модифицируем определение",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-012.png": {
+      "image_sha256": "57bf3ace14390fa6f7380dcece801c3c48be8a66d396208a0366e5da3145a82d",
+      "reference": "(Что такое событие?)",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-014.png": {
+      "image_sha256": "e34fd0e02b7443a594160faadf4c410f755ea5ec5b8acf63d61087baa4a44814",
+      "reference": "События обычно заглавные буквы начала английского алфавита",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-018.png": {
+      "image_sha256": "f38dcbb1b19e257892cafabf181fb6b7fd06a323a8d423aabc67ad9e35ebdb18",
+      "reference": "Число выпавших орлов",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-022.png": {
+      "image_sha256": "f5646dab1ff6b486ac9d48488814e631ed472a034a5a2ecce132594e46355fbe",
+      "reference": "Традиция обозначения случайной величины:",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-023.png": {
+      "image_sha256": "a8a9ecdcedb8dc9a7549ecd61445b86d5db6cbe5e67f9d413a442bd6e1b83802",
+      "reference": "(не обязательно заглавные)",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-026.png": {
+      "image_sha256": "be422f6ddaf5e1b9b0736eeed7444091708066593c39e1fda48590ad9531218a",
+      "reference": "Свойство",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-030.png": {
+      "image_sha256": "187cab7593dfb84cd0c7b30a0b031af8f51a19864ff1e5bba12c4f3d236e4171",
+      "reference": "Эксперимент №1",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-036.png": {
+      "image_sha256": "2c24dc48b3f7d26ee6f04fe5333745dda924fafc16b92899a5fce4e0d6aa012e",
+      "reference": "Примеры",
+      "group": "text"
+    },
+    "text/teorverdemishev-p01-041.png": {
+      "image_sha256": "8c1c0cea40d019d71d3f5e4f36ad37f7cf2c933fc94bc6bb957250a54cf8c8e4",
+      "reference": "Семинар 1",
+      "group": "text"
+    },
+    "text/timeseries-p01-001.png": {
+      "image_sha256": "fe60e5161c702796f57b1de9d36bf96beca4c47c3f62328b3d948dda34f89f82",
+      "reference": "Временные ряды #1",
+      "group": "text"
+    },
+    "text/timeseries-p01-002.png": {
+      "image_sha256": "6b22933ce48a86b46eb4314c2ce7e02c2a89d31ee9a359b83a78fd42aaeca06b",
+      "reference": "Типы временных рядов:",
+      "group": "text"
+    },
+    "text/timeseries-p01-003.png": {
+      "image_sha256": "1274187e3f53de1da3906ddfae8475ef77d683f0b3e94de342174c9ebd538ad8",
+      "reference": "1. По частоте замеров",
+      "group": "text"
+    },
+    "text/timeseries-p01-004.png": {
+      "image_sha256": "3ef0b9732afb05354ccf3cf6c6f79f2a43dd7c326297a5c67624b61f796a5dfa",
+      "reference": "регулярные",
+      "group": "text"
+    },
+    "text/timeseries-p01-005.png": {
+      "image_sha256": "5bd4f70046186aa17cc46a68473afb0c3a5c9ea7f67c9d1c0f07cce270ec431d",
+      "reference": "нерегулярные",
+      "group": "text"
+    },
+    "text/timeseries-p01-006.png": {
+      "image_sha256": "73cfa272ecb59912793defbeb7417238cc65a0a6f80e4d870e249afb64bd2665",
+      "reference": "2. Сколько рядов в датасете",
+      "group": "text"
+    },
+    "text/timeseries-p01-007.png": {
+      "image_sha256": "45d4777afb060a96025568392222ed25d311ad3ea65da60e5e8d5eba440d5fe8",
+      "reference": "Univariate",
+      "group": "text"
+    },
+    "text/timeseries-p01-008.png": {
+      "image_sha256": "273138aca2b49fa6af53d686aa5716f3d05068cc35027d845fc50c4039e8810d",
+      "reference": "Multivariate",
+      "group": "text"
+    },
+    "text/timeseries-p01-009.png": {
+      "image_sha256": "506c9a8053f26c7fa1c3f1b1664906483153da0c518e6065d8c3981a97d4edd1",
+      "reference": "3. Структура датасета",
+      "group": "text"
+    },
+    "text/timeseries-p01-010.png": {
+      "image_sha256": "70ebf018755d98feb638843dd5bae068dd7917112a8de57b41af47143faf040e",
+      "reference": "измерения для одного объекта",
+      "group": "text"
+    },
+    "text/timeseries-p01-011.png": {
+      "image_sha256": "ff4b29900d14ebe8e89c9c86d161c098676e5b15751978d11b2471ad4e2dce7c",
+      "reference": "4. Наличие иерархии",
+      "group": "text"
+    },
+    "text/timeseries-p01-012.png": {
+      "image_sha256": "ee749e54557579eadaf1332120da760d8465f1f7a9eb928e21f528f6c5ab9708",
+      "reference": "Смешанные",
+      "group": "text"
+    },
+    "text/timeseries-p01-013.png": {
+      "image_sha256": "3f418ed0d9510fa8a19d6a7bb1bd094db5266dcc12d05edb22d14d329557929c",
+      "reference": "Компоненты временного ряда:",
+      "group": "text"
+    },
+    "text/timeseries-p01-014.png": {
+      "image_sha256": "dfae7218259c35d3031cf0ccdbe2a6b7799b2cdf2510d09a88dcac8861761af1",
+      "reference": "- тренд — плавное долгосрочное изменение уровня ряда",
+      "group": "text"
+    },
+    "text/timeseries-p01-015.png": {
+      "image_sha256": "8678d1a24cf331071013ad1fa3d6024a4f09a1cc1cf9fe6ed6dbcad815d1c107",
+      "reference": "- Сезонность — циклическое изменение уровня ряда с постоянным периодом",
+      "group": "text"
+    },
+    "text/timeseries-p01-016.png": {
+      "image_sha256": "f9a173acdddaed2f2044040a29be69714feda8c04c8f37405f3b7567363d944c",
+      "reference": "- Ошибка — непрогнозируемая случайная компонента ряда",
+      "group": "text"
+    },
+    "text/timeseries-p01-017.png": {
+      "image_sha256": "1add8dded6fc2df6cb97ca4f6e89800b2ac8a70d25831d8926a5e4967b48fa31",
+      "reference": "Автокорреляция",
+      "group": "text"
+    },
+    "text/timeseries-p01-018.png": {
+      "image_sha256": "2e3a4b37d23026651475531917555b3e62c8cf4eb5c070f9b70de9ab6b877a02",
+      "reference": "Классический ML",
+      "group": "text"
+    },
+    "text/timeseries-p01-023.png": {
+      "image_sha256": "28c1800f06069f0db02643f90841f04ad88c00f7d4ab6f00c49384350e2e8880",
+      "reference": "График автокорреляционной функции",
+      "group": "text"
+    },
+    "text/timeseries-p01-024.png": {
+      "image_sha256": "9bcfa2b9893a17ecf460c2874f3b5dbaf30ba19526b1c2b709950c0f2da016a6",
+      "reference": "Стационарность",
+      "group": "text"
+    },
+    "text/timeseries-p01-028.png": {
+      "image_sha256": "b446803d1739cc316bed76021a489f685562702192ef50f387f261d7767c288d",
+      "reference": "Стат. тесты: тест Дики-Фуллера",
+      "group": "text"
+    },
+    "text/timeseries-p01-029.png": {
+      "image_sha256": "ff3f93edc5b03bb9b7854971be2cd3d9ba08bdc3e284bf2b128b9a084f94cc88",
+      "reference": "KPSS",
+      "group": "text"
+    },
+    "text/timeseries-p01-030.png": {
+      "image_sha256": "93d34832414fb6bf13f78b17f724a917dfcdd48b8a433fbd32104bb91cd6d0e9",
+      "reference": "Seasonal Moving Average",
+      "group": "text"
+    }
+  }
+}

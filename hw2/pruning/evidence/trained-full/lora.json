@@ -1,0 +1,15 @@
+{
+  "adapter_sha256": "f798c777180d8eb1aacc521f0bce8e1a2284d1a5daca8a228629fb7d439233bb",
+  "rank": 8,
+  "scale": 2,
+  "decoder": {
+    "matrices": 56,
+    "identical_values": 77070336,
+    "max_abs": 0.0
+  },
+  "vision": {
+    "matrices": 96,
+    "identical_values": 157286400,
+    "max_abs": 0.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "role": "matched full-depth CE control, fixed at step 216 from dev",
+  "source": "../learning/selection.json",
+  "winner": {
+    "name": "full-ce",
+    "epoch": 3,
+    "passed": true,
+    "formula_exact": 9,
+    "text_cer": 0.08990318118948824,
+    "mixed_cer": 0.17906137184115523
+  },
+  "candidates": [
+    {
+      "name": "full-ce",
+      "epoch": 1,
+      "passed": true,
+      "formula_exact": 7,
+      "text_cer": 0.1715076071922545,
+      "mixed_cer": 0.26498194945848375
+    },
+    {
+      "name": "full-ce",
+      "epoch": 2,
+      "passed": true,
+      "formula_exact": 8,
+      "text_cer": 0.10096818810511757,
+      "mixed_cer": 0.14657039711191336
+    },
+    {
+      "name": "full-ce",
+      "epoch": 3,
+      "passed": true,
+      "formula_exact": 9,
+      "text_cer": 0.08990318118948824,
+      "mixed_cer": 0.17906137184115523
+    }
+  ],
+  "production_accepted": false
+}

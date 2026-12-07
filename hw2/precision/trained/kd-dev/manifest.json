@@ -1,0 +1,586 @@
+{
+  "runtime": "b13083",
+  "runtime_sha256": "4f93ed7028b726f0df2db407d81621d939c7afff92625abd48ae1bba8f74bed6",
+  "prompt": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений.",
+  "macOS": "27.2.1",
+  "chip": "Apple M4 Pro",
+  "python": "3.12.11",
+  "pillow": "12.2.0",
+  "max_tokens": 128,
+  "seed": 42,
+  "pairs": {
+    "fp16": [
+      "f16",
+      "f16"
+    ],
+    "q8": [
+      "Q8_0",
+      "Q8_0"
+    ],
+    "q8-f16": [
+      "Q8_0",
+      "f16"
+    ],
+    "f16-q8": [
+      "f16",
+      "Q8_0"
+    ],
+    "q4-f16": [
+      "Q4_K_M",
+      "f16"
+    ],
+    "q4-q8": [
+      "Q4_K_M",
+      "Q8_0"
+    ],
+    "q5-q8": [
+      "Q5_K_M",
+      "Q8_0"
+    ],
+    "bare-q4": [
+      "Q4_K_M",
+      "Q8_0-cal-v28"
+    ],
+    "bare-q8": [
+      "Q8_0",
+      "Q8_0-cal-v28"
+    ],
+    "kd-f16": [
+      "f16-trained-v28",
+      "f16-trained-v28"
+    ],
+    "kd-q8": [
+      "Q8_0-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "kd-q4": [
+      "Q4_K_M-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "kd-q5": [
+      "Q5_K_M-trained-v28",
+      "Q8_0-trained-v28"
+    ],
+    "ce-f16": [
+      "f16-trained-full",
+      "f16-trained-full"
+    ],
+    "ce-q8": [
+      "Q8_0-trained-full",
+      "Q8_0-trained-full"
+    ],
+    "ce-q4": [
+      "Q4_K_M-trained-full",
+      "Q8_0-trained-full"
+    ],
+    "ce-q5": [
+      "Q5_K_M-trained-full",
+      "Q8_0-trained-full"
+    ]
+  },
+  "image_tokens": 225,
+  "base_manifest_sha256": "915fb1bafbae62b76794e8d9d1954d7c0735b815657176ecd37b24f37fe5e81d",
+  "models": {
+    "Qwen2-VL-2B-Instruct-Q4_K_M.gguf": {
+      "bytes": 986046944,
+      "sha256": "f90ed9ec189feb0830f9a31c8736fcb9d07b8b33f6c9e3d1c296f2c31625ea88"
+    },
+    "Qwen2-VL-2B-Instruct-Q4_K_M-trained-v28.gguf": {
+      "bytes": 986046528,
+      "sha256": "0b65f2b020064bfbe4e14a159c8426891febdf918bbbcd60375cfd637d20e8ff"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 1646571488,
+      "sha256": "b69ad8c2836088623c7ae03edf2bcd6ab7e567b7cafcf045e4d8d550127e4456"
+    },
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+      "bytes": 1646571072,
+      "sha256": "0090c14e78f57b0141945c5fd4827e0cd04eab133644abb552ebd205617faea5"
+    },
+    "Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 3093667808,
+      "sha256": "ec8b6dc5fd686f12b7d74850561f74b779db67424e477403fc043b98a0f40752"
+    },
+    "Qwen2-VL-2B-Instruct-f16-trained-v28.gguf": {
+      "bytes": 3093667392,
+      "sha256": "8decc5225213d6e11c2cb3742abfe677234e88ec9ad1cbbf9d9cc0ccb04be659"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0.gguf": {
+      "bytes": 709883360,
+      "sha256": "8a0e774bbcccedf7c0f27905a8197035a37647e762c18d76bf690b0227b1eff7"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-cal-v28.gguf": {
+      "bytes": 626055136,
+      "sha256": "d4b831493af41a270fd421c676e3d36abf1f7b4d9483c6e66216aa1c052551af"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-v28.gguf": {
+      "bytes": 626054752,
+      "sha256": "cc65f450476df313ba0914f6364518d53b5b2878366c64f0919cd7d308493d06"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16.gguf": {
+      "bytes": 1331656160,
+      "sha256": "ecb20cabcdd8dbc277de06bd6eb980aeb2adfaaba9f199a434e328d205675d03"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-f16-trained-v28.gguf": {
+      "bytes": 1174099552,
+      "sha256": "3c3e251037a35a7cee4d201548f5186471ce3b1323890bf03b7b5b873651d56c"
+    }
+  },
+  "public_dev_sha256": "7761142f79cd3cf2ad48a1131d222b3bc17015f61ab8e5fd571a16b37d7786d3",
+  "blocks": {
+    "first": {
+      "images": [
+        "mw-00000b332dcd6fe5",
+        "mw-0005d0be8e507b24",
+        "mw-00061be0501a1fa8",
+        "mw-00146a32fdab9e8e",
+        "mw-0019bb8e97507f8e",
+        "mw-001f0f96215e2d84",
+        "mw-0023e88388577dc1",
+        "mw-00253e181f0200ab",
+        "mw-002651244bc93554",
+        "mw-002c168eb422aab9",
+        "mw-003921302c543b2c",
+        "mw-004466873ec97648",
+        "ru-2707-1--mw-00000b332dcd6fe5",
+        "ru-2707-3--mw-0005d0be8e507b24",
+        "ru-2780-2--mw-00061be0501a1fa8",
+        "ru-2756-1--mw-00146a32fdab9e8e",
+        "ru-2756-3--mw-0019bb8e97507f8e",
+        "ru-2781-2--mw-001f0f96215e2d84",
+        "ru-2722-3--mw-0023e88388577dc1",
+        "ru-2722-7--mw-00253e181f0200ab",
+        "ru-2705-4--mw-002651244bc93554",
+        "ru-2777-1--mw-002c168eb422aab9",
+        "ru-2777-4--mw-003921302c543b2c",
+        "ru-2683-5--mw-004466873ec97648",
+        "ru-2707-1",
+        "ru-2707-3",
+        "ru-2780-2",
+        "ru-2756-1",
+        "ru-2756-3",
+        "ru-2781-2",
+        "ru-2722-3",
+        "ru-2722-7",
+        "ru-2705-4",
+        "ru-2777-1",
+        "ru-2777-4",
+        "ru-2683-5"
+      ],
+      "configs": [
+        "bare-q4",
+        "kd-f16",
+        "kd-q8",
+        "kd-q4"
+      ]
+    },
+    "second": {
+      "images": [
+        "mw-000453d57c3d334d",
+        "mw-0005ea8e21185d36",
+        "mw-0013be3abc070fb7",
+        "mw-00184588166a4dac",
+        "mw-001f0c3d8940f546",
+        "mw-00235ec3dee919dd",
+        "mw-00245713d08b4f1a",
+        "mw-0025484cf71c8ab7",
+        "mw-002b6a98000765fb",
+        "mw-003169384315282b",
+        "mw-0040a950663bd899",
+        "mw-0047f70eafca2534",
+        "ru-2707-2--mw-000453d57c3d334d",
+        "ru-2780-1--mw-0005ea8e21185d36",
+        "ru-2780-3--mw-0013be3abc070fb7",
+        "ru-2756-2--mw-00184588166a4dac",
+        "ru-2781-1--mw-001f0c3d8940f546",
+        "ru-2781-3--mw-00235ec3dee919dd",
+        "ru-2722-4--mw-00245713d08b4f1a",
+        "ru-2705-2--mw-0025484cf71c8ab7",
+        "ru-2705-5--mw-002b6a98000765fb",
+        "ru-2777-3--mw-003169384315282b",
+        "ru-2683-1--mw-0040a950663bd899",
+        "ru-2683-8--mw-0047f70eafca2534",
+        "ru-2707-2",
+        "ru-2780-1",
+        "ru-2780-3",
+        "ru-2756-2",
+        "ru-2781-1",
+        "ru-2781-3",
+        "ru-2722-4",
+        "ru-2705-2",
+        "ru-2705-5",
+        "ru-2777-3",
+        "ru-2683-1",
+        "ru-2683-8"
+      ],
+      "configs": [
+        "kd-q4",
+        "kd-q8",
+        "kd-f16",
+        "bare-q4"
+      ]
+    }
+  },
+  "samples": {
+    "ru-2707-1": {
+      "image_sha256": "9f9d85a8285ba4a4aaf46a266f3b6560949451269f735288ffe2bd9d859dffc9",
+      "reference": "осение. Земля жёлто-ораньже-",
+      "group": "text"
+    },
+    "ru-2707-2": {
+      "image_sha256": "0938ca13094050262c303f6bca503ad7f8416e95859bd09ad4bf77fde9849fa0",
+      "reference": "ручьях чистая. Хорошо дыша-",
+      "group": "text"
+    },
+    "ru-2707-3": {
+      "image_sha256": "658a622d66e16903bd7252ae030f5fc31bb90bc7f09757db1040092b2be6dddb",
+      "reference": "тёплый. Деревья жёлтые",
+      "group": "text"
+    },
+    "ru-2780-1": {
+      "image_sha256": "ff5ebe367bd23d41810bf6976dc0294bedcf6e838a50636888c253489141d332",
+      "reference": "благодаря которому человек способен ме-",
+      "group": "text"
+    },
+    "ru-2780-2": {
+      "image_sha256": "0c158fe74573966dc6a334faf5638693c76bf09106db4a5b06266e5dd3772be0",
+      "reference": "ного, но потом Наташа очаровала его сво",
+      "group": "text"
+    },
+    "ru-2780-3": {
+      "image_sha256": "6c9fa6157e5d6cd6177dcdf4be7f66b356dbcd9024a146d05e9f57ab160416da",
+      "reference": "Для меня любовь- это то высокое чувство,",
+      "group": "text"
+    },
+    "ru-2756-1": {
+      "image_sha256": "719d2e6777bb7d4698e528dce8655f94d135033281410d47d1de1285d624c542",
+      "reference": "червь в орехе, то печаль в сердце.",
+      "group": "text"
+    },
+    "ru-2756-2": {
+      "image_sha256": "f0ad020d010faa1476c07c65f74a58c8158076310c94136ff756a87670075b9a",
+      "reference": "показались точно маленькие",
+      "group": "text"
+    },
+    "ru-2756-3": {
+      "image_sha256": "67cebd082a543ec58c5c5660006463b516881b840a61382553f7aed04a96be22",
+      "reference": "зависти, добрый- от радости. Что",
+      "group": "text"
+    },
+    "ru-2781-1": {
+      "image_sha256": "c297b64f097bdc9d90b7dffe479c991c6efee83e9439572299fe40bd30a4cc0a",
+      "reference": "шевный разлад, человека начинают грызть",
+      "group": "text"
+    },
+    "ru-2781-2": {
+      "image_sha256": "0ca8ac4a8f0bdcb987bb6e602a1c0c5c94be2ce3e0a2b55776441506f366e267",
+      "reference": "до бороться. Но измена может легко раз-",
+      "group": "text"
+    },
+    "ru-2781-3": {
+      "image_sha256": "84f701540682294428c77c8fcd8febc0038046ddb87d92df69ee0198989c597a",
+      "reference": "негативным последствиям, таким как ду-",
+      "group": "text"
+    },
+    "ru-2722-3": {
+      "image_sha256": "47fd0f642b3cab9e67f0156ac8382f662a4c022d6656d6d2a35f50b5991d36f2",
+      "reference": "краские, лес, под ногами.",
+      "group": "text"
+    },
+    "ru-2722-4": {
+      "image_sha256": "4d6251276862bfbf837c59ead9d456cc0c9c533fd907eacd5d414055815046bf",
+      "reference": "И Ваня заснул.",
+      "group": "text"
+    },
+    "ru-2722-7": {
+      "image_sha256": "18badb048a30bcd022574a94f1a564b1f04a65c5ace328d802ddbfa9a7b7bf84",
+      "reference": "Всё было в порядке.",
+      "group": "text"
+    },
+    "ru-2705-2": {
+      "image_sha256": "ca34a5ed2209e587a643996e4ab2500ce5bfc44f993dbfe6632f34c98f5ba830",
+      "reference": "Семнадцатое мая .",
+      "group": "text"
+    },
+    "ru-2705-4": {
+      "image_sha256": "d3c14aab8362d410b2d09cc3d68cc2ab5c487feb35e2fa645d08e64ae10415c2",
+      "reference": "террасса , упреждение , эвкалипт , юный, январский .",
+      "group": "text"
+    },
+    "ru-2705-5": {
+      "image_sha256": "d2394cab8f3dd38c5fe6219a6e52f2f4e6763fd6f29939d8439433ef160cd3ee",
+      "reference": "перила , румяный , свиной , телеграмма , сирень ,",
+      "group": "text"
+    },
+    "ru-2777-1": {
+      "image_sha256": "65fa35ff86fb364724c2be0a8f2f9959b02799963c147586474caa7b20ac7489",
+      "reference": "Д дедушкой приехали к врачу",
+      "group": "text"
+    },
+    "ru-2777-3": {
+      "image_sha256": "b659fe6c3ff44002b2722d63c7ebc38edd8e88a500f828e3729205b71cbc3432",
+      "reference": "его к 2 ветелинару Вот молчик",
+      "group": "text"
+    },
+    "ru-2777-4": {
+      "image_sha256": "0e6626c4148cfe76db37760315848c9e9377f9434b6d3da710c9441ee6599b89",
+      "reference": "виноват что они попались в плен",
+      "group": "text"
+    },
+    "ru-2683-1": {
+      "image_sha256": "52d0387ac9b2c71ba0930983df8531e7792d7569bdf65ae6c3c5ba3a6a6ee000",
+      "reference": "После грозы.",
+      "group": "text"
+    },
+    "ru-2683-5": {
+      "image_sha256": "636b617a803254403b92214b1c2bf5d379663a5fc7c55be85c6d05026102b4be",
+      "reference": "Третье февраля.",
+      "group": "text"
+    },
+    "ru-2683-8": {
+      "image_sha256": "43d921d6fe5fccd6f8fd4570f421de28e96cfe6ed072f584bed5109c249d31ac",
+      "reference": "и по этому моя Мача любит кота",
+      "group": "text"
+    },
+    "mw-00000b332dcd6fe5": {
+      "image_sha256": "a9af0d58ecce1e39dea02f874475a8162b61429de097ad80386600364ab3a84c",
+      "reference": "$(\\begin{matrix}j\\\\ m+1\\end{matrix})$",
+      "group": "formula"
+    },
+    "mw-000453d57c3d334d": {
+      "image_sha256": "444ab2f8389c71274c62344a04aa62fa6d69bac34c5cce736de46a7f179e0943",
+      "reference": "$\\int_{E}f(x)\\mu(dx)$",
+      "group": "formula"
+    },
+    "mw-0005d0be8e507b24": {
+      "image_sha256": "4fb223411e69ef1aa50fcd8fbde7b7c258a3a7de3320841c66c853002f5ec6df",
+      "reference": "$\\overline{z}=1-i\\sqrt{\\nu}$",
+      "group": "formula"
+    },
+    "mw-0005ea8e21185d36": {
+      "image_sha256": "373b4711208cddcdac9accb87e54783d4ac28bb2c8629508e797ce596fef6472",
+      "reference": "$S=\\int_{M}BF$",
+      "group": "formula"
+    },
+    "mw-00061be0501a1fa8": {
+      "image_sha256": "9075b7b2010da337d1ee3ae7ca35be0151fda2c1b37efdb4788828947d3791f3",
+      "reference": "$Q:=\\bigcup_{\\sigma\\in\\sigma(T_{0})}Q_{\\sigma}$",
+      "group": "formula"
+    },
+    "mw-0013be3abc070fb7": {
+      "image_sha256": "fde9dd309d2ae8df58c7b898e56d097c194fae8b099e348bc8986f857df261fc",
+      "reference": "$\\frac{1}{\\sqrt{d}_{u}}$",
+      "group": "formula"
+    },
+    "mw-00146a32fdab9e8e": {
+      "image_sha256": "5c5b155dacd6c6307187883cb02fdbfcf5b7cf917b97f8070afd05d53df371e4",
+      "reference": "$\\frac{d^{2}x}{dt^{2}}$",
+      "group": "formula"
+    },
+    "mw-00184588166a4dac": {
+      "image_sha256": "b8695816ce2b6e6ec6a674df49abb7c823452a9aee43d5a7825f36f219bcd69b",
+      "reference": "$\\frac{dP}{d\\tau}$",
+      "group": "formula"
+    },
+    "mw-0019bb8e97507f8e": {
+      "image_sha256": "472374a15d43265083e9231d925e58825133c5d01f7d92f79d034154b7014a79",
+      "reference": "$\\int x\\cdot dx$",
+      "group": "formula"
+    },
+    "mw-001f0c3d8940f546": {
+      "image_sha256": "2addbf36e9c081ee148b355e63392c33d9df989f2debca1cbd776fa838f73c49",
+      "reference": "$\\frac{dC_{U}}{dC_{W}}$",
+      "group": "formula"
+    },
+    "mw-001f0f96215e2d84": {
+      "image_sha256": "58ef845ad0f933095b96163d432d249b693ee31d2092f5dba7ba4c4b9083b3f5",
+      "reference": "$\\tilde{C}_{8}$",
+      "group": "formula"
+    },
+    "mw-00235ec3dee919dd": {
+      "image_sha256": "dc1e5af7d299deb6b0da56868dc8104b8350a901b06f471bdd31a552c9c3aafb",
+      "reference": "$\\int_{0}^{\\infty}\\frac{sin(x)}{x}dx$",
+      "group": "formula"
+    },
+    "mw-0023e88388577dc1": {
+      "image_sha256": "05a63d687e0f5af0072c772b14f218e4cf86c7060ae90edbddc52f0de9111daa",
+      "reference": "$V=(\\begin{matrix}0&1\\\\ 1&0\\end{matrix})$",
+      "group": "formula"
+    },
+    "mw-00245713d08b4f1a": {
+      "image_sha256": "90502737e4f69b3303094429d7ee2a277a321ea9068b0a1b05c84bd8c70c3a5f",
+      "reference": "$R=\\int_{0}^{\\tau}X(s)ds$",
+      "group": "formula"
+    },
+    "mw-00253e181f0200ab": {
+      "image_sha256": "64557829800d83c86b81de80a63ea899b7b2e4bdf10142ae4619470644834d17",
+      "reference": "$T=(\\begin{matrix}1&0\\\\ 1&0\\end{matrix})$",
+      "group": "formula"
+    },
+    "mw-0025484cf71c8ab7": {
+      "image_sha256": "03f63ccd34186dd37071ff2e3dc3e9824ee8d815d3c5cde370c0b4c83eb90db5",
+      "reference": "$F$",
+      "group": "formula"
+    },
+    "mw-002651244bc93554": {
+      "image_sha256": "b35d9f18340c07abbc4be0bfed07768f813dddbd61cd9ace0df79cfb50282381",
+      "reference": "$\\int_{A}P_{A}dA=1$",
+      "group": "formula"
+    },
+    "mw-002b6a98000765fb": {
+      "image_sha256": "53d72a76422a35c2c5f1b71a5f333bddea024b7491ac0df856a17194e43c4c6d",
+      "reference": "$\\frac{\\partial\\varphi}{\\partial t}(x,t)=F(\\varphi).$",
+      "group": "formula"
+    },
+    "mw-002c168eb422aab9": {
+      "image_sha256": "68aa155f05f04b717e2bc9cfda2acb2a4ea04ad22481159d53a4e5681837ddc3",
+      "reference": "$10^{-12}W/\\sqrt{Hz}$",
+      "group": "formula"
+    },
+    "mw-003169384315282b": {
+      "image_sha256": "ee9fabe96c53e496b7603a8ad2574f9447ad31eb35a076fa89a6f5b32caa7bdb",
+      "reference": "$\\int x^{s}\\phi(x)dx$",
+      "group": "formula"
+    },
+    "mw-003921302c543b2c": {
+      "image_sha256": "5940603c54ff73936011b049ef442e07ad6360d59ac8fdb8a95dbbbe21ad4610",
+      "reference": "$\\frac{d^{2}u}{dx^{2}}-u=0$",
+      "group": "formula"
+    },
+    "mw-0040a950663bd899": {
+      "image_sha256": "78df1ba61a986be03cd0979c6b116e47a7bfe8e6709387804924569ebd9eb2ad",
+      "reference": "$pz\\overline{z}+gz+\\overline{gz}=q$",
+      "group": "formula"
+    },
+    "mw-004466873ec97648": {
+      "image_sha256": "7fb348c304a6e2c2e8b00ba508fdfe303bba88179d612a2a8930e4d9ca528205",
+      "reference": "$o_{n}(R)$",
+      "group": "formula"
+    },
+    "mw-0047f70eafca2534": {
+      "image_sha256": "be31cbf036135644bd0856557027d3e272754e85b1abda79c9895fea193eabf5",
+      "reference": "$[\\begin{matrix}a\\\\ b\\\\ c\\end{matrix}]$",
+      "group": "formula"
+    },
+    "ru-2707-1--mw-00000b332dcd6fe5": {
+      "image_sha256": "df01b5468d649f632ab4ab88e9e7d9f77d2d8204243c5e7b38c8ab504344cb3e",
+      "reference": "осение. Земля жёлто-ораньже- $(\\begin{matrix}j\\\\ m+1\\end{matrix})$",
+      "group": "mixed"
+    },
+    "ru-2707-2--mw-000453d57c3d334d": {
+      "image_sha256": "c5d714666e85224203440473f6316fb9205ecd32854c457ae4838897d652f99a",
+      "reference": "ручьях чистая. Хорошо дыша- $\\int_{E}f(x)\\mu(dx)$",
+      "group": "mixed"
+    },
+    "ru-2707-3--mw-0005d0be8e507b24": {
+      "image_sha256": "c789844cfb2da393f5b95b30280dd0710c63a4305c868c52143cdfe4427d1d23",
+      "reference": "тёплый. Деревья жёлтые $\\overline{z}=1-i\\sqrt{\\nu}$",
+      "group": "mixed"
+    },
+    "ru-2780-1--mw-0005ea8e21185d36": {
+      "image_sha256": "2d3f9a373806f870b0cfd03e0c2e3a783aa3b1297e1a9c0b2803c3116e0aa3dd",
+      "reference": "благодаря которому человек способен ме- $S=\\int_{M}BF$",
+      "group": "mixed"
+    },
+    "ru-2780-2--mw-00061be0501a1fa8": {
+      "image_sha256": "c62b5c2ab72003d7f1072d65f9d494a2abf9957be89dea0306b3c2933623e1dd",
+      "reference": "ного, но потом Наташа очаровала его сво $Q:=\\bigcup_{\\sigma\\in\\sigma(T_{0})}Q_{\\sigma}$",
+      "group": "mixed"
+    },
+    "ru-2780-3--mw-0013be3abc070fb7": {
+      "image_sha256": "9845005e489c2d7cb6de8a19f73315e7c703de2a3b85cd972bb93776f86b5dde",
+      "reference": "Для меня любовь- это то высокое чувство, $\\frac{1}{\\sqrt{d}_{u}}$",
+      "group": "mixed"
+    },
+    "ru-2756-1--mw-00146a32fdab9e8e": {
+      "image_sha256": "505547bd65dcf558afd38791e2f90bb328c45f586715b82122d33b5c28ae7eb0",
+      "reference": "червь в орехе, то печаль в сердце. $\\frac{d^{2}x}{dt^{2}}$",
+      "group": "mixed"
+    },
+    "ru-2756-2--mw-00184588166a4dac": {
+      "image_sha256": "e216de6de7f11c523158b0fabf5da1364720c86b91ceb835411cc33ab2495a09",
+      "reference": "показались точно маленькие $\\frac{dP}{d\\tau}$",
+      "group": "mixed"
+    },
+    "ru-2756-3--mw-0019bb8e97507f8e": {
+      "image_sha256": "f4e51347b40e6df1e4ebf75c4dd9b7e0f0da2094b6fe426ebd60c30000e087aa",
+      "reference": "зависти, добрый- от радости. Что $\\int x\\cdot dx$",
+      "group": "mixed"
+    },
+    "ru-2781-1--mw-001f0c3d8940f546": {
+      "image_sha256": "3b35a37a59aba3c0e96eb6d92ff6602c24cfa67b98f77ca52456dd9b07dafe67",
+      "reference": "шевный разлад, человека начинают грызть $\\frac{dC_{U}}{dC_{W}}$",
+      "group": "mixed"
+    },
+    "ru-2781-2--mw-001f0f96215e2d84": {
+      "image_sha256": "b5caaa0951d664e19fbb7d83b3f24e9e8b737159446e18fdfe21e08381a14a3c",
+      "reference": "до бороться. Но измена может легко раз- $\\tilde{C}_{8}$",
+      "group": "mixed"
+    },
+    "ru-2781-3--mw-00235ec3dee919dd": {
+      "image_sha256": "e8f07e55487594fd9167dd759aaac580c4d5d544a384fd5b098f5b29149f0a35",
+      "reference": "негативным последствиям, таким как ду- $\\int_{0}^{\\infty}\\frac{sin(x)}{x}dx$",
+      "group": "mixed"
+    },
+    "ru-2722-3--mw-0023e88388577dc1": {
+      "image_sha256": "1fde13f11fb2cc9365b0cb1f6691df3ff473f5e7ebc142cc0ea01b8a4a00c121",
+      "reference": "краские, лес, под ногами. $V=(\\begin{matrix}0&1\\\\ 1&0\\end{matrix})$",
+      "group": "mixed"
+    },
+    "ru-2722-4--mw-00245713d08b4f1a": {
+      "image_sha256": "4c9343b34caa348eb7eb382ff7a9f65af87866160539e90cdd9b644a322221e4",
+      "reference": "И Ваня заснул. $R=\\int_{0}^{\\tau}X(s)ds$",
+      "group": "mixed"
+    },
+    "ru-2722-7--mw-00253e181f0200ab": {
+      "image_sha256": "a53274bd2a9e4e594cee235f0c1d100ff5094cca608b1b0dc4a4a8f896390899",
+      "reference": "Всё было в порядке. $T=(\\begin{matrix}1&0\\\\ 1&0\\end{matrix})$",
+      "group": "mixed"
+    },
+    "ru-2705-2--mw-0025484cf71c8ab7": {
+      "image_sha256": "8290c7de73b80fa9579882907b321f58248e2ad416a649c4c315b4348c1bd292",
+      "reference": "Семнадцатое мая . $F$",
+      "group": "mixed"
+    },
+    "ru-2705-4--mw-002651244bc93554": {
+      "image_sha256": "af36c3940b1316f47e3f15d7f95172589b3cd7dee4e1e8a0389f37c906debcb3",
+      "reference": "террасса , упреждение , эвкалипт , юный, январский . $\\int_{A}P_{A}dA=1$",
+      "group": "mixed"
+    },
+    "ru-2705-5--mw-002b6a98000765fb": {
+      "image_sha256": "258d4a8f9ba14ad076bb4e7191fad2fddacadd47511552398141a9cb9e075692",
+      "reference": "перила , румяный , свиной , телеграмма , сирень , $\\frac{\\partial\\varphi}{\\partial t}(x,t)=F(\\varphi).$",
+      "group": "mixed"
+    },
+    "ru-2777-1--mw-002c168eb422aab9": {
+      "image_sha256": "edf7e94213b96ffc6553b9c9655cb80d1285a5ce86cd30dd337706e89aabdd1a",
+      "reference": "Д дедушкой приехали к врачу $10^{-12}W/\\sqrt{Hz}$",
+      "group": "mixed"
+    },
+    "ru-2777-3--mw-003169384315282b": {
+      "image_sha256": "987d054d0bf5b6554c4ccfc451c0ba0ccd3447553d0e243ad4baac4b527cd512",
+      "reference": "его к 2 ветелинару Вот молчик $\\int x^{s}\\phi(x)dx$",
+      "group": "mixed"
+    },
+    "ru-2777-4--mw-003921302c543b2c": {
+      "image_sha256": "dd7089b8a2f327a36f09987b232df6fb58a6957a79c964872cdcc30dd5059aea",
+      "reference": "виноват что они попались в плен $\\frac{d^{2}u}{dx^{2}}-u=0$",
+      "group": "mixed"
+    },
+    "ru-2683-1--mw-0040a950663bd899": {
+      "image_sha256": "49da711bffbeed01eeb2903e77aec8c73b48fb9410ed487f36887a5bcba640d0",
+      "reference": "После грозы. $pz\\overline{z}+gz+\\overline{gz}=q$",
+      "group": "mixed"
+    },
+    "ru-2683-5--mw-004466873ec97648": {
+      "image_sha256": "1357260dd0dd7998116c3b303f2d18231381e1c88bbf68146ed5ec98f5c29bdb",
+      "reference": "Третье февраля. $o_{n}(R)$",
+      "group": "mixed"
+    },
+    "ru-2683-8--mw-0047f70eafca2534": {
+      "image_sha256": "7d6110cc799f7fbf4de246fa1a7240ce80746bbb329c0de029dc8d4a828b5ad9",
+      "reference": "и по этому моя Мача любит кота $[\\begin{matrix}a\\\\ b\\\\ c\\end{matrix}]$",
+      "group": "mixed"
+    }
+  }
+}

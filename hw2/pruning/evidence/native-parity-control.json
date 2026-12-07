@@ -1,0 +1,74 @@
+{
+  "precision": "F16",
+  "runtime": "b13083",
+  "image_id": "mw-004970a2ad0fcb27",
+  "image_sha256_after_padding": "7f0658625da8040d2c3d95743c9dd120b3f1fec617e955f2c4dbaa9e917203c3",
+  "image_tokens": 225,
+  "forced_cache_token_id": 42,
+  "mask": {
+    "vision": [
+      6,
+      12,
+      19,
+      25
+    ],
+    "decoder": [
+      9,
+      18
+    ]
+  },
+  "control_full_export": {
+    "vision": {
+      "values": 345600,
+      "max_abs": 0.0
+    },
+    "prefill": {
+      "values": 151936,
+      "max_abs": 0.0,
+      "argmax_equal": true
+    },
+    "cached_step": {
+      "values": 151936,
+      "max_abs": 0.0,
+      "argmax_equal": true
+    }
+  },
+  "atol": {
+    "vision": 1e-05,
+    "prefill": 1e-05,
+    "cached_step": 1e-05
+  },
+  "vision": {
+    "vision": {
+      "values": 345600,
+      "max_abs": 0.0
+    },
+    "prefill": {
+      "values": 151936,
+      "max_abs": 0.0,
+      "argmax_equal": true
+    },
+    "cached_step": {
+      "values": 151936,
+      "max_abs": 0.0,
+      "argmax_equal": true
+    }
+  },
+  "decoder": {
+    "vision": {
+      "values": 345600,
+      "max_abs": 0.0
+    },
+    "prefill": {
+      "values": 151936,
+      "max_abs": 0.0,
+      "argmax_equal": true
+    },
+    "cached_step": {
+      "values": 151936,
+      "max_abs": 0.0,
+      "argmax_equal": true
+    }
+  },
+  "passed": true
+}

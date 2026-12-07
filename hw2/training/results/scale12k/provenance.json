@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "images.zip": {
+      "url": "https://huggingface.co/datasets/ai-forever/school_notebooks_RU/resolve/a10cd26104f054dc116a9dbc4a29c34b494eb9ae/images.zip",
+      "sha256": "1c9158f66c9d26412d1e1118dd3bc2d1f9eac1eacc3553b95567d7db65bdb9dc"
+    },
+    "full.tgz": {
+      "url": "https://storage.googleapis.com/mathwriting_data/mathwriting-2024.tgz",
+      "sha256": "f1977f120b0efa8abf715ac544b0596b213b099133da99b5e64f946730929269"
+    },
+    "annotations_train.json": {
+      "url": "https://huggingface.co/datasets/ai-forever/school_notebooks_RU/resolve/a10cd26104f054dc116a9dbc4a29c34b494eb9ae/annotations_train.json",
+      "sha256": "9436135b4fed7ee05e04d4ae32b9edfb46dd75fae7d022726ac23d1bf42aeee6"
+    },
+    "annotations_val.json": {
+      "url": "https://huggingface.co/datasets/ai-forever/school_notebooks_RU/resolve/a10cd26104f054dc116a9dbc4a29c34b494eb9ae/annotations_val.json",
+      "sha256": "58906cc9cdad2514597a20ec9dfb2ff9663f14e65f67f7c2af6b8706ccd398e7"
+    }
+  },
+  "manifests": {
+    "calib.jsonl": "c458bff9324de6abdf0dce2c2f0ff2cc1c4f06f55c3e08a94e754bfc7ffac06f",
+    "dev-extra.jsonl": "39852b6680f22869681de9b4516c37d622cffbd429fbc830f98ff6f66c1ad4fe",
+    "dev.jsonl": "7761142f79cd3cf2ad48a1131d222b3bc17015f61ab8e5fd571a16b37d7786d3",
+    "photos.json": "f9f5f529d820c4b2ca827ff1c4a9e8718192965e6bb7b57371d3ebbcbcdc89d8",
+    "test-extra.jsonl": "4f6b120bb0658eee44de82d7a118e80115944c0ccaf411ef7a16d070dccaeb8a",
+    "test.jsonl": "6d3c5e7ea54752f9034080d13830550390d223c24de3f19e4b6dee92792ada7e",
+    "train.jsonl": "cb98d7b398a0ae64e553f213621f5bf9a3b153dafa580e7a261804d13d448698"
+  },
+  "archive_sha256": "a93f48d690e728656fb6093184e36f00b9c2fd0e808a168c47eac36c4bc17570"
+}

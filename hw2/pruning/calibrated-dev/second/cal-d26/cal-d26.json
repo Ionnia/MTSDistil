@@ -1,0 +1,19 @@
+{
+  "config": "cal-d26",
+  "size": [
+    1260,
+    140
+  ],
+  "image_tokens": 225,
+  "weights_bytes": 2256978016,
+  "server_peak_rss_bytes": 2546810880,
+  "requests": 36,
+  "median_first_s": 0.41217456250160467,
+  "median_total_s": 0.5423880210000789,
+  "empty_outputs": 0,
+  "truncated": 2,
+  "text_cer": 3.063888888888889,
+  "text_scored": 12,
+  "formula_scored": 12,
+  "formula_exact": 0
+}

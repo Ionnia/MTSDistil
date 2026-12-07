@@ -1,0 +1,1015 @@
+{
+  "logs": {
+    "kd-dev": {
+      "startup_ms": {
+        "bare-q4": {
+          "first": 922.951,
+          "second": 444.373
+        },
+        "kd-f16": {
+          "first": 724.799,
+          "second": 701.65
+        },
+        "kd-q8": {
+          "first": 487.392,
+          "second": 471.103
+        },
+        "kd-q4": {
+          "first": 777.957,
+          "second": 440.16
+        }
+      },
+      "min_headroom_bytes": 15556067328,
+      "samples": 344
+    },
+    "ce-dev": {
+      "startup_ms": {
+        "ce-f16": {
+          "first": 720.022,
+          "second": 726.108
+        },
+        "ce-q8": {
+          "first": 515.528,
+          "second": 491.211
+        },
+        "ce-q4": {
+          "first": 489.013,
+          "second": 479.408
+        }
+      },
+      "min_headroom_bytes": 15165538304,
+      "samples": 268
+    },
+    "ce-dev-q5": {
+      "startup_ms": {
+        "ce-q5": {
+          "first": 636.57,
+          "second": 468.725
+        }
+      },
+      "min_headroom_bytes": 17630019584,
+      "samples": 88
+    },
+    "kd-private": {
+      "startup_ms": {
+        "bare-q4": {
+          "first": 572.561,
+          "second": 452.295,
+          "repeat": 468.59
+        },
+        "kd-f16": {
+          "first": 809.015,
+          "second": 708.384,
+          "repeat": 696.305
+        },
+        "kd-q8": {
+          "first": 486.427,
+          "second": 487.086,
+          "repeat": 480.388
+        },
+        "kd-q4": {
+          "first": 780.291,
+          "second": 443.944,
+          "repeat": 452.804
+        }
+      },
+      "min_headroom_bytes": 15347007488,
+      "samples": 537
+    },
+    "ce-private": {
+      "startup_ms": {
+        "ce-f16": {
+          "first": 719.624,
+          "second": 716.074,
+          "repeat": 701.531
+        },
+        "ce-q8": {
+          "first": 477.972,
+          "second": 477.685,
+          "repeat": 477.436
+        },
+        "ce-q4": {
+          "first": 573.173,
+          "second": 451.419,
+          "repeat": 441.538
+        },
+        "ce-q5": {
+          "first": 615.923,
+          "second": 451.08,
+          "repeat": 465.035
+        }
+      },
+      "min_headroom_bytes": 15382970368,
+      "samples": 646
+    },
+    "test": {
+      "startup_ms": {
+        "fp16": {
+          "first": 813.27,
+          "second": 2108.815
+        },
+        "q8": {
+          "first": 1049.833,
+          "second": 644.068
+        },
+        "bare-q8": {
+          "first": 462.98,
+          "second": 449.093
+        },
+        "kd-f16": {
+          "first": 695.805,
+          "second": 672.818
+        },
+        "ce-f16": {
+          "first": 970.626,
+          "second": 728.664
+        },
+        "kd-q4": {
+          "first": 831.581,
+          "second": 452.303
+        },
+        "ce-q8": {
+          "first": 1298.553,
+          "second": 586.014
+        }
+      },
+      "min_headroom_bytes": 15155724288,
+      "samples": 463
+    }
+  },
+  "dev_vs_q8": {
+    "kd-q4": {
+      "text": {
+        "delta_edits": -4,
+        "delta_pp_excluding_page": {
+          "ru-2683.jpg": -0.45045045045045046,
+          "ru-2705.jpg": -0.6611570247933884,
+          "ru-2707.jpg": -0.9287925696594427,
+          "ru-2722.jpg": -0.6015037593984962,
+          "ru-2756.jpg": -0.6339144215530903,
+          "ru-2777.jpg": -0.7861635220125787,
+          "ru-2780.jpg": 0.6611570247933884,
+          "ru-2781.jpg": -0.9884678747940692
+        }
+      },
+      "mixed": {
+        "delta_edits": 6,
+        "delta_pp_excluding_page": {
+          "ru-2683.jpg": 0.8863819500402901,
+          "ru-2705.jpg": 0.33641715727502103,
+          "ru-2707.jpg": 0.08203445447087777,
+          "ru-2722.jpg": 0.4930156121610518,
+          "ru-2756.jpg": 0.40551500405515006,
+          "ru-2777.jpg": -0.4893964110929853,
+          "ru-2780.jpg": 2.374893977947413,
+          "ru-2781.jpg": -0.5877413937867338
+        }
+      }
+    },
+    "ce-q4": {
+      "text": {
+        "delta_edits": -5,
+        "delta_pp_excluding_page": {
+          "ru-2683.jpg": -1.6516516516516517,
+          "ru-2705.jpg": -0.3305785123966942,
+          "ru-2707.jpg": -0.7739938080495357,
+          "ru-2722.jpg": -0.9022556390977443,
+          "ru-2756.jpg": -0.6339144215530903,
+          "ru-2777.jpg": -0.4716981132075472,
+          "ru-2780.jpg": -0.9917355371900827,
+          "ru-2781.jpg": 0.32948929159802304
+        }
+      },
+      "mixed": {
+        "delta_edits": 24,
+        "delta_pp_excluding_page": {
+          "ru-2683.jpg": 1.8533440773569703,
+          "ru-2705.jpg": 1.682085786375105,
+          "ru-2707.jpg": 1.804757998359311,
+          "ru-2722.jpg": 1.8898931799506984,
+          "ru-2756.jpg": 1.9464720194647203,
+          "ru-2777.jpg": 1.468189233278956,
+          "ru-2780.jpg": 2.035623409669211,
+          "ru-2781.jpg": 1.1754827875734677
+        }
+      }
+    },
+    "ce-q5": {
+      "text": {
+        "delta_edits": -1,
+        "delta_pp_excluding_page": {
+          "ru-2683.jpg": -0.15015015015015015,
+          "ru-2705.jpg": 0.0,
+          "ru-2707.jpg": -0.15479876160990713,
+          "ru-2722.jpg": -0.15037593984962405,
+          "ru-2756.jpg": -0.15847860538827258,
+          "ru-2777.jpg": -0.15723270440251572,
+          "ru-2780.jpg": -0.3305785123966942,
+          "ru-2781.jpg": 0.0
+        }
+      },
+      "mixed": {
+        "delta_edits": -27,
+        "delta_pp_excluding_page": {
+          "ru-2683.jpg": 0.48348106365834004,
+          "ru-2705.jpg": -2.4390243902439024,
+          "ru-2707.jpg": -2.2969647251845777,
+          "ru-2722.jpg": -2.38290879211175,
+          "ru-2756.jpg": -2.18978102189781,
+          "ru-2777.jpg": -2.039151712887439,
+          "ru-2780.jpg": -2.4597116200169635,
+          "ru-2781.jpg": -2.3509655751469354
+        }
+      }
+    }
+  },
+  "private_spacing_only": {
+    "precision/private": {
+      "q8-f16": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      },
+      "f16-q8": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      },
+      "q4-f16": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      },
+      "q4-q8": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      },
+      "q8": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      },
+      "fp16": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      }
+    },
+    "pruning/calibrated-private": {
+      "q8": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 4,
+          "spacing_only": [],
+          "remaining": 34
+        }
+      },
+      "cal-v28": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 1,
+          "spacing_only": [],
+          "remaining": 37
+        }
+      },
+      "cal-d26": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        }
+      }
+    },
+    "precision/trained/kd-private": {
+      "bare-q4": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [],
+          "remaining": 38
+        },
+        "markdown": {
+          "strict": 1,
+          "spacing_only": [],
+          "remaining": 37
+        }
+      },
+      "kd-f16": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-022.png",
+              "reference": "$\\angle AOD = 2\\alpha$",
+              "answer": "$\\angle AOD=2\\alpha$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            }
+          ],
+          "remaining": 31
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-022.png",
+              "reference": "$\\angle AOD = 2\\alpha$",
+              "answer": "$\\angle AOD=2\\alpha$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            }
+          ],
+          "remaining": 31
+        }
+      },
+      "kd-q8": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-022.png",
+              "reference": "$\\angle AOD = 2\\alpha$",
+              "answer": "$\\angle AOD=2\\alpha$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            }
+          ],
+          "remaining": 31
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-022.png",
+              "reference": "$\\angle AOD = 2\\alpha$",
+              "answer": "$\\angle AOD=2\\alpha$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            }
+          ],
+          "remaining": 31
+        }
+      },
+      "kd-q4": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            }
+          ],
+          "remaining": 32
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            }
+          ],
+          "remaining": 32
+        }
+      }
+    },
+    "precision/trained/ce-private": {
+      "ce-f16": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-019.png",
+              "reference": "$X(HT) = 1$",
+              "answer": "$X(HT)=1$"
+            }
+          ],
+          "remaining": 29
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-019.png",
+              "reference": "$X(HT) = 1$",
+              "answer": "$X(HT)=1$"
+            }
+          ],
+          "remaining": 29
+        }
+      },
+      "ce-q8": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-019.png",
+              "reference": "$X(HT) = 1$",
+              "answer": "$X(HT)=1$"
+            }
+          ],
+          "remaining": 29
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-019.png",
+              "reference": "$X(HT) = 1$",
+              "answer": "$X(HT)=1$"
+            }
+          ],
+          "remaining": 29
+        }
+      },
+      "ce-q4": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            }
+          ],
+          "remaining": 31
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            }
+          ],
+          "remaining": 31
+        }
+      },
+      "ce-q5": {
+        "raw": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-019.png",
+              "reference": "$X(HT) = 1$",
+              "answer": "$X(HT)=1$"
+            }
+          ],
+          "remaining": 29
+        },
+        "markdown": {
+          "strict": 0,
+          "spacing_only": [
+            {
+              "image": "formula/geometry-p01-017.png",
+              "reference": "$EO + OF = 7$",
+              "answer": "$EO+OF=7$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-016.png",
+              "reference": "$X(T) = 1$",
+              "answer": "$X(T)=1$"
+            },
+            {
+              "image": "formula/geometry-p01-031.png",
+              "reference": "$BE = BC - EC = 18 - 6 = 12$",
+              "answer": "$BE=BC-EC=18-6=12$"
+            },
+            {
+              "image": "formula/geometry-p01-009.png",
+              "reference": "$ab = hc$",
+              "answer": "$ab=hc$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-027.png",
+              "reference": "$P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$",
+              "answer": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+            },
+            {
+              "image": "formula/geometry-p01-015.png",
+              "reference": "$EO = \\frac{1}{2}BC = \\frac{1}{2}x$",
+              "answer": "$EO=\\frac{1}{2}BC=\\frac{1}{2}x$"
+            },
+            {
+              "image": "formula/geometry-p01-008.png",
+              "reference": "$\\frac{1}{2}ab = \\frac{1}{2}hc$",
+              "answer": "$\\frac{1}{2}ab=\\frac{1}{2}hc$"
+            },
+            {
+              "image": "formula/geometry-p01-016.png",
+              "reference": "$OF = \\frac{1}{2}AD = \\frac{1}{2}(x+4)$",
+              "answer": "$OF=\\frac{1}{2}AD=\\frac{1}{2}(x+4)$"
+            },
+            {
+              "image": "formula/teorverdemishev-p01-019.png",
+              "reference": "$X(HT) = 1$",
+              "answer": "$X(HT)=1$"
+            }
+          ],
+          "remaining": 29
+        }
+      }
+    }
+  },
+  "different_raw_hf_gguf": {
+    "dev_kd": [
+      "ru-2705-5--mw-002b6a98000765fb"
+    ],
+    "dev_ce": [
+      "ru-2707-1--mw-00000b332dcd6fe5",
+      "ru-2780-2--mw-00061be0501a1fa8"
+    ],
+    "test_base": [
+      "mw-00386113d577085b",
+      "ru-2865-3",
+      "ru-2825-1",
+      "mw-00692074bbc0f678",
+      "ru-2904-2"
+    ],
+    "test_kd": [
+      "mw-00386113d577085b",
+      "ru-2825-1",
+      "ru-2805-3"
+    ]
+  }
+}
