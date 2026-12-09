@@ -1,0 +1,244 @@
+{
+  "fp16": {
+    "markdown": {
+      "groups": {
+        "formula": {
+          "better": 25,
+          "changed": 25,
+          "chars": 1184,
+          "edits": 890,
+          "exact": 4,
+          "n": 38,
+          "worse": 0
+        },
+        "mixed": {
+          "better": 4,
+          "changed": 4,
+          "chars": 1154,
+          "edits": 686,
+          "exact": 0,
+          "n": 23,
+          "worse": 0
+        },
+        "text": {
+          "better": 0,
+          "changed": 0,
+          "chars": 931,
+          "edits": 228,
+          "exact": 6,
+          "n": 40,
+          "worse": 0
+        }
+      },
+      "page_edit_delta": {
+        "geometry-p01": {
+          "formula": -32,
+          "mixed": -4,
+          "text": 0
+        },
+        "teorverdemishev-p01": {
+          "formula": -20,
+          "mixed": -6,
+          "text": 0
+        },
+        "timeseries-p01": {
+          "formula": -18,
+          "mixed": 0,
+          "text": 0
+        }
+      }
+    },
+    "outputs_over_token_budget": {
+      "32": {
+        "formula": 3,
+        "mixed": 1,
+        "text": 0
+      },
+      "64": {
+        "formula": 1,
+        "mixed": 0,
+        "text": 0
+      },
+      "128": {
+        "formula": 0,
+        "mixed": 0,
+        "text": 0
+      }
+    },
+    "plain": {
+      "groups": {
+        "formula": {
+          "better": 0,
+          "changed": 0,
+          "chars": 1184,
+          "edits": 960,
+          "exact": 0,
+          "n": 38,
+          "worse": 0
+        },
+        "mixed": {
+          "better": 0,
+          "changed": 0,
+          "chars": 1154,
+          "edits": 696,
+          "exact": 0,
+          "n": 23,
+          "worse": 0
+        },
+        "text": {
+          "better": 0,
+          "changed": 0,
+          "chars": 931,
+          "edits": 228,
+          "exact": 6,
+          "n": 40,
+          "worse": 0
+        }
+      },
+      "page_edit_delta": {
+        "geometry-p01": {
+          "formula": 0,
+          "mixed": 0,
+          "text": 0
+        },
+        "teorverdemishev-p01": {
+          "formula": 0,
+          "mixed": 0,
+          "text": 0
+        },
+        "timeseries-p01": {
+          "formula": 0,
+          "mixed": 0,
+          "text": 0
+        }
+      }
+    },
+    "server_peak_rss_bytes": 4754685952,
+    "total_p95_s": 0.7669926249946002,
+    "ttft_p95_s": 0.4011129999998957,
+    "weights_bytes": 4425323968
+  },
+  "mixed_weight_bytes": {
+    "fp16_decoder_q8_vision": 3803551168,
+    "q8_decoder_fp16_vision": 2978227648
+  },
+  "q8": {
+    "markdown": {
+      "groups": {
+        "formula": {
+          "better": 24,
+          "changed": 24,
+          "chars": 1184,
+          "edits": 994,
+          "exact": 4,
+          "n": 38,
+          "worse": 0
+        },
+        "mixed": {
+          "better": 5,
+          "changed": 5,
+          "chars": 1154,
+          "edits": 715,
+          "exact": 0,
+          "n": 23,
+          "worse": 0
+        },
+        "text": {
+          "better": 0,
+          "changed": 0,
+          "chars": 931,
+          "edits": 227,
+          "exact": 6,
+          "n": 40,
+          "worse": 0
+        }
+      },
+      "page_edit_delta": {
+        "geometry-p01": {
+          "formula": -32,
+          "mixed": -4,
+          "text": 0
+        },
+        "teorverdemishev-p01": {
+          "formula": -18,
+          "mixed": -11,
+          "text": 0
+        },
+        "timeseries-p01": {
+          "formula": -7,
+          "mixed": 0,
+          "text": 0
+        }
+      }
+    },
+    "outputs_over_token_budget": {
+      "32": {
+        "formula": 4,
+        "mixed": 1,
+        "text": 0
+      },
+      "64": {
+        "formula": 1,
+        "mixed": 0,
+        "text": 0
+      },
+      "128": {
+        "formula": 0,
+        "mixed": 0,
+        "text": 0
+      }
+    },
+    "plain": {
+      "groups": {
+        "formula": {
+          "better": 0,
+          "changed": 0,
+          "chars": 1184,
+          "edits": 1051,
+          "exact": 0,
+          "n": 38,
+          "worse": 0
+        },
+        "mixed": {
+          "better": 0,
+          "changed": 0,
+          "chars": 1154,
+          "edits": 730,
+          "exact": 0,
+          "n": 23,
+          "worse": 0
+        },
+        "text": {
+          "better": 0,
+          "changed": 0,
+          "chars": 931,
+          "edits": 227,
+          "exact": 6,
+          "n": 40,
+          "worse": 0
+        }
+      },
+      "page_edit_delta": {
+        "geometry-p01": {
+          "formula": 0,
+          "mixed": 0,
+          "text": 0
+        },
+        "teorverdemishev-p01": {
+          "formula": 0,
+          "mixed": 0,
+          "text": 0
+        },
+        "timeseries-p01": {
+          "formula": 0,
+          "mixed": 0,
+          "text": 0
+        }
+      }
+    },
+    "server_peak_rss_bytes": 2652930048,
+    "total_p95_s": 0.6545070419961121,
+    "ttft_p95_s": 0.42071050000959076,
+    "weights_bytes": 2356454848
+  }
+}

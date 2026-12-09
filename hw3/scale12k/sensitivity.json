@@ -1,0 +1,1626 @@
+{
+  "test": {
+    "all": {
+      "n": 24,
+      "chars": 1039,
+      "old": 158,
+      "new": 244,
+      "old_exact": 3,
+      "new_exact": 5,
+      "pages": 8,
+      "lines_change": {
+        "better": 9,
+        "same": 6,
+        "worse": 9
+      },
+      "pages_change": {
+        "better": 4,
+        "same": 0,
+        "worse": 4
+      },
+      "old_cer": 0.15206929740134745,
+      "new_cer": 0.23484119345524543,
+      "delta_pp": 8.277189605389799
+    },
+    "by_photo": [
+      {
+        "page": "ru-2807.jpg",
+        "n": 3,
+        "chars": 158,
+        "old": 30,
+        "new": 113,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2907.jpg",
+        "n": 3,
+        "chars": 121,
+        "old": 18,
+        "new": 14,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2865.jpg",
+        "n": 3,
+        "chars": 73,
+        "old": 8,
+        "new": 22,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2908.jpg",
+        "n": 3,
+        "chars": 95,
+        "old": 1,
+        "new": 0,
+        "old_exact": 2,
+        "new_exact": 3
+      },
+      {
+        "page": "ru-2825.jpg",
+        "n": 3,
+        "chars": 216,
+        "old": 34,
+        "new": 41,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2805.jpg",
+        "n": 3,
+        "chars": 162,
+        "old": 32,
+        "new": 34,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2904.jpg",
+        "n": 3,
+        "chars": 108,
+        "old": 14,
+        "new": 3,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2482.jpg",
+        "n": 3,
+        "chars": 106,
+        "old": 21,
+        "new": 17,
+        "old_exact": 0,
+        "new_exact": 0
+      }
+    ],
+    "ru_2807_only": {
+      "n": 3,
+      "chars": 158,
+      "old": 30,
+      "new": 113,
+      "old_exact": 0,
+      "new_exact": 0,
+      "pages": 1,
+      "lines_change": {
+        "better": 1,
+        "same": 0,
+        "worse": 2
+      },
+      "pages_change": {
+        "better": 0,
+        "same": 0,
+        "worse": 1
+      },
+      "old_cer": 0.189873417721519,
+      "new_cer": 0.7151898734177216,
+      "delta_pp": 52.53164556962025
+    },
+    "ru_2807_rows": [
+      {
+        "id": "ru-2807-4",
+        "page": "ru-2807.jpg",
+        "chars": 55,
+        "old": 19,
+        "new": 15
+      },
+      {
+        "id": "ru-2807-5",
+        "page": "ru-2807.jpg",
+        "chars": 51,
+        "old": 8,
+        "new": 48
+      },
+      {
+        "id": "ru-2807-6",
+        "page": "ru-2807.jpg",
+        "chars": 52,
+        "old": 3,
+        "new": 50
+      }
+    ],
+    "without_ru_2807": {
+      "n": 21,
+      "chars": 881,
+      "old": 128,
+      "new": 131,
+      "old_exact": 3,
+      "new_exact": 5,
+      "pages": 7,
+      "lines_change": {
+        "better": 8,
+        "same": 6,
+        "worse": 7
+      },
+      "pages_change": {
+        "better": 4,
+        "same": 0,
+        "worse": 3
+      },
+      "old_cer": 0.1452894438138479,
+      "new_cer": 0.14869466515323496,
+      "delta_pp": 0.340522133938706
+    }
+  },
+  "russian": {
+    "all": {
+      "n": 426,
+      "chars": 13666,
+      "old": 2063,
+      "new": 2595,
+      "old_exact": 71,
+      "new_exact": 83,
+      "pages": 142,
+      "lines_change": {
+        "better": 160,
+        "same": 152,
+        "worse": 114
+      },
+      "pages_change": {
+        "better": 74,
+        "same": 12,
+        "worse": 56
+      },
+      "old_cer": 0.15095858334552906,
+      "new_cer": 0.18988731157617444,
+      "delta_pp": 3.8928728230645397,
+      "old_ci95": [
+        0.1347610102013514,
+        0.16752122363584906
+      ],
+      "new_ci95": [
+        0.15292314200194776,
+        0.24029178222745248
+      ],
+      "delta_pp_ci95": [
+        0.4315119320435846,
+        8.771752034191099
+      ]
+    },
+    "by_photo": [
+      {
+        "page": "ru-2483.jpg",
+        "n": 3,
+        "chars": 116,
+        "old": 34,
+        "new": 30,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2481.jpg",
+        "n": 3,
+        "chars": 120,
+        "old": 22,
+        "new": 17,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2815.jpg",
+        "n": 3,
+        "chars": 129,
+        "old": 5,
+        "new": 3,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2835.jpg",
+        "n": 3,
+        "chars": 102,
+        "old": 27,
+        "new": 23,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2013.jpg",
+        "n": 3,
+        "chars": 95,
+        "old": 17,
+        "new": 19,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2915.jpg",
+        "n": 3,
+        "chars": 151,
+        "old": 13,
+        "new": 15,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2845.jpg",
+        "n": 3,
+        "chars": 123,
+        "old": 20,
+        "new": 9,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2237.jpg",
+        "n": 3,
+        "chars": 83,
+        "old": 21,
+        "new": 19,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2905.jpg",
+        "n": 3,
+        "chars": 95,
+        "old": 2,
+        "new": 2,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2117.jpg",
+        "n": 3,
+        "chars": 121,
+        "old": 26,
+        "new": 16,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2833.jpg",
+        "n": 3,
+        "chars": 96,
+        "old": 20,
+        "new": 14,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2235.jpg",
+        "n": 3,
+        "chars": 102,
+        "old": 7,
+        "new": 9,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2875.jpg",
+        "n": 3,
+        "chars": 78,
+        "old": 3,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2906.jpg",
+        "n": 3,
+        "chars": 106,
+        "old": 5,
+        "new": 0,
+        "old_exact": 2,
+        "new_exact": 3
+      },
+      {
+        "page": "ru-2822.jpg",
+        "n": 3,
+        "chars": 68,
+        "old": 4,
+        "new": 3,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2897.jpg",
+        "n": 3,
+        "chars": 65,
+        "old": 2,
+        "new": 1,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2902.jpg",
+        "n": 3,
+        "chars": 62,
+        "old": 8,
+        "new": 8,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2910.jpg",
+        "n": 3,
+        "chars": 127,
+        "old": 6,
+        "new": 2,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2016.jpg",
+        "n": 3,
+        "chars": 87,
+        "old": 15,
+        "new": 8,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2656.jpg",
+        "n": 3,
+        "chars": 119,
+        "old": 4,
+        "new": 12,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2901.jpg",
+        "n": 3,
+        "chars": 123,
+        "old": 35,
+        "new": 21,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2842.jpg",
+        "n": 3,
+        "chars": 95,
+        "old": 13,
+        "new": 3,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2804.jpg",
+        "n": 3,
+        "chars": 141,
+        "old": 16,
+        "new": 25,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2817.jpg",
+        "n": 3,
+        "chars": 68,
+        "old": 12,
+        "new": 14,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2485.jpg",
+        "n": 3,
+        "chars": 74,
+        "old": 19,
+        "new": 18,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2920.jpg",
+        "n": 3,
+        "chars": 100,
+        "old": 19,
+        "new": 18,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2911.jpg",
+        "n": 3,
+        "chars": 150,
+        "old": 10,
+        "new": 7,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2866.jpg",
+        "n": 3,
+        "chars": 71,
+        "old": 8,
+        "new": 10,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2874.jpg",
+        "n": 3,
+        "chars": 179,
+        "old": 21,
+        "new": 19,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2836.jpg",
+        "n": 3,
+        "chars": 56,
+        "old": 5,
+        "new": 7,
+        "old_exact": 2,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2872.jpg",
+        "n": 3,
+        "chars": 81,
+        "old": 18,
+        "new": 13,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2816.jpg",
+        "n": 3,
+        "chars": 143,
+        "old": 17,
+        "new": 17,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2831.jpg",
+        "n": 3,
+        "chars": 72,
+        "old": 18,
+        "new": 27,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2857.jpg",
+        "n": 3,
+        "chars": 137,
+        "old": 19,
+        "new": 18,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2841.jpg",
+        "n": 3,
+        "chars": 67,
+        "old": 17,
+        "new": 20,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2115.jpg",
+        "n": 3,
+        "chars": 112,
+        "old": 11,
+        "new": 64,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2860.jpg",
+        "n": 3,
+        "chars": 86,
+        "old": 10,
+        "new": 31,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2838.jpg",
+        "n": 3,
+        "chars": 105,
+        "old": 17,
+        "new": 15,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2632.jpg",
+        "n": 3,
+        "chars": 58,
+        "old": 6,
+        "new": 5,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2919.jpg",
+        "n": 3,
+        "chars": 104,
+        "old": 22,
+        "new": 21,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2854.jpg",
+        "n": 3,
+        "chars": 145,
+        "old": 8,
+        "new": 4,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2814.jpg",
+        "n": 3,
+        "chars": 133,
+        "old": 8,
+        "new": 7,
+        "old_exact": 2,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2896.jpg",
+        "n": 3,
+        "chars": 45,
+        "old": 4,
+        "new": 0,
+        "old_exact": 2,
+        "new_exact": 3
+      },
+      {
+        "page": "ru-2846.jpg",
+        "n": 3,
+        "chars": 124,
+        "old": 6,
+        "new": 3,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2826.jpg",
+        "n": 3,
+        "chars": 141,
+        "old": 17,
+        "new": 14,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2241.jpg",
+        "n": 3,
+        "chars": 93,
+        "old": 9,
+        "new": 25,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2871.jpg",
+        "n": 3,
+        "chars": 90,
+        "old": 12,
+        "new": 10,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2039.jpg",
+        "n": 3,
+        "chars": 40,
+        "old": 4,
+        "new": 1,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2116.jpg",
+        "n": 3,
+        "chars": 75,
+        "old": 18,
+        "new": 11,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2185.jpg",
+        "n": 3,
+        "chars": 54,
+        "old": 17,
+        "new": 27,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2819.jpg",
+        "n": 3,
+        "chars": 106,
+        "old": 10,
+        "new": 8,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2654.jpg",
+        "n": 3,
+        "chars": 103,
+        "old": 9,
+        "new": 10,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2015.jpg",
+        "n": 3,
+        "chars": 88,
+        "old": 31,
+        "new": 31,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2655.jpg",
+        "n": 3,
+        "chars": 109,
+        "old": 5,
+        "new": 11,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2049.jpg",
+        "n": 3,
+        "chars": 91,
+        "old": 35,
+        "new": 78,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2912.jpg",
+        "n": 3,
+        "chars": 150,
+        "old": 50,
+        "new": 53,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2484.jpg",
+        "n": 3,
+        "chars": 94,
+        "old": 36,
+        "new": 26,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2923.jpg",
+        "n": 3,
+        "chars": 110,
+        "old": 11,
+        "new": 10,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2824.jpg",
+        "n": 3,
+        "chars": 202,
+        "old": 50,
+        "new": 41,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2832.jpg",
+        "n": 3,
+        "chars": 95,
+        "old": 12,
+        "new": 14,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2909.jpg",
+        "n": 3,
+        "chars": 78,
+        "old": 12,
+        "new": 8,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2828.jpg",
+        "n": 3,
+        "chars": 53,
+        "old": 14,
+        "new": 9,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2236.jpg",
+        "n": 3,
+        "chars": 90,
+        "old": 10,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2858.jpg",
+        "n": 3,
+        "chars": 106,
+        "old": 7,
+        "new": 9,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2120.jpg",
+        "n": 3,
+        "chars": 83,
+        "old": 6,
+        "new": 5,
+        "old_exact": 2,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2044.jpg",
+        "n": 3,
+        "chars": 54,
+        "old": 0,
+        "new": 0,
+        "old_exact": 3,
+        "new_exact": 3
+      },
+      {
+        "page": "ru-2239.jpg",
+        "n": 3,
+        "chars": 74,
+        "old": 5,
+        "new": 2,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2917.jpg",
+        "n": 3,
+        "chars": 105,
+        "old": 8,
+        "new": 67,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2867.jpg",
+        "n": 3,
+        "chars": 49,
+        "old": 11,
+        "new": 3,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2490.jpg",
+        "n": 3,
+        "chars": 119,
+        "old": 26,
+        "new": 23,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2898.jpg",
+        "n": 3,
+        "chars": 105,
+        "old": 3,
+        "new": 3,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2844.jpg",
+        "n": 3,
+        "chars": 130,
+        "old": 5,
+        "new": 4,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2862.jpg",
+        "n": 3,
+        "chars": 54,
+        "old": 11,
+        "new": 7,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2876.jpg",
+        "n": 3,
+        "chars": 128,
+        "old": 20,
+        "new": 39,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2856.jpg",
+        "n": 3,
+        "chars": 156,
+        "old": 12,
+        "new": 8,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2868.jpg",
+        "n": 3,
+        "chars": 74,
+        "old": 7,
+        "new": 50,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2837.jpg",
+        "n": 3,
+        "chars": 100,
+        "old": 6,
+        "new": 7,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2855.jpg",
+        "n": 3,
+        "chars": 153,
+        "old": 2,
+        "new": 4,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2873.jpg",
+        "n": 3,
+        "chars": 93,
+        "old": 15,
+        "new": 11,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2234.jpg",
+        "n": 3,
+        "chars": 118,
+        "old": 10,
+        "new": 9,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2834.jpg",
+        "n": 3,
+        "chars": 85,
+        "old": 20,
+        "new": 11,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2861.jpg",
+        "n": 3,
+        "chars": 67,
+        "old": 21,
+        "new": 25,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2916.jpg",
+        "n": 3,
+        "chars": 156,
+        "old": 23,
+        "new": 294,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2840.jpg",
+        "n": 3,
+        "chars": 97,
+        "old": 23,
+        "new": 24,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2184.jpg",
+        "n": 3,
+        "chars": 66,
+        "old": 21,
+        "new": 26,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2823.jpg",
+        "n": 3,
+        "chars": 208,
+        "old": 45,
+        "new": 44,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2489.jpg",
+        "n": 3,
+        "chars": 89,
+        "old": 18,
+        "new": 22,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2829.jpg",
+        "n": 3,
+        "chars": 95,
+        "old": 9,
+        "new": 12,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2830.jpg",
+        "n": 3,
+        "chars": 90,
+        "old": 8,
+        "new": 10,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2480.jpg",
+        "n": 3,
+        "chars": 105,
+        "old": 43,
+        "new": 37,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2921.jpg",
+        "n": 3,
+        "chars": 110,
+        "old": 8,
+        "new": 4,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2045.jpg",
+        "n": 3,
+        "chars": 84,
+        "old": 5,
+        "new": 5,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2869.jpg",
+        "n": 3,
+        "chars": 98,
+        "old": 15,
+        "new": 13,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2114.jpg",
+        "n": 3,
+        "chars": 57,
+        "old": 15,
+        "new": 16,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2818.jpg",
+        "n": 3,
+        "chars": 114,
+        "old": 20,
+        "new": 36,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2718.jpg",
+        "n": 3,
+        "chars": 82,
+        "old": 20,
+        "new": 10,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2843.jpg",
+        "n": 3,
+        "chars": 123,
+        "old": 11,
+        "new": 11,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2040.jpg",
+        "n": 3,
+        "chars": 97,
+        "old": 4,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2899.jpg",
+        "n": 3,
+        "chars": 113,
+        "old": 14,
+        "new": 10,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2238.jpg",
+        "n": 3,
+        "chars": 94,
+        "old": 9,
+        "new": 21,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2827.jpg",
+        "n": 3,
+        "chars": 68,
+        "old": 9,
+        "new": 6,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2487.jpg",
+        "n": 3,
+        "chars": 39,
+        "old": 9,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2914.jpg",
+        "n": 3,
+        "chars": 150,
+        "old": 18,
+        "new": 23,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2488.jpg",
+        "n": 3,
+        "chars": 29,
+        "old": 19,
+        "new": 18,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2047.jpg",
+        "n": 3,
+        "chars": 79,
+        "old": 2,
+        "new": 2,
+        "old_exact": 2,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2631.jpg",
+        "n": 3,
+        "chars": 104,
+        "old": 17,
+        "new": 15,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2046.jpg",
+        "n": 3,
+        "chars": 68,
+        "old": 19,
+        "new": 39,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2048.jpg",
+        "n": 3,
+        "chars": 66,
+        "old": 5,
+        "new": 5,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2877.jpg",
+        "n": 3,
+        "chars": 120,
+        "old": 36,
+        "new": 31,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2900.jpg",
+        "n": 3,
+        "chars": 110,
+        "old": 21,
+        "new": 15,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2232.jpg",
+        "n": 3,
+        "chars": 100,
+        "old": 5,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2118.jpg",
+        "n": 3,
+        "chars": 129,
+        "old": 50,
+        "new": 32,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2918.jpg",
+        "n": 3,
+        "chars": 109,
+        "old": 10,
+        "new": 8,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2486.jpg",
+        "n": 3,
+        "chars": 103,
+        "old": 21,
+        "new": 19,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2657.jpg",
+        "n": 3,
+        "chars": 122,
+        "old": 19,
+        "new": 26,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2839.jpg",
+        "n": 3,
+        "chars": 56,
+        "old": 0,
+        "new": 1,
+        "old_exact": 3,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2119.jpg",
+        "n": 3,
+        "chars": 66,
+        "old": 8,
+        "new": 12,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2859.jpg",
+        "n": 3,
+        "chars": 55,
+        "old": 1,
+        "new": 17,
+        "old_exact": 2,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2853.jpg",
+        "n": 3,
+        "chars": 138,
+        "old": 19,
+        "new": 20,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2014.jpg",
+        "n": 3,
+        "chars": 81,
+        "old": 7,
+        "new": 8,
+        "old_exact": 0,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2821.jpg",
+        "n": 3,
+        "chars": 55,
+        "old": 9,
+        "new": 7,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2870.jpg",
+        "n": 3,
+        "chars": 128,
+        "old": 26,
+        "new": 23,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2659.jpg",
+        "n": 3,
+        "chars": 96,
+        "old": 11,
+        "new": 10,
+        "old_exact": 0,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2863.jpg",
+        "n": 3,
+        "chars": 63,
+        "old": 1,
+        "new": 42,
+        "old_exact": 2,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2633.jpg",
+        "n": 3,
+        "chars": 67,
+        "old": 8,
+        "new": 9,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2922.jpg",
+        "n": 3,
+        "chars": 103,
+        "old": 12,
+        "new": 13,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2903.jpg",
+        "n": 3,
+        "chars": 59,
+        "old": 15,
+        "new": 11,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2719.jpg",
+        "n": 3,
+        "chars": 89,
+        "old": 41,
+        "new": 18,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2658.jpg",
+        "n": 3,
+        "chars": 75,
+        "old": 17,
+        "new": 9,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2183.jpg",
+        "n": 3,
+        "chars": 80,
+        "old": 5,
+        "new": 8,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2042.jpg",
+        "n": 3,
+        "chars": 63,
+        "old": 13,
+        "new": 12,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2043.jpg",
+        "n": 3,
+        "chars": 85,
+        "old": 6,
+        "new": 50,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2864.jpg",
+        "n": 3,
+        "chars": 68,
+        "old": 4,
+        "new": 32,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2121.jpg",
+        "n": 3,
+        "chars": 69,
+        "old": 7,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 2
+      },
+      {
+        "page": "ru-2913.jpg",
+        "n": 3,
+        "chars": 120,
+        "old": 14,
+        "new": 13,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2186.jpg",
+        "n": 3,
+        "chars": 28,
+        "old": 5,
+        "new": 6,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2240.jpg",
+        "n": 3,
+        "chars": 66,
+        "old": 3,
+        "new": 26,
+        "old_exact": 1,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2717.jpg",
+        "n": 3,
+        "chars": 86,
+        "old": 27,
+        "new": 27,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2806.jpg",
+        "n": 3,
+        "chars": 119,
+        "old": 19,
+        "new": 26,
+        "old_exact": 2,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2820.jpg",
+        "n": 3,
+        "chars": 66,
+        "old": 16,
+        "new": 12,
+        "old_exact": 0,
+        "new_exact": 0
+      },
+      {
+        "page": "ru-2041.jpg",
+        "n": 3,
+        "chars": 78,
+        "old": 2,
+        "new": 2,
+        "old_exact": 1,
+        "new_exact": 1
+      },
+      {
+        "page": "ru-2233.jpg",
+        "n": 3,
+        "chars": 104,
+        "old": 39,
+        "new": 40,
+        "old_exact": 0,
+        "new_exact": 0
+      }
+    ],
+    "foreign_center": {
+      "n": 199,
+      "chars": 6875,
+      "old": 1062,
+      "new": 1646,
+      "old_exact": 25,
+      "new_exact": 30,
+      "pages": 98,
+      "lines_change": {
+        "better": 80,
+        "same": 57,
+        "worse": 62
+      },
+      "pages_change": {
+        "better": 44,
+        "same": 15,
+        "worse": 39
+      },
+      "old_cer": 0.15447272727272726,
+      "new_cer": 0.2394181818181818,
+      "delta_pp": 8.494545454545454,
+      "old_ci95": [
+        0.13052305482713078,
+        0.18099959782740596
+      ],
+      "new_ci95": [
+        0.17103444010920152,
+        0.3351585128350478
+      ],
+      "delta_pp_ci95": [
+        1.8740083526246643,
+        18.039401341762208
+      ]
+    },
+    "no_foreign_center": {
+      "n": 227,
+      "chars": 6791,
+      "old": 1001,
+      "new": 949,
+      "old_exact": 46,
+      "new_exact": 53,
+      "pages": 109,
+      "lines_change": {
+        "better": 80,
+        "same": 95,
+        "worse": 52
+      },
+      "pages_change": {
+        "better": 49,
+        "same": 27,
+        "worse": 33
+      },
+      "old_cer": 0.14740097187453982,
+      "new_cer": 0.1397437785304079,
+      "delta_pp": -0.765719334413194,
+      "old_ci95": [
+        0.12780334427771997,
+        0.16768599567530804
+      ],
+      "new_ci95": [
+        0.12018419849995228,
+        0.1597416845526089
+      ],
+      "delta_pp_ci95": [
+        -1.7687736225373367,
+        0.21932239740319961
+      ]
+    },
+    "novel": {
+      "n": 415,
+      "chars": 13498,
+      "old": 2052,
+      "new": 2574,
+      "old_exact": 62,
+      "new_exact": 76,
+      "pages": 142,
+      "lines_change": {
+        "better": 159,
+        "same": 144,
+        "worse": 112
+      },
+      "pages_change": {
+        "better": 75,
+        "same": 12,
+        "worse": 55
+      },
+      "old_cer": 0.15202252185508963,
+      "new_cer": 0.1906949177655949,
+      "delta_pp": 3.867239591050526,
+      "old_ci95": [
+        0.13566380667585723,
+        0.1689975755174772
+      ],
+      "new_ci95": [
+        0.15342497505950897,
+        0.24179287302084465
+      ],
+      "delta_pp_ci95": [
+        0.35699816571042203,
+        8.803049777449976
+      ]
+    },
+    "largest_edit_increase": {
+      "id": "ru-2916-5",
+      "page": "ru-2916.jpg",
+      "chars": 48,
+      "old": 6,
+      "new": 279
+    },
+    "without_largest_increase": {
+      "n": 425,
+      "chars": 13618,
+      "old": 2057,
+      "new": 2316,
+      "old_exact": 71,
+      "new_exact": 83,
+      "pages": 142,
+      "lines_change": {
+        "better": 160,
+        "same": 152,
+        "worse": 113
+      },
+      "pages_change": {
+        "better": 75,
+        "same": 12,
+        "worse": 55
+      },
+      "old_cer": 0.15105008077544427,
+      "new_cer": 0.1700690262887355,
+      "delta_pp": 1.9018945513291232,
+      "old_ci95": [
+        0.13476496623889497,
+        0.16764094190047585
+      ],
+      "new_ci95": [
+        0.14763521408233604,
+        0.19427031498991523
+      ],
+      "delta_pp_ci95": [
+        0.0,
+        4.062297974321874
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "config": "128-on",
+  "block": "second",
+  "split": "dev",
+  "size": [
+    896,
+    112
+  ],
+  "models": {
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 1646571072,
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 709882944,
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+    }
+  },
+  "args": [
+    "/Users/nostromo/Documents/HSE/MTSDistil/.local/llama-b13083/llama-server",
+    "-m",
+    "/Users/nostromo/Documents/HSE/MTSDistil/.local/hw2-models/Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf",
+    "--mmproj",
+    "/Users/nostromo/Documents/HSE/MTSDistil/.local/hw2-models/mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "54684",
+    "-np",
+    "1",
+    "-c",
+    "2048",
+    "--offline",
+    "--no-webui",
+    "--cors-origins",
+    "localhost",
+    "-lv",
+    "4",
+    "-ngl",
+    "99",
+    "--cache-ram",
+    "0",
+    "--image-min-tokens",
+    "128",
+    "--image-max-tokens",
+    "128"
+  ],
+  "runtime_sha256": "4f93ed7028b726f0df2db407d81621d939c7afff92625abd48ae1bba8f74bed6",
+  "prompt": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений.",
+  "macOS": "27.2.1",
+  "python": "3.12.11",
+  "pillow": "12.2.0",
+  "startup_s": 0.5358561250031926,
+  "warmup": {
+    "prediction": "Сум",
+    "first_s": 0.24903862498467788,
+    "total_s": 0.2577799590071663,
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 213,
+      "total_tokens": 215,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "server_peak_rss_bytes": 2639675392
+}

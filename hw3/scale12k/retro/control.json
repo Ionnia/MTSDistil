@@ -1,0 +1,240 @@
+{
+  "runs": {
+    "225-on": {
+      "weights_bytes": 2356454016,
+      "sessions": {
+        "first": {
+          "n": 53,
+          "startup_s": 0.5222064999979921,
+          "warmup_s": 0.41674312500981614,
+          "first_request_ttft_s": 0.4051446249941364,
+          "first_request_total_s": 0.4550687909941189,
+          "cold_to_first_text_s": 1.3440942500019446,
+          "amortized_s": 0.5502128506805265,
+          "peak_rss_bytes": 2650701824,
+          "min_headroom_bytes": 17043947520,
+          "from": 1797023734.810294,
+          "to": 1797023765.1620328
+        },
+        "second": {
+          "n": 48,
+          "startup_s": 0.536177082976792,
+          "warmup_s": 0.42885720799677074,
+          "first_request_ttft_s": 0.40677233299356885,
+          "first_request_total_s": 0.48112808298901655,
+          "cold_to_first_text_s": 1.3718066239671316,
+          "amortized_s": 0.5794151363352285,
+          "peak_rss_bytes": 2651734016,
+          "min_headroom_bytes": 17457987584,
+          "from": 1797023848.317028,
+          "to": 1797023877.163253
+        }
+      },
+      "all": {
+        "n": 101,
+        "ttft_median_s": 0.4310334170004353,
+        "ttft_p95_s": 0.4612493339809589,
+        "total_median_s": 0.527926209004363,
+        "total_p95_s": 0.7059786669851746,
+        "within_both": 101,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 1410,
+        "decode_s": 11.818719999999999,
+        "decode_tps": 119.30225946633816,
+        "output_tokens": 1511,
+        "prepare_median_s": 0.0034246659779455513,
+        "prepare_p95_s": 0.004608249990269542,
+        "prefill_median_ms": 424.0,
+        "prefix_hits": 99
+      },
+      "peak_rss_bytes": 2651734016,
+      "raw": {
+        "text": {
+          "n": 40,
+          "edits": 101,
+          "chars": 931,
+          "exact": 20,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.10848549946294307,
+          "exact_fraction": 0.5
+        },
+        "formula": {
+          "n": 38,
+          "edits": 400,
+          "chars": 1184,
+          "exact": 0,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.33783783783783783,
+          "exact_fraction": 0.0,
+          "diagnostics": {
+            "exact": 0,
+            "sign_spacing_only": 9,
+            "delimiters": 3,
+            "braces": 0,
+            "controls": 12,
+            "other": 14
+          },
+          "images": {
+            "exact": [],
+            "sign_spacing_only": [
+              "formula/geometry-p01-017.png",
+              "formula/teorverdemishev-p01-016.png",
+              "formula/geometry-p01-031.png",
+              "formula/geometry-p01-009.png",
+              "formula/teorverdemishev-p01-027.png",
+              "formula/geometry-p01-015.png",
+              "formula/geometry-p01-008.png",
+              "formula/geometry-p01-016.png",
+              "formula/teorverdemishev-p01-019.png"
+            ],
+            "delimiters": [
+              "formula/timeseries-p01-022.png",
+              "formula/teorverdemishev-p01-025.png",
+              "formula/teorverdemishev-p01-024.png"
+            ],
+            "braces": [],
+            "controls": [
+              "formula/teorverdemishev-p01-039.png",
+              "formula/geometry-p01-006.png",
+              "formula/geometry-p01-024.png",
+              "formula/geometry-p01-007.png",
+              "formula/geometry-p01-022.png",
+              "formula/teorverdemishev-p01-038.png",
+              "formula/timeseries-p01-031.png",
+              "formula/teorverdemishev-p01-008.png",
+              "formula/geometry-p01-002.png",
+              "formula/geometry-p01-010.png",
+              "formula/geometry-p01-001.png",
+              "formula/timeseries-p01-027.png"
+            ],
+            "other": [
+              "formula/teorverdemishev-p01-035.png",
+              "formula/geometry-p01-013.png",
+              "formula/timeseries-p01-025.png",
+              "formula/timeseries-p01-026.png",
+              "formula/geometry-p01-014.png",
+              "formula/geometry-p01-027.png",
+              "formula/teorverdemishev-p01-017.png",
+              "formula/teorverdemishev-p01-006.png",
+              "formula/teorverdemishev-p01-020.png",
+              "formula/teorverdemishev-p01-021.png",
+              "formula/geometry-p01-026.png",
+              "formula/teorverdemishev-p01-034.png",
+              "formula/teorverdemishev-p01-033.png",
+              "formula/teorverdemishev-p01-028.png"
+            ]
+          }
+        },
+        "mixed": {
+          "n": 23,
+          "edits": 273,
+          "chars": 1154,
+          "exact": 1,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.2365684575389948,
+          "exact_fraction": 0.043478260869565216
+        }
+      },
+      "markdown": {
+        "text": {
+          "n": 40,
+          "edits": 101,
+          "chars": 931,
+          "exact": 20,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.10848549946294307,
+          "exact_fraction": 0.5
+        },
+        "formula": {
+          "n": 38,
+          "edits": 400,
+          "chars": 1184,
+          "exact": 0,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.33783783783783783,
+          "exact_fraction": 0.0,
+          "diagnostics": {
+            "exact": 0,
+            "sign_spacing_only": 9,
+            "delimiters": 3,
+            "braces": 0,
+            "controls": 12,
+            "other": 14
+          },
+          "images": {
+            "exact": [],
+            "sign_spacing_only": [
+              "formula/geometry-p01-017.png",
+              "formula/teorverdemishev-p01-016.png",
+              "formula/geometry-p01-031.png",
+              "formula/geometry-p01-009.png",
+              "formula/teorverdemishev-p01-027.png",
+              "formula/geometry-p01-015.png",
+              "formula/geometry-p01-008.png",
+              "formula/geometry-p01-016.png",
+              "formula/teorverdemishev-p01-019.png"
+            ],
+            "delimiters": [
+              "formula/timeseries-p01-022.png",
+              "formula/teorverdemishev-p01-025.png",
+              "formula/teorverdemishev-p01-024.png"
+            ],
+            "braces": [],
+            "controls": [
+              "formula/teorverdemishev-p01-039.png",
+              "formula/geometry-p01-006.png",
+              "formula/geometry-p01-024.png",
+              "formula/geometry-p01-007.png",
+              "formula/geometry-p01-022.png",
+              "formula/teorverdemishev-p01-038.png",
+              "formula/timeseries-p01-031.png",
+              "formula/teorverdemishev-p01-008.png",
+              "formula/geometry-p01-002.png",
+              "formula/geometry-p01-010.png",
+              "formula/geometry-p01-001.png",
+              "formula/timeseries-p01-027.png"
+            ],
+            "other": [
+              "formula/teorverdemishev-p01-035.png",
+              "formula/geometry-p01-013.png",
+              "formula/timeseries-p01-025.png",
+              "formula/timeseries-p01-026.png",
+              "formula/geometry-p01-014.png",
+              "formula/geometry-p01-027.png",
+              "formula/teorverdemishev-p01-017.png",
+              "formula/teorverdemishev-p01-006.png",
+              "formula/teorverdemishev-p01-020.png",
+              "formula/teorverdemishev-p01-021.png",
+              "formula/geometry-p01-026.png",
+              "formula/teorverdemishev-p01-034.png",
+              "formula/teorverdemishev-p01-033.png",
+              "formula/teorverdemishev-p01-028.png"
+            ]
+          }
+        },
+        "mixed": {
+          "n": 23,
+          "edits": 273,
+          "chars": 1154,
+          "exact": 1,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.2365684575389948,
+          "exact_fraction": 0.043478260869565216
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "runs": {
+    "ce-225-on": {
+      "weights_bytes": 2356454016,
+      "sessions": {
+        "first": {
+          "n": 213,
+          "startup_s": 0.5297304590058047,
+          "warmup_s": 0.42995045898715034,
+          "first_request_ttft_s": 0.4181680000037886,
+          "first_request_total_s": 0.583289458998479,
+          "cold_to_first_text_s": 1.3778489179967437,
+          "amortized_s": 0.5710774102584927,
+          "peak_rss_bytes": 2652471296,
+          "min_headroom_bytes": 20777091072,
+          "from": 1797025122.9198341,
+          "to": 1797025245.8782651
+        },
+        "second": {
+          "n": 213,
+          "startup_s": 0.5269525829935446,
+          "warmup_s": 0.42869975001667626,
+          "first_request_ttft_s": 0.4158155420154799,
+          "first_request_total_s": 0.5878924170101527,
+          "cold_to_first_text_s": 1.3714678750257008,
+          "amortized_s": 0.574686968694042,
+          "peak_rss_bytes": 2650767360,
+          "min_headroom_bytes": 20867710976,
+          "from": 1797025245.910388,
+          "to": 1797025369.840323
+        }
+      },
+      "all": {
+        "n": 426,
+        "ttft_median_s": 0.44919560400012415,
+        "ttft_p95_s": 0.5070597089943476,
+        "total_median_s": 0.5615771045122528,
+        "total_p95_s": 0.6774940839968622,
+        "within_both": 426,
+        "empty": 0,
+        "truncated": 0,
+        "decode_steps": 5934,
+        "decode_s": 49.95133,
+        "decode_tps": 118.7956356717629,
+        "output_tokens": 6360,
+        "prepare_median_s": 0.01024225000583101,
+        "prepare_p95_s": 0.012746749998768792,
+        "prefill_median_ms": 433.88,
+        "prefix_hits": 424
+      },
+      "peak_rss_bytes": 2652471296,
+      "raw": {
+        "text": {
+          "n": 426,
+          "edits": 2063,
+          "chars": 13666,
+          "exact": 71,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.15095858334552906,
+          "exact_fraction": 0.16666666666666666
+        }
+      },
+      "markdown": {
+        "text": {
+          "n": 426,
+          "edits": 2063,
+          "chars": 13666,
+          "exact": 71,
+          "changed": 0,
+          "better": 0,
+          "worse": 0,
+          "cer": 0.15095858334552906,
+          "exact_fraction": 0.16666666666666666
+        }
+      }
+    }
+  }
+}
