@@ -1,0 +1,1175 @@
+{
+  "version": 1,
+  "pillow": "10.1.0",
+  "test_sha256": "6d3c5e7ea54752f9034080d13830550390d223c24de3f19e4b6dee92792ada7e",
+  "order_sha256": "d846aa1610b72c62ba0a21e243e4a2b336757d903f360e2ff38bfa2f2b40b341",
+  "source_sha256": "5f79f099af410328ce563a424faac3c69170fcd42f89d9d0c65f02a3ffc46018",
+  "clock": "synthetic whole words",
+  "word_ms": 1500,
+  "excluded_overlap": {
+    "ru-2807-4": [
+      [
+        2,
+        3
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "ru-2807-6": [
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "ru-2805-2": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "ru-2807-5": [
+      [
+        8,
+        9
+      ]
+    ],
+    "ru-2805-1": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "ru-2805-3": [
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "samples": [
+    {
+      "id": "ru-2907-5",
+      "modality": "text",
+      "expected": "умножь, замажь, не тревожьтесь, спрячьтесь.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2907-5/001.png",
+          "width": 258,
+          "height": 83,
+          "sha256": "64be842c7b31eb43351af05caab3f9c13928d73e334e594c795e927050789ed3"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2907-5/002.png",
+          "width": 583,
+          "height": 99,
+          "sha256": "8aeb14857968e5220cd9b9697ba89603a7c77cf1b6ebf8be7d337476e18ef190"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2907-5/003.png",
+          "width": 718,
+          "height": 99,
+          "sha256": "1356976407295749ddd1ad209d3eefe81bcfcc16e49687f72b9a4c4101f54503"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2907-5/004.png",
+          "width": 1246,
+          "height": 115,
+          "sha256": "9417f314d573ea6c55fa432990ffc0c7ee5cb3ec1484db2753d8f34c806d8d53"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": true,
+          "path": "frames/ru-2907-5/005.png",
+          "width": 1500,
+          "height": 109,
+          "sha256": "48e4aa281ab6114f46075bc840b605300dae04cfca1488074835a10b2bb57ffb"
+        }
+      ],
+      "photo_sha256": "fa4658af632ae8dac3efd36ff91ea6a81c0748f4bda53a8dd5707137222ac40e"
+    },
+    {
+      "id": "ru-2865-1",
+      "modality": "text",
+      "expected": "нитка зацепилась за сук.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2865-1/001.png",
+          "width": 388,
+          "height": 125,
+          "sha256": "ddd65824f4cd1c9d0d968591c0d2586ce6d2e36d42ceeae239965727bfb9fdea"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2865-1/002.png",
+          "width": 1144,
+          "height": 170,
+          "sha256": "e2d5ed7af3755dee9f3b0e059b8f628bd2413e8cd04b69b3ebe3248e197b60ea"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2865-1/003.png",
+          "width": 1201,
+          "height": 180,
+          "sha256": "45adc1e7d6cf5680c6b258aae4d35c00815024054014bfe2f5290d7dc7717bda"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": true,
+          "path": "frames/ru-2865-1/004.png",
+          "width": 1331,
+          "height": 180,
+          "sha256": "7857121401b1e6450810be4fafe8367481d38f499b35fe10e0e58630ce71b726"
+        }
+      ],
+      "photo_sha256": "3839390484a2e1625991adf2c43275ac691470ac6203b0a58a44fa102bbc4814"
+    },
+    {
+      "id": "ru-2865-3",
+      "modality": "text",
+      "expected": "лась петля. Однажды эта",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2865-3/001.png",
+          "width": 253,
+          "height": 78,
+          "sha256": "a2b2b5cdc852144a0238f9404a1b7d794288bf311dee2cad113f5b7ad8b17194"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2865-3/002.png",
+          "width": 599,
+          "height": 101,
+          "sha256": "1cfa5d11c4302f23aec3e2ce28562b4c1c9ce1e8c796759d9bd65e7c422bbd7d"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2865-3/003.png",
+          "width": 981,
+          "height": 180,
+          "sha256": "8d7e37234670f42db72c6c07bc108cbc3e2e4dbbc3b8f4919b93d78699b64ffd"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": true,
+          "path": "frames/ru-2865-3/004.png",
+          "width": 1212,
+          "height": 180,
+          "sha256": "a17d068b242c49eb7eef27258da8799115e1faa858ded4f6630ae7b4ef662bcb"
+        }
+      ],
+      "photo_sha256": "3839390484a2e1625991adf2c43275ac691470ac6203b0a58a44fa102bbc4814"
+    },
+    {
+      "id": "ru-2908-2",
+      "modality": "text",
+      "expected": "Нарисуй теперь то, что увидел.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2908-2/001.png",
+          "width": 341,
+          "height": 141,
+          "sha256": "c01115a56a05c0bae4555853b85870fd72b9f32b52d673148225187999a0e75e"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2908-2/002.png",
+          "width": 650,
+          "height": 156,
+          "sha256": "910098017061df9946f7b5a099014fd8cdcfdb9ae56cb1bd8ea11bd2ece895b6"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2908-2/003.png",
+          "width": 876,
+          "height": 156,
+          "sha256": "7d6ddc3dbbbdeea63ca2462d8188b0cdff975b751f81a04ff45a60819eb930f0"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2908-2/004.png",
+          "width": 1109,
+          "height": 156,
+          "sha256": "ffd8f302e9538da5af2160051b66b227d15002415de727e947f6ad0f3e18a2b7"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": true,
+          "path": "frames/ru-2908-2/005.png",
+          "width": 1440,
+          "height": 156,
+          "sha256": "7e21f75b63f7ca2f0e94b883a4d31030c599668d06df0334b74046170f61ae9e"
+        }
+      ],
+      "photo_sha256": "64cc3f79a3e66495b6c212107900b22dfe50882599aa5ad6a1df4961dccf8c5a"
+    },
+    {
+      "id": "ru-2825-1",
+      "modality": "text",
+      "expected": "и наказание\", в котором главный герой, проверяя свою теорию, совершает убийство.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2825-1/001.png",
+          "width": 45,
+          "height": 43,
+          "sha256": "eeb0ed824134cbbd4dd4f4301e1facf577808f384822c25f9312fb14674b3f08"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2825-1/002.png",
+          "width": 307,
+          "height": 84,
+          "sha256": "8f2ad3f1e99e724db8c96355c3947f56ace294cea7d6fbfae2b4cd69bdbede93"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2825-1/003.png",
+          "width": 374,
+          "height": 96,
+          "sha256": "b6da00379a0d535fe5af1ab997cd08f570c95e052006f342fde3163d46d4e5d6"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2825-1/004.png",
+          "width": 522,
+          "height": 99,
+          "sha256": "49e7121e0a4778a4d601801e6468fe56862b0d616ca164b24f46b3a234b4a1a5"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2825-1/005.png",
+          "width": 731,
+          "height": 99,
+          "sha256": "b63816b6346a439fdef541d4ccf10434fd1f97b19a4b9c839d516190b69c3180"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": false,
+          "path": "frames/ru-2825-1/006.png",
+          "width": 863,
+          "height": 113,
+          "sha256": "c68ab1c62235ba2db43397f88d3ffebfc75aea5ed963639e523052e6ddd57bf7"
+        },
+        {
+          "stroke": 7,
+          "at_ms": 10500,
+          "final": false,
+          "path": "frames/ru-2825-1/007.png",
+          "width": 1040,
+          "height": 132,
+          "sha256": "1e05d80891bfa62187777e9bdb69182514b2920747dd2643d5a7f39b282dc31a"
+        },
+        {
+          "stroke": 8,
+          "at_ms": 12000,
+          "final": false,
+          "path": "frames/ru-2825-1/008.png",
+          "width": 1170,
+          "height": 132,
+          "sha256": "1ee2e793ae356886d189350c2e392bc32200e9aa34ecd85f6419dd6047f2812c"
+        },
+        {
+          "stroke": 9,
+          "at_ms": 13500,
+          "final": false,
+          "path": "frames/ru-2825-1/009.png",
+          "width": 1316,
+          "height": 139,
+          "sha256": "0adc78754def027ddfeee0dffa70165c7d85b08f9f91436ced8839554a1e978c"
+        },
+        {
+          "stroke": 10,
+          "at_ms": 15000,
+          "final": false,
+          "path": "frames/ru-2825-1/010.png",
+          "width": 1500,
+          "height": 144,
+          "sha256": "9e4aed2fbf36e6a63bf2e2360d4c450a6f945a7c44eaaffddd3a331bec62feb9"
+        },
+        {
+          "stroke": 11,
+          "at_ms": 16500,
+          "final": true,
+          "path": "frames/ru-2825-1/011.png",
+          "width": 1500,
+          "height": 134,
+          "sha256": "2be238faccbd2dad7b093ef1168dd68cfe916da2a4f4fc48f4b5aabca1ffbd4a"
+        }
+      ],
+      "photo_sha256": "3a43c84d1431e94d68e18e64567a4a0f32439dde4dab9dd2671db54f70bcbd12"
+    },
+    {
+      "id": "ru-2825-3",
+      "modality": "text",
+      "expected": "зачастую человек, который хочет возвыситься, падает морально.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2825-3/001.png",
+          "width": 180,
+          "height": 75,
+          "sha256": "23e521f91f403e7f0379e116de277e7b40e4dcc7782ffa567a2c493291c2c392"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2825-3/002.png",
+          "width": 364,
+          "height": 85,
+          "sha256": "ec48c72564f2e4f0d3625e8cfc6039b4c634ae6dcf12ccdc7cbf3b4a717f7ec6"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2825-3/003.png",
+          "width": 575,
+          "height": 101,
+          "sha256": "01ce0eb746d262f8fcd2a7d4cdf4bdbd74abc5884ac21f57cb40ccda08da92c7"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2825-3/004.png",
+          "width": 700,
+          "height": 101,
+          "sha256": "e8ab6f292fdbe58e83a8ab839d8fb5952a16a56fcad3e645ba0631ea8ede2064"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2825-3/005.png",
+          "width": 944,
+          "height": 114,
+          "sha256": "78af64219a61a9496683f87df93928211cde3e585ec1d2cf15d93fb7a8d262b6"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": false,
+          "path": "frames/ru-2825-3/006.png",
+          "width": 1108,
+          "height": 123,
+          "sha256": "c6f2b2013e4abe89cda259e76560b11e056baaa874042d8362600bbb7a999a51"
+        },
+        {
+          "stroke": 7,
+          "at_ms": 10500,
+          "final": true,
+          "path": "frames/ru-2825-3/007.png",
+          "width": 1313,
+          "height": 126,
+          "sha256": "ed073cf09b94239bf0732c7c94dfa3fb1f8c74aed6dbe137ce9c69f959bff72d"
+        }
+      ],
+      "photo_sha256": "3a43c84d1431e94d68e18e64567a4a0f32439dde4dab9dd2671db54f70bcbd12"
+    },
+    {
+      "id": "ru-2904-1",
+      "modality": "text",
+      "expected": "нечем помочь. Лучше поберечься, чем об-",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2904-1/001.png",
+          "width": 287,
+          "height": 74,
+          "sha256": "56547d72078d066c24f60c3bd98296eec7ff89629a55e1548468ef45e4f6b50d"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2904-1/002.png",
+          "width": 655,
+          "height": 85,
+          "sha256": "e27c5d9b7d1d13903b57dfd1395b2ad50b1a38b839070262a7ae1d06e107c917"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2904-1/003.png",
+          "width": 1034,
+          "height": 134,
+          "sha256": "da521ffe5c833be36e66719cdd6fdf70d834b52136fa6a61254302e0f077e022"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2904-1/004.png",
+          "width": 1500,
+          "height": 129,
+          "sha256": "257950393d987da7eee410b22cdd922cc292d1acc3cfaf0b6a7ead55eb6552b1"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2904-1/005.png",
+          "width": 1500,
+          "height": 114,
+          "sha256": "32398d4a1cc65f0dc29230977894a939a4b7282dd354126e5c071f50c49a1fa3"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": true,
+          "path": "frames/ru-2904-1/006.png",
+          "width": 1500,
+          "height": 115,
+          "sha256": "9655724e2da48119e4ebf49cb55cdce1c7bd583278869d150aaab9cae68b6e08"
+        }
+      ],
+      "photo_sha256": "ac7271440ef00894b74566d34170846b3498be6f30a7925655cf839610d9b985"
+    },
+    {
+      "id": "ru-2904-3",
+      "modality": "text",
+      "expected": "Не говори обиняком, режь правду",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2904-3/001.png",
+          "width": 131,
+          "height": 100,
+          "sha256": "d351c7005fc254dd7a5caaf3148baec25be9ed1cda75239cc0ebfdd4648c435c"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2904-3/002.png",
+          "width": 474,
+          "height": 139,
+          "sha256": "2d766368acc01a3f55cb4df333c465ebf4b183889c5cd670cb81ee4803adbf61"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2904-3/003.png",
+          "width": 999,
+          "height": 139,
+          "sha256": "f5af279146a9d11c7be3e73b7b5f72986ba14d026b2c335cbbd9a25186cfa519"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2904-3/004.png",
+          "width": 1290,
+          "height": 140,
+          "sha256": "bed5bcb39da085ff17d97a9ea647053e6daacc9440c15768420aab99e32355b2"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": true,
+          "path": "frames/ru-2904-3/005.png",
+          "width": 1500,
+          "height": 127,
+          "sha256": "45ff0cb2e86df05e7016b0770e8a3c7f7a278ae3600b5116c084a88e364889a3"
+        }
+      ],
+      "photo_sha256": "ac7271440ef00894b74566d34170846b3498be6f30a7925655cf839610d9b985"
+    },
+    {
+      "id": "ru-2482-3",
+      "modality": "text",
+      "expected": "5. Я предпочитаю игры, например: головоломки,",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2482-3/001.png",
+          "width": 90,
+          "height": 88,
+          "sha256": "aa2a5dd36a71407920c14520a5680d6a56b7c93926249bef2de96eba9f49f85d"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2482-3/002.png",
+          "width": 222,
+          "height": 106,
+          "sha256": "fbba023f38fecf83b67ace1d5a1484b9a1c0641bef37026c5375efc1af503524"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2482-3/003.png",
+          "width": 900,
+          "height": 130,
+          "sha256": "e5d325f13e1b54e181ea6c5bc9a9884d15355c1735ebbf6e0408fa3a16e14e70"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2482-3/004.png",
+          "width": 1160,
+          "height": 130,
+          "sha256": "28f44e2b3f3614c10e4e2f0151846ee573a69e09d45a6749aaad9c701dfe119e"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2482-3/005.png",
+          "width": 1500,
+          "height": 121,
+          "sha256": "4a404c44622c27a8d03e1f77ffa9068242aefca3c83617933ab40abb7bd6f8c7"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": true,
+          "path": "frames/ru-2482-3/006.png",
+          "width": 1500,
+          "height": 115,
+          "sha256": "504ade94473811a48620903386e4fed769f5da245bf36ea579b7276194674935"
+        }
+      ],
+      "photo_sha256": "5f311ee81a31056b33295554e8092e080ce182fb6ba756d0d8c13d96072d3fa2"
+    },
+    {
+      "id": "ru-2907-3",
+      "modality": "text",
+      "expected": "Ключ, грач, товарищ, плющ- сущетсви-",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2907-3/001.png",
+          "width": 197,
+          "height": 98,
+          "sha256": "c0e6d99822ab008de30170c31df67b1efbff7180f449c3be7f6c360d7b808df4"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2907-3/002.png",
+          "width": 432,
+          "height": 131,
+          "sha256": "b3515244e84a563d22c997a4290caa8e5dbf209781c3c36f516de1723b550052"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2907-3/003.png",
+          "width": 849,
+          "height": 163,
+          "sha256": "6b4ec714b125b090b9d4e53bea5248c735ddd773ef9b4f21b665acda3c2c506a"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2907-3/004.png",
+          "width": 1198,
+          "height": 163,
+          "sha256": "49ccaf8e887faeb0cf5a9be24443f1a0c947d961154a33431f9a73abc5006418"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": true,
+          "path": "frames/ru-2907-3/005.png",
+          "width": 1500,
+          "height": 158,
+          "sha256": "b3cfdf3c52f74e66a8cbfb588a46257e85deea54a2dbb1056cedd03daf10efe6"
+        }
+      ],
+      "photo_sha256": "fa4658af632ae8dac3efd36ff91ea6a81c0748f4bda53a8dd5707137222ac40e"
+    },
+    {
+      "id": "ru-2907-7",
+      "modality": "text",
+      "expected": "Глаголы в форме 2л. пов. накл.: обеспечьте",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2907-7/001.png",
+          "width": 272,
+          "height": 81,
+          "sha256": "7ad5ff1d44fbcefad08f5e91dbf1598d4ebe4bf0b14cd35d893b057216c76cd6"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2907-7/002.png",
+          "width": 387,
+          "height": 90,
+          "sha256": "2c1403eb3514033d720821900dffa09ef1056b24b097561ee42bc0b8fb3f5464"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2907-7/003.png",
+          "width": 635,
+          "height": 131,
+          "sha256": "dc3eca12b797168e89b7074c657839fdd72a3e32a8dbe14f6516b8904669336c"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2907-7/004.png",
+          "width": 823,
+          "height": 131,
+          "sha256": "2e627ef9cf25e38fba6f1486660361d8d3a1b11b17e1db7c33ba27fb1211e629"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2907-7/005.png",
+          "width": 1010,
+          "height": 131,
+          "sha256": "09c43b224d0168d1a3466a99c10f66e40a25f1c04608350a13ccd755cdc8122c"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": false,
+          "path": "frames/ru-2907-7/006.png",
+          "width": 1274,
+          "height": 131,
+          "sha256": "341c795c0eb26b75b426908d8ab15ed4f5069fb9ebc81b3baf5a74f7db4f7918"
+        },
+        {
+          "stroke": 7,
+          "at_ms": 10500,
+          "final": true,
+          "path": "frames/ru-2907-7/007.png",
+          "width": 1500,
+          "height": 126,
+          "sha256": "d7989d7026252baa8fda467a78707a6beb9e9d308fc5219541e271cc280d0ed1"
+        }
+      ],
+      "photo_sha256": "fa4658af632ae8dac3efd36ff91ea6a81c0748f4bda53a8dd5707137222ac40e"
+    },
+    {
+      "id": "ru-2865-2",
+      "modality": "text",
+      "expected": "чьи. Кругом молодая травка",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2865-2/001.png",
+          "width": 166,
+          "height": 63,
+          "sha256": "18220b23b52719649ca2151a2ee809553022d79f24c4d111ba3a60568214bd4e"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2865-2/002.png",
+          "width": 513,
+          "height": 180,
+          "sha256": "903d980e3449363522d7b81edf9c1b1505bde591a9ed4eab5259290dbe97c6fd"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2865-2/003.png",
+          "width": 778,
+          "height": 180,
+          "sha256": "6142cd82c538e5aac49a7daa187c72f4c9d31add3eff72832a91305c64e2ea30"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": true,
+          "path": "frames/ru-2865-2/004.png",
+          "width": 1105,
+          "height": 180,
+          "sha256": "22cf60ff8f848504ed192eb1f9fd616106923ae45ca76aa50e180c57d7181a2c"
+        }
+      ],
+      "photo_sha256": "3839390484a2e1625991adf2c43275ac691470ac6203b0a58a44fa102bbc4814"
+    },
+    {
+      "id": "ru-2908-1",
+      "modality": "text",
+      "expected": "тизанами участвовал Коля Зайков.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2908-1/001.png",
+          "width": 422,
+          "height": 96,
+          "sha256": "352964669c3666dac5949ebd5ea8134ef893b7649e5922da8f21a32d213da9e0"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2908-1/002.png",
+          "width": 955,
+          "height": 125,
+          "sha256": "d20515f350e05392520ce8622d6c9e61373c8871a5c1c14f21f5dac7418cbd61"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2908-1/003.png",
+          "width": 1212,
+          "height": 138,
+          "sha256": "ef6c44261366d49edf98f3e941ff4f5e27549235ea49ff00884392ffe2303361"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": true,
+          "path": "frames/ru-2908-1/004.png",
+          "width": 1500,
+          "height": 133,
+          "sha256": "8edbe2e0581a7666c9fffdeb131e74f321fda1a53c4dd097536baaa536ad4a0a"
+        }
+      ],
+      "photo_sha256": "64cc3f79a3e66495b6c212107900b22dfe50882599aa5ad6a1df4961dccf8c5a"
+    },
+    {
+      "id": "ru-2908-3",
+      "modality": "text",
+      "expected": "Во многих сражениях вместе с пар-",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2908-3/001.png",
+          "width": 104,
+          "height": 84,
+          "sha256": "2bbb6f21e25057d8532307cfb90d4cb7d9b6cc8ffc66073f57edd3773dfa3b1f"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2908-3/002.png",
+          "width": 425,
+          "height": 84,
+          "sha256": "96a37f474e0b8dce16e3242c3c7e58af22af483b79c081e192a4f830e8c28550"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2908-3/003.png",
+          "width": 863,
+          "height": 100,
+          "sha256": "8dd1ab50edfe1d472868a4d318c0036cb5849e971a79104aba4a63702354a234"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2908-3/004.png",
+          "width": 1191,
+          "height": 112,
+          "sha256": "86dba032d3486c1abc82a76ff8e6486cc56fe11c15e2c29b15b99518c40c778e"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2908-3/005.png",
+          "width": 1311,
+          "height": 112,
+          "sha256": "3dc73f949da4dd3f08dd58f7310e35c636b475a1b50ec62cc1d83dd6aec4fca1"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": true,
+          "path": "frames/ru-2908-3/006.png",
+          "width": 1500,
+          "height": 110,
+          "sha256": "8cf3a75cfe98111c4694190493755f7895c846f1fddec03fd20077fe1fc35ddb"
+        }
+      ],
+      "photo_sha256": "64cc3f79a3e66495b6c212107900b22dfe50882599aa5ad6a1df4961dccf8c5a"
+    },
+    {
+      "id": "ru-2825-2",
+      "modality": "text",
+      "expected": "В качестве аргумента я могу привести роман Ф. М. Достоевского \"Преступление",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2825-2/001.png",
+          "width": 83,
+          "height": 76,
+          "sha256": "4f34bb39d3e95dbcd6ebbcaff978f47f1f36a1d824226711ad0f8f3a2da31c49"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2825-2/002.png",
+          "width": 264,
+          "height": 90,
+          "sha256": "7856ea9e1c75b79c01503e7ffb72a3f5f40d2a1bf0d7a22ce810537cc151554e"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2825-2/003.png",
+          "width": 496,
+          "height": 116,
+          "sha256": "ea0beb52b617d30c7cc07c3b853411a1fb6b0583a725cff296ce9d055e9091e4"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2825-2/004.png",
+          "width": 552,
+          "height": 116,
+          "sha256": "ad1bc979d42aaa1bb9855388ebcbcc6a4e2cd839d1505f1005089df435a1dcd6"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2825-2/005.png",
+          "width": 670,
+          "height": 129,
+          "sha256": "db2e46a22610e0c2125a439f38a8222c60abc09f281f3217487f5179f2fdf75a"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": false,
+          "path": "frames/ru-2825-2/006.png",
+          "width": 850,
+          "height": 152,
+          "sha256": "1bf88fbc10405acea093a685b18774cace5d2e08a59ae5c8ebca3c3904932664"
+        },
+        {
+          "stroke": 7,
+          "at_ms": 10500,
+          "final": false,
+          "path": "frames/ru-2825-2/007.png",
+          "width": 1011,
+          "height": 152,
+          "sha256": "517eec1d9af5e198f7dc25688eba9bc79557f7d3f88803d7d256a318400b9d85"
+        },
+        {
+          "stroke": 8,
+          "at_ms": 12000,
+          "final": false,
+          "path": "frames/ru-2825-2/008.png",
+          "width": 1095,
+          "height": 152,
+          "sha256": "8fc1d86394a8a22c73ddb88f144d1947c79bc907c3e4b60cccd667dd930b62ff"
+        },
+        {
+          "stroke": 9,
+          "at_ms": 13500,
+          "final": false,
+          "path": "frames/ru-2825-2/009.png",
+          "width": 1166,
+          "height": 152,
+          "sha256": "6a6e43a10fbb69a6e35bac92717b3dcfefed68b6353942100ac79768d14e9d4f"
+        },
+        {
+          "stroke": 10,
+          "at_ms": 15000,
+          "final": false,
+          "path": "frames/ru-2825-2/010.png",
+          "width": 1405,
+          "height": 152,
+          "sha256": "115d05859a3affb166cd33cb922b1fd452a79f45a00aef4ff3b8a36a67193cf6"
+        },
+        {
+          "stroke": 11,
+          "at_ms": 16500,
+          "final": true,
+          "path": "frames/ru-2825-2/011.png",
+          "width": 1500,
+          "height": 164,
+          "sha256": "9115e991f41794d12b5b64416161bdbb4ec6ddecf9f95d7649a85b8a2380418b"
+        }
+      ],
+      "photo_sha256": "3a43c84d1431e94d68e18e64567a4a0f32439dde4dab9dd2671db54f70bcbd12"
+    },
+    {
+      "id": "ru-2904-2",
+      "modality": "text",
+      "expected": "прямиком. Кто не слушает советов, тому",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2904-2/001.png",
+          "width": 484,
+          "height": 117,
+          "sha256": "ca8ddbc0a613367f745fe9f153c8dafaafd7970441ee4dd0867b257032f030cb"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2904-2/002.png",
+          "width": 749,
+          "height": 148,
+          "sha256": "280aac79661361d109e2fa13384f877968c1fd03bde91b9930083b041252dd8c"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2904-2/003.png",
+          "width": 886,
+          "height": 148,
+          "sha256": "2ee6c4ce57f3ad3ef3f79f8be5f2f15e09264a17b4983f9a51c804a74a4387e0"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2904-2/004.png",
+          "width": 1338,
+          "height": 148,
+          "sha256": "112307cdeaa001c0b170fcabd391a7659563a457ebe619c06f812302f3e6b6fe"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2904-2/005.png",
+          "width": 1500,
+          "height": 127,
+          "sha256": "e4a5f9c40256aa8ac785f5c195e66ac0385d3cd9e8750208d55f7adf0668966c"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": true,
+          "path": "frames/ru-2904-2/006.png",
+          "width": 1500,
+          "height": 117,
+          "sha256": "98e89eea3109bec0f96252f5ec99c058b70369ba0a046855a2fbd37a1a684aed"
+        }
+      ],
+      "photo_sha256": "ac7271440ef00894b74566d34170846b3498be6f30a7925655cf839610d9b985"
+    },
+    {
+      "id": "ru-2482-2",
+      "modality": "text",
+      "expected": "Невеста- жслово общего рода",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2482-2/001.png",
+          "width": 384,
+          "height": 98,
+          "sha256": "16770eeca9276b7baa614fd65d1522cea922fabbebfb990a8043e89d344037b9"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2482-2/002.png",
+          "width": 660,
+          "height": 110,
+          "sha256": "f7f9eb150587cf32fb67c9126ca61647080800a223796aa4c8b4fed35ec40943"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2482-2/003.png",
+          "width": 973,
+          "height": 123,
+          "sha256": "48be7ba31fa5a5e238c396f827627890a7ef86acd1c248f57592440dda56d745"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": true,
+          "path": "frames/ru-2482-2/004.png",
+          "width": 1191,
+          "height": 123,
+          "sha256": "c249b34c6505fd812a6cb5a269ab9414d61b6042815b0e2865de081ebf19c0e8"
+        }
+      ],
+      "photo_sha256": "5f311ee81a31056b33295554e8092e080ce182fb6ba756d0d8c13d96072d3fa2"
+    },
+    {
+      "id": "ru-2482-4",
+      "modality": "text",
+      "expected": "4. Каждый день я смотрю губка-боб.",
+      "frames": [
+        {
+          "stroke": 1,
+          "at_ms": 1500,
+          "final": false,
+          "path": "frames/ru-2482-4/001.png",
+          "width": 68,
+          "height": 66,
+          "sha256": "60c21fe0006f7a0cdcb7edb2c0dd15815ab589df088d7b7cfdad5f50dcc4c02f"
+        },
+        {
+          "stroke": 2,
+          "at_ms": 3000,
+          "final": false,
+          "path": "frames/ru-2482-4/002.png",
+          "width": 502,
+          "height": 140,
+          "sha256": "5cbed27ba4864356c55e2e62491f4699f722c5ff6c1ef073e40390a8082a7afc"
+        },
+        {
+          "stroke": 3,
+          "at_ms": 4500,
+          "final": false,
+          "path": "frames/ru-2482-4/003.png",
+          "width": 701,
+          "height": 140,
+          "sha256": "4ed22af7e28f3787fae36fe7b2da553515abd71c40bd02b5535d68f5b2ce1a95"
+        },
+        {
+          "stroke": 4,
+          "at_ms": 6000,
+          "final": false,
+          "path": "frames/ru-2482-4/004.png",
+          "width": 856,
+          "height": 140,
+          "sha256": "1ca7835559db3adffd628a81d4a39483b56a218841c87a1657a4f650a0c17838"
+        },
+        {
+          "stroke": 5,
+          "at_ms": 7500,
+          "final": false,
+          "path": "frames/ru-2482-4/005.png",
+          "width": 1215,
+          "height": 140,
+          "sha256": "08d0e9b09d293a290e92e7135d6fb56ee5dd69aa470a2c38231eb67bf0eeb312"
+        },
+        {
+          "stroke": 6,
+          "at_ms": 9000,
+          "final": true,
+          "path": "frames/ru-2482-4/006.png",
+          "width": 1500,
+          "height": 159,
+          "sha256": "514381b502fa7016376ab2dc9b4950d96cf98f9451cea4095cb95a48018e3239"
+        }
+      ],
+      "photo_sha256": "5f311ee81a31056b33295554e8092e080ce182fb6ba756d0d8c13d96072d3fa2"
+    }
+  ]
+}

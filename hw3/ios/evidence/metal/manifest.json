@@ -1,0 +1,33 @@
+{
+  "profile": "ce-q8",
+  "budget": 225,
+  "cache": true,
+  "gpu": true,
+  "system": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений.",
+  "images": [
+    "ru-2707-1"
+  ],
+  "weights": {
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 1646571072,
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 709882944,
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+    }
+  },
+  "samples": [
+    {
+      "id": "ru-2707-1",
+      "split": "dev",
+      "group": "text",
+      "image": "dev/text/ru-2707-1.png",
+      "reference": "осение. Земля жёлто-ораньже-",
+      "page": "ru-2707.jpg",
+      "sha256": "9f9d85a8285ba4a4aaf46a266f3b6560949451269f735288ffe2bd9d859dffc9",
+      "polygon_group": 1,
+      "padded_rgb_sha256": "beff800644d9f4843f84a3d40448e820db201de5e6ef5d201b55f21f628a7bf2"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "min_headroom_bytes": 9746317312,
+  "binary_sha256": "48e4f36f7a1e52a5f97b31d1c910a32ad008b39a3354546c94e9d6fdcdd3d58d",
+  "image_batches": 274,
+  "cancelled_before_image_decoder": 14,
+  "graph_aborts": 7,
+  "peak_bytes": 2507445480,
+  "weights_bytes": 2356454016,
+  "cold": {
+    "load_ms": 2238.7605416476727,
+    "first_ms": 5170.043041676283,
+    "final_ms": 5420.023875027895,
+    "id": "ru-2707-1"
+  },
+  "after": {
+    "n": 24,
+    "first_ms": {
+      "p50": 716.2779375165701,
+      "p95": 891.9706666767597,
+      "max": 1478.6373333334923,
+      "missing": 0,
+      "within_200": 0,
+      "p95_pass": false,
+      "all_pass": false
+    },
+    "content_ms": {
+      "p50": 725.5758749842644,
+      "p95": 891.9706666767597,
+      "max": 1478.6373333334923,
+      "missing": 0,
+      "within_200": 0,
+      "p95_pass": false,
+      "all_pass": false
+    },
+    "final_ms": {
+      "p50": 879.9587499946356,
+      "p95": 1073.8005416691303,
+      "max": 2045.2878749668598,
+      "missing": 0,
+      "within_200": 0,
+      "p95_pass": false,
+      "all_pass": false
+    },
+    "wait_ms": {
+      "p50": 2.467749997973442,
+      "p95": 3.0694999992847443,
+      "max": 3.1980000138282776
+    },
+    "inference_ms": {
+      "p50": 849.9759791791439,
+      "p95": 1052.7747083306313,
+      "max": 2022.9965000152588
+    },
+    "jobs": 24,
+    "cancelled": 0,
+    "generated": 407,
+    "busy_ms": 21959.677166700363,
+    "rewrites": 0,
+    "raw": {
+      "exact": 4,
+      "edits": 201,
+      "chars": 794,
+      "cer": 0.2531486146095718
+    },
+    "markdown": {
+      "exact": 4,
+      "edits": 201,
+      "chars": 794,
+      "cer": 0.2531486146095718
+    },
+    "completed": 24,
+    "hw3_first": 23,
+    "hw3_final": 23,
+    "hw3_both": 23,
+    "exact_done_200": 0,
+    "any_rewrite": 0,
+    "visible_at_last_input": 0,
+    "at_200": {
+      "visible": 0,
+      "old": 0,
+      "exact": 0,
+      "same_as_output": 0,
+      "whole_preview_stable": 0,
+      "whole_preview_stable_correct": 0,
+      "stable_prefix": 0,
+      "stable_correct_prefix": 0,
+      "stable_correct_chars": 0,
+      "revised": 0
+    }
+  },
+  "live": {
+    "n": 24,
+    "first_ms": {
+      "p50": 724.9563958346844,
+      "p95": 978.6087083220482,
+      "max": 1391.8408333361149,
+      "missing": 0,
+      "within_200": 0,
+      "p95_pass": false,
+      "all_pass": false
+    },
+    "content_ms": {
+      "p50": 735.4754375070333,
+      "p95": 978.6087083220482,
+      "max": 1408.5130833387375,
+      "missing": 0,
+      "within_200": 0,
+      "p95_pass": false,
+      "all_pass": false
+    },
+    "final_ms": {
+      "p50": 884.9065833240747,
+      "p95": 1096.0702083408833,
+      "max": 1475.1667083203793,
+      "missing": 0,
+      "within_200": 0,
+      "p95_pass": false,
+      "all_pass": false
+    },
+    "wait_ms": {
+      "p50": 1.2394166737794876,
+      "p95": 4.369958341121674,
+      "max": 4.984541654586792
+    },
+    "inference_ms": {
+      "p50": 856.4412916600704,
+      "p95": 1066.4241249859333,
+      "max": 1453.1767916679382
+    },
+    "jobs": 263,
+    "cancelled": 21,
+    "generated": 2638,
+    "busy_ms": 209206.7037499547,
+    "rewrites": 201,
+    "raw": {
+      "exact": 4,
+      "edits": 201,
+      "chars": 794,
+      "cer": 0.2531486146095718
+    },
+    "markdown": {
+      "exact": 4,
+      "edits": 201,
+      "chars": 794,
+      "cer": 0.2531486146095718
+    },
+    "completed": 24,
+    "hw3_first": 23,
+    "hw3_final": 24,
+    "hw3_both": 23,
+    "exact_done_200": 0,
+    "any_rewrite": 24,
+    "visible_at_last_input": 24,
+    "at_200": {
+      "visible": 24,
+      "old": 24,
+      "exact": 1,
+      "same_as_output": 0,
+      "whole_preview_stable": 1,
+      "whole_preview_stable_correct": 1,
+      "stable_prefix": 20,
+      "stable_correct_prefix": 18,
+      "stable_correct_chars": 226,
+      "revised": 23
+    }
+  },
+  "planned_ms": {
+    "p50": 8871.5,
+    "p95": 15817,
+    "max": 17610
+  },
+  "abs_delivery_error_ms": {
+    "p50": 0.05958333611488342,
+    "p95": 0.09687501192092896,
+    "max": 0.37420833110809326
+  },
+  "input_frames": 386,
+  "in_5_15_s": 19,
+  "raw_different": [],
+  "markdown_different": [],
+  "live_minus_after_first_ms": {
+    "n": 24,
+    "p50": 8.383687481284142,
+    "live_faster": 9
+  },
+  "live_minus_after_final_ms": {
+    "n": 24,
+    "p50": 0.07702083885669708,
+    "live_faster": 10
+  },
+  "repeat": {
+    "n_including_cold": 49,
+    "different": []
+  }
+}

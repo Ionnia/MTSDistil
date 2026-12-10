@@ -1,0 +1,12 @@
+{
+  "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-0",
+  "type": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-5th-generation",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "chip": "Apple M4 Pro",
+  "binary_sha256": "7812ee7650c7425ec60d2edcb93164efa122124a78d163e1df903c0be04539c8",
+  "release": "b13083",
+  "context": 2048,
+  "limit": 128,
+  "sampling": "greedy",
+  "threads": 4
+}

@@ -1,0 +1,29 @@
+{
+  "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-0",
+  "type": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-3rd-generation",
+  "name": "MTSDistil-Pro11-M1-Replay",
+  "release": "b13083",
+  "context": 2048,
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "chip": "Apple M4 Pro",
+  "binary_sha256": "48e4f36f7a1e52a5f97b31d1c910a32ad008b39a3354546c94e9d6fdcdd3d58d",
+  "manifest_sha256": "86142abe99e344ce287b5733971d364fb4d45fefe630244cbc5d0968a833aeae",
+  "weights": {
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 1646571072,
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3"
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "bytes": 709882944,
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49"
+    }
+  },
+  "budget": 96,
+  "cache": true,
+  "gpu": false,
+  "blas": false,
+  "limit": 128,
+  "sampling": "greedy",
+  "threads": 8,
+  "system": "Перепиши ровно одну строку с изображения. Сохрани язык, регистр, знаки и структуру Markdown. Математику запиши в LaTeX между одиночными знаками доллара. Выведи только расшифровку, без пояснений."
+}

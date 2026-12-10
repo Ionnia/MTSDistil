@@ -1,0 +1,101 @@
+{
+  "min_host_headroom_bytes": 9351249920,
+  "swapouts_delta": 0,
+  "scale-q8": {
+    "encoder": "CPU",
+    "gpu_layers": null,
+    "decoder_compute_buffers": [
+      "CPU"
+    ],
+    "budget": 225,
+    "cache": true,
+    "weights_bytes": 2356454016,
+    "peak_physical_footprint_bytes": 2552288512,
+    "cold": {
+      "image": "ru-2707-1",
+      "load_s": 0.9639610000012908,
+      "first_s": 5.3975987499870826,
+      "final_s": 6.280929958331399,
+      "prediction": "осень. Земля жёлто- ораньже-"
+    },
+    "warm": {
+      "n": 48,
+      "decode_steps": 838,
+      "decode_s": 9.313514000270516,
+      "decode_tps": 89.97677997538415,
+      "in_time": 0,
+      "reused": 47,
+      "truncated": 0,
+      "first_s": {
+        "p50": 1.879350125003839,
+        "p95": 3.446070874982979
+      },
+      "final_s": {
+        "p50": 2.0793496249971213,
+        "p95": 3.6460729999816976
+      }
+    },
+    "raw": {
+      "text": {
+        "n": 24,
+        "exact": 4,
+        "edits": 248,
+        "characters": 1039,
+        "cer": 0.2386910490856593
+      },
+      "formula": {
+        "n": 24,
+        "exact": 7,
+        "edits": 136,
+        "characters": 794,
+        "cer": 0.1712846347607053
+      }
+    },
+    "markdown": {
+      "text": {
+        "n": 24,
+        "exact": 4,
+        "edits": 248,
+        "characters": 1039,
+        "cer": 0.2386910490856593
+      },
+      "formula": {
+        "n": 24,
+        "exact": 7,
+        "edits": 136,
+        "characters": 794,
+        "cer": 0.1712846347607053
+      }
+    },
+    "mac_matched_including_stop": 37,
+    "mac_different": [
+      "mw-000a4e8ca49c5a1c",
+      "mw-006badbfc63bbd21",
+      "mw-00d4fc6636cbf2d9",
+      "ru-2825-3",
+      "ru-2904-1",
+      "ru-2904-3",
+      "mw-00692074bbc0f678",
+      "ru-2807-5",
+      "ru-2907-3",
+      "ru-2805-3",
+      "ru-2482-2"
+    ],
+    "mac_markdown": {
+      "text": {
+        "n": 24,
+        "exact": 5,
+        "edits": 244,
+        "characters": 1039,
+        "cer": 0.23484119345524543
+      },
+      "formula": {
+        "n": 24,
+        "exact": 8,
+        "edits": 134,
+        "characters": 794,
+        "cer": 0.16876574307304787
+      }
+    }
+  }
+}

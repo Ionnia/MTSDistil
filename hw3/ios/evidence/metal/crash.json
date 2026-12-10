@@ -1,0 +1,27 @@
+{
+  "exception": "EXC_BREAKPOINT",
+  "signal": "SIGTRAP",
+  "frames": [
+    "_xpc_api_misuse",
+    "_xpc_shmem_create_with_prot",
+    "-[MTLSimDevice newBufferWithLength:options:pointer:copyBytes:deallocator:]",
+    "ggml_metal_buffer_set_tensor",
+    "mtmd_model_loader::load_tensors(mtmd_model&, ggml_backend_buffer_type*, bool)",
+    "mtmd_model_load(char const*, mtmd_model_params const&, ggml_backend_buffer_type*)::$_0::operator()(mtmd_modality) const",
+    "mtmd_model_load(char const*, mtmd_model_params const&, ggml_backend_buffer_type*)",
+    "mtmd_context::mtmd_context(char const*, llama_model const*, mtmd_context_params const&, bool)",
+    "mtmd_init_from_file",
+    "loadGGUF",
+    "infer(_:_:index:started:publish:)",
+    "closure #1 in Reader.start()",
+    "thunk for @escaping @callee_guaranteed () -> ()",
+    "_dispatch_call_block_and_release",
+    "_dispatch_client_callout",
+    "_dispatch_lane_serial_drain",
+    "_dispatch_lane_invoke",
+    "_dispatch_root_queue_drain_deferred_wlh",
+    "_dispatch_workloop_worker_thread",
+    "_pthread_wqthread",
+    "start_wqthread"
+  ]
+}

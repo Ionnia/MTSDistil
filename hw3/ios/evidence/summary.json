@@ -1,0 +1,181 @@
+{
+  "min_host_headroom_bytes": 10313089024,
+  "swapouts_delta": 0,
+  "fp16": {
+    "encoder": "CPU",
+    "gpu_layers": null,
+    "decoder_compute_buffers": [
+      "CPU"
+    ],
+    "budget": 225,
+    "cache": false,
+    "weights_bytes": 4425323968,
+    "peak_physical_footprint_bytes": 1534268984,
+    "cold": {
+      "image": "ru-2707-1",
+      "load_s": 0.6086823333171196,
+      "first_s": 9.152041541674407,
+      "final_s": 9.518706625007326,
+      "prediction": "Зейляя жёлто-оранжеве"
+    },
+    "warm": {
+      "n": 48,
+      "decode_steps": 944,
+      "decode_s": 16.342204999993555,
+      "decode_tps": 57.764542789689166,
+      "in_time": 0,
+      "reused": 0,
+      "truncated": 0,
+      "first_s": {
+        "p50": 7.2126554583373945,
+        "p95": 7.812705291667953
+      },
+      "final_s": {
+        "p50": 7.4866649374889676,
+        "p95": 8.312750166660408
+      }
+    },
+    "raw": {
+      "text": {
+        "n": 24,
+        "exact": 1,
+        "edits": 763,
+        "characters": 1039,
+        "cer": 0.7343599615014437
+      },
+      "formula": {
+        "n": 24,
+        "exact": 0,
+        "edits": 1005,
+        "characters": 794,
+        "cer": 1.265743073047859
+      }
+    },
+    "markdown": {
+      "text": {
+        "n": 24,
+        "exact": 1,
+        "edits": 763,
+        "characters": 1039,
+        "cer": 0.7343599615014437
+      },
+      "formula": {
+        "n": 24,
+        "exact": 0,
+        "edits": 991,
+        "characters": 794,
+        "cer": 1.248110831234257
+      }
+    },
+    "mac_matched_including_stop": 46,
+    "mac_different": [
+      "mw-00386113d577085b",
+      "ru-2904-2"
+    ],
+    "mac_markdown": {
+      "text": {
+        "n": 24,
+        "exact": 1,
+        "edits": 775,
+        "characters": 1039,
+        "cer": 0.7459095283926853
+      },
+      "formula": {
+        "n": 24,
+        "exact": 0,
+        "edits": 964,
+        "characters": 794,
+        "cer": 1.2141057934508817
+      }
+    }
+  },
+  "ce-q8": {
+    "encoder": "CPU",
+    "gpu_layers": null,
+    "decoder_compute_buffers": [
+      "CPU"
+    ],
+    "budget": 225,
+    "cache": true,
+    "weights_bytes": 2356454016,
+    "peak_physical_footprint_bytes": 2552304920,
+    "cold": {
+      "image": "ru-2707-1",
+      "load_s": 0.7052557916613296,
+      "first_s": 2.5250227916403674,
+      "final_s": 2.6916759999876376,
+      "prediction": "осенье. Зелёля жёлто-ораньже-"
+    },
+    "warm": {
+      "n": 48,
+      "decode_steps": 796,
+      "decode_s": 8.47016700002132,
+      "decode_tps": 93.97689561469053,
+      "in_time": 0,
+      "reused": 47,
+      "truncated": 0,
+      "first_s": {
+        "p50": 2.00439987500431,
+        "p95": 2.127550125005655
+      },
+      "final_s": {
+        "p50": 2.1957129374932265,
+        "p95": 2.4294092083291616
+      }
+    },
+    "raw": {
+      "text": {
+        "n": 24,
+        "exact": 3,
+        "edits": 160,
+        "characters": 1039,
+        "cer": 0.15399422521655437
+      },
+      "formula": {
+        "n": 24,
+        "exact": 6,
+        "edits": 175,
+        "characters": 794,
+        "cer": 0.22040302267002518
+      }
+    },
+    "markdown": {
+      "text": {
+        "n": 24,
+        "exact": 3,
+        "edits": 160,
+        "characters": 1039,
+        "cer": 0.15399422521655437
+      },
+      "formula": {
+        "n": 24,
+        "exact": 6,
+        "edits": 175,
+        "characters": 794,
+        "cer": 0.22040302267002518
+      }
+    },
+    "mac_matched_including_stop": 45,
+    "mac_different": [
+      "mw-000a4e8ca49c5a1c",
+      "ru-2807-4",
+      "ru-2907-3"
+    ],
+    "mac_markdown": {
+      "text": {
+        "n": 24,
+        "exact": 3,
+        "edits": 158,
+        "characters": 1039,
+        "cer": 0.15206929740134745
+      },
+      "formula": {
+        "n": 24,
+        "exact": 6,
+        "edits": 176,
+        "characters": 794,
+        "cer": 0.2216624685138539
+      }
+    }
+  }
+}

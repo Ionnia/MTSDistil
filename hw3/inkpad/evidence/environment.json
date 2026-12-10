@@ -1,0 +1,22 @@
+{
+  "bundle": "edu.hse.mtsdistil.InkPad",
+  "model": "iPad13,5",
+  "device": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-3rd-generation",
+  "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-0",
+  "chip": "Apple M4 Pro",
+  "binary_sha256": "cc0ada316a4878a87c300599e2e8d7f6db5806390a736ab3f532f52b3682677d",
+  "weights": {
+    "Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "sha256": "aa9d3fdf2f264ec39632b80cebda0799cdb86aa575483d385e679df689db19b3",
+      "bytes": 1646571072
+    },
+    "mmproj-Qwen2-VL-2B-Instruct-Q8_0-trained-full.gguf": {
+      "sha256": "dfb828ce223c2353582c69bf15ea60d717d15266cd1fc423fa76c3ff4ffc6b49",
+      "bytes": 709882944
+    }
+  },
+  "threads": 8,
+  "budget": 96,
+  "gpu": false,
+  "blas": false
+}
